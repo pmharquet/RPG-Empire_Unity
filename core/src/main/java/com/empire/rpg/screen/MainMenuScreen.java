@@ -19,7 +19,8 @@ import com.empire.rpg.utils.FontUtils;
 public class MainMenuScreen implements Screen {
     private SpriteBatch batch;
     private int selectedOption = 0;
-    private final String[] options = new String[]{"Nouvelle Partie", "Quitter le jeu"};
+    private final String[] options = new String[]{"Nouvelle Partie", "Charger la dernière partie", "Quitter le jeu"};
+    private String statusMessage = ""; // Ex. : aucune sauvegarde trouvée
     private TextField playerNameField = null;
     private static String playerName = "";
     private Stage stage;
@@ -111,6 +112,10 @@ public class MainMenuScreen implements Screen {
             }
             customFont.draw(batch, options[i], WORLD_WIDTH / 2f + 100, WORLD_HEIGHT + 50 - i * 60);
         }
+        if (!statusMessage.isEmpty()) {
+            customFont.setColor(Color.WHITE);
+            customFont.draw(batch, statusMessage, WORLD_WIDTH / 2f + 100, WORLD_HEIGHT + 50 - options.length * 60);
+        }
         batch.end();
 
         // Gérer la navigation dans le menu
@@ -152,6 +157,7 @@ public class MainMenuScreen implements Screen {
             switch (selectedOption) {
                 case 0:
                     // Nouvelle Partie
+                    statusMessage = "";
                     playerNameField.setVisible(true);
                     Gdx.input.setInputProcessor(stage); // Activer le clavier virtuel
                     isEnteringName = true;
@@ -165,6 +171,14 @@ public class MainMenuScreen implements Screen {
                     }
                     break;
                 case 1:
+                    // Charger la dernière partie sauvegardée
+                    if (Main.getInstance().loadSavedGame()) {
+                        Main.getInstance().setScreen(new GameScreen(playerName));
+                    } else {
+                        statusMessage = "Aucune sauvegarde trouvée";
+                    }
+                    break;
+                case 2:
                     // Quitter le jeu
                     Gdx.app.exit();
                     break;
@@ -175,5 +189,10 @@ public class MainMenuScreen implements Screen {
     // get du nom du joueur static
     public static String getPlayerName() {
         return playerName;
+    }
+
+    // Utilisé au chargement d'une sauvegarde pour reprendre le nom du joueur
+    public static void setPlayerName(String name) {
+        playerName = name;
     }
 }

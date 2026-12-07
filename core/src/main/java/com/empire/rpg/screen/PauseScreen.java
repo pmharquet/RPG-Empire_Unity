@@ -7,6 +7,7 @@ import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.g2d.SpriteBatch;
 import com.badlogic.gdx.graphics.g2d.BitmapFont;
 import com.badlogic.gdx.graphics.glutils.ShapeRenderer;
+import com.empire.rpg.Main;
 import com.empire.rpg.utils.FontUtils;
 
 public class PauseScreen implements Screen {
@@ -15,10 +16,11 @@ public class PauseScreen implements Screen {
     private BitmapFont font;
     private ShapeRenderer shapeRenderer;
     private Graphics g;
-    private final String[] options = {"Reprendre", "Quitter"};
+    private final String[] options = {"Reprendre", "Sauvegarder", "Quitter"};
     private int selectedOption = 0;
     private BitmapFont customFont;
     private BitmapFont customFontTitle;
+    private String statusMessage = ""; // Retour affiché après une sauvegarde
 
 
     public PauseScreen() {
@@ -30,6 +32,7 @@ public class PauseScreen implements Screen {
 
     public void toggleVisibility() {
         visible = !visible;
+        statusMessage = "";
     }
 
     public boolean isVisible() {
@@ -51,7 +54,10 @@ public class PauseScreen implements Screen {
             case 0: // Reprendre
                 toggleVisibility();
                 break;
-            case 1: // Quitter
+            case 1: // Sauvegarder
+                statusMessage = Main.getInstance().saveGame() ? "Partie sauvegardée !" : "Échec de la sauvegarde";
+                break;
+            case 2: // Quitter
                 Gdx.app.exit();
                 break;
         }
@@ -81,6 +87,11 @@ public class PauseScreen implements Screen {
                 customFont.setColor(Color.WHITE);
             }
             customFont.draw(batch, options[i], 540,  300 - i * 80);
+        }
+
+        if (!statusMessage.isEmpty()) {
+            customFont.setColor(Color.WHITE);
+            customFont.draw(batch, statusMessage, 540, 300 - options.length * 80);
         }
 
         batch.end();

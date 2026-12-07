@@ -38,6 +38,8 @@ import com.empire.rpg.screen.*;
 import com.empire.rpg.entity.player.Inventory.Inventory;
 import com.empire.rpg.shop.Shop;
 import com.empire.rpg.shop.Vente;
+import com.empire.rpg.utils.SaveData;
+import com.empire.rpg.utils.SaveManager;
 
 public class Main extends ApplicationAdapter {
     private SpriteBatch batch;
@@ -486,6 +488,78 @@ public class Main extends ApplicationAdapter {
 
         // Appeler initializeGame() pour recréer le joueur et l'UI
         initializeGame();
+    }
+
+    /**
+     * Sauvegarde le nom, la position et la vie du joueur (menu pause > « Sauvegarder »).
+     *
+     * @return true si la sauvegarde a été écrite.
+     */
+    public boolean saveGame() {
+        if (player == null) {
+            return false;
+        }
+        PositionComponent position = (PositionComponent) player.getComponent(PositionComponent.class);
+        HealthComponent health = (HealthComponent) player.getComponent(HealthComponent.class);
+        if (position == null || health == null) {
+            System.err.println("Impossible de sauvegarder : composants manquants.");
+            return false;
+        }
+
+        // Le nom saisi au menu principal prime sur celui donné au joueur à sa création
+        String name = MainMenuScreen.getPlayerName();
+        if (name == null || name.isEmpty()) {
+            name = player.getName();
+        }
+
+        SaveData data = new SaveData(
+            player.getId(),
+            name,
+            position.getX(),
+            position.getY(),
+            health.getCurrentHealthPoints(),
+            health.getMaxHealthPoints()
+        );
+        return SaveManager.saveGame(data);
+    }
+
+    /**
+     * Charge la dernière sauvegarde (menu principal > « Charger la dernière partie ») :
+     * le joueur est recréé avec le nom, la position et la vie sauvegardés.
+     *
+     * @return true si une sauvegarde a été chargée.
+     */
+    public boolean loadSavedGame() {
+        SaveData data = SaveManager.loadGame();
+        if (data == null) {
+            return false;
+        }
+
+        // Libérer l'ancien joueur et son UI, comme dans resetGame()
+        if (player != null) {
+            player.dispose();
+        }
+        if (playerUI != null) {
+            playerUI.dispose();
+        }
+        if (zoneUI != null) {
+            zoneUI.dispose();
+        }
+
+        playerName = data.getPlayerName();
+        MainMenuScreen.setPlayerName(playerName);  // Garder le nom si le joueur meurt et réapparaît
+
+        Map<Class<? extends Component>, Component> components = new HashMap<>();
+        components.put(HealthComponent.class, new HealthComponent(data.getCurrentHealth(), data.getMaxHealth()));
+        components.put(PositionComponent.class, new PositionComponent(data.getPositionX(), data.getPositionY()));
+        player = new PlayerCharacter(2.0f, UUID.randomUUID(), playerName, components);
+
+        playerUI = new PlayerUI(player, UI_WIDTH, UI_HEIGHT);
+        zoneUI = new ZoneUI(player, zoneManager, UI_WIDTH, UI_HEIGHT);
+
+        camera.position.set(player.getX(), player.getY(), 0);
+        camera.update();
+        return true;
     }
 
     private void initializeGame() {

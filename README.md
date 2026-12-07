@@ -47,6 +47,8 @@
     -   **Inventaire** : E
     -   **Attaque** : Clic gauche
     -   **Défense** : Clic droit
+    -   **Pause / Sauvegarde** : Échap, puis « Sauvegarder » (nom, position et vie du joueur)
+    -   **Reprendre une partie** : « Charger la dernière partie » dans le menu principal
 
 ----------
 

@@ -557,6 +557,9 @@ public class Main extends ApplicationAdapter {
         for (PNJ pnj : pnjList) {
             pnj.dispose();
         }
+        if (pnj_shop != null) {
+            pnj_shop.dispose();  // Le marchand n'est pas dans pnjList (pas de dialogue)
+        }
     }
 
     private void initializePNJ(String name, float x, float y, String texturePath) {

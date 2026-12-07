@@ -160,6 +160,20 @@ public class Main extends ApplicationAdapter {
         initializePNJ("Claude", 5350f, 2400f, "PNJ/PNJ02.png");
         initializePNJ("Gaspard", 6350f, 3000f, "PNJ/PNJ13.png");
 
+        // PNJ avec lesquels le joueur peut dialoguer (touche F).
+        // Rempli une seule fois ici : le faire dans render() faisait grossir la liste à chaque image.
+        pnjList.add(pnj_duc);
+        pnjList.add(pnj_damien);
+        pnjList.add(pnj_morgane);
+        pnjList.add(pnj_fostine);
+        pnjList.add(pnj_pierre);
+        pnjList.add(pnj_marie);
+        pnjList.add(pnj_jean);
+        pnjList.add(pnj_luc);
+        pnjList.add(pnj_paul);
+        pnjList.add(pnj_claude);
+        pnjList.add(pnj_gaspard);
+
         // Initialisation des objets liés aux quêtes
         quest = new Quest(camera, batch);  // Création de l'objet Quest pour gérer les quêtes
         questPlayer = new QuestPlayer(camera, batch, quest.getQuestList());  // Création de l'objet QuestPlayer pour gérer l'affichage des quêtes
@@ -316,20 +330,7 @@ public class Main extends ApplicationAdapter {
             batch.end();
         }
 
-        // Dans la méthode create(), après avoir initialisé tous les PNJ, ajoutez-les à la liste
-        pnjList.add(pnj_duc);
-        pnjList.add(pnj_damien);
-        pnjList.add(pnj_morgane);
-        pnjList.add(pnj_fostine);
-        pnjList.add(pnj_pierre);
-        pnjList.add(pnj_marie);
-        pnjList.add(pnj_jean);
-        pnjList.add(pnj_luc);
-        pnjList.add(pnj_paul);
-        pnjList.add(pnj_claude);
-        pnjList.add(pnj_gaspard);
-
-        // Dans la méthode render(), remplacez le code spécifique par une boucle for
+        // Affichage de la touche F et lancement du dialogue pour chaque PNJ proche
         for (PNJ pnj : pnjList) {
             if (isPlayerWithinInteractionDistance(player.getPlayerPosition(), pnj.getPosition(), INTERACTION_DISTANCE)) {
                 batch.begin();

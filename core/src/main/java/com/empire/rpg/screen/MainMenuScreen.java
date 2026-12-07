@@ -142,9 +142,9 @@ public class MainMenuScreen implements Screen {
             selectedOption = (selectedOption + options.length - 1) % options.length;
         } else if (Gdx.input.isKeyJustPressed(Input.Keys.DOWN)) {
             selectedOption = (selectedOption + 1) % options.length;
-        } else if (Gdx.input.isKeyJustPressed(Input.Keys.ENTER)) {
-            handleMenuSelection();
         }
+        // La touche Entrée est gérée par handleMenuSelection(), appelée à chaque image dans render() :
+        // l'appeler aussi ici exécutait l'action deux fois (ex. : charger la sauvegarde deux fois).
     }
 
     private void handleMenuSelection() {

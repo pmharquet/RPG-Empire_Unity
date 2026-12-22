@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "armes",
+      "name": "Armes"
+    },
+    {
+      "id": "tenue",
+      "name": "Tenue"
+    },
+    {
+      "id": "consommable",
+      "name": "Consommable"
+    },
+    {
+      "id": "outil",
+      "name": "Outil"
+    },
+    {
+      "id": "objet-de-quete",
+      "name": "Objet de quête"
+    },
+    {
+      "id": "divers",
+      "name": "Divers"
+    }
+  ],
+  "items": [
+    {
+      "id": "piece-astrale",
+      "name": "Pièce Astrale",
+      "description": "Monnaie de l'Empire, acceptée partout.",
+      "category": "divers",
+      "value": 0,
+      "buyable": false
+    },
+    {
+      "id": "peau-gobelin",
+      "name": "Peau de Gobelin",
+      "description": "Peau de gobelin, un ingrédient commun.",
+      "category": "divers",
+      "value": 10,
+      "buyable": false
+    },
+    {
+      "id": "peau-ogre",
+      "name": "Peau d'Ogre",
+      "description": "Peau d'ogre, un ingrédient précieux.",
+      "category": "divers",
+      "value": 16,
+      "buyable": false
+    },
+    {
+      "id": "peau-orc",
+      "name": "Peau d'Orc",
+      "description": "Peau d'orc, un ingrédient rare.",
+      "category": "divers",
+      "value": 24,
+      "buyable": false
+    },
+    {
+      "id": "peau-lucas",
+      "name": "Peau de Lucas",
+      "description": "Peau de Lucas, un matériau rare et lugubre.",
+      "category": "divers",
+      "value": 120,
+      "buyable": false
+    },
+    {
+      "id": "peau-lapin",
+      "name": "Peau de Lapin",
+      "description": "Peau de lapin, un ingrédient bon marché.",
+      "category": "divers",
+      "value": 6,
+      "buyable": false
+    },
+    {
+      "id": "peau-lapin-cornu",
+      "name": "Peau de lapin cornu",
+      "description": "Peau de lapin cornu, un ingrédient très rare.",
+      "category": "divers",
+      "value": 30,
+      "buyable": false
+    },
+    {
+      "id": "oreille-gobelin",
+      "name": "Oreille de gobelin",
+      "description": "Oreille pointue, prisée des alchimistes.",
+      "category": "objet-de-quete",
+      "value": 0,
+      "buyable": false
+    },
+    {
+      "id": "herbe-soin",
+      "name": "Herbe de soin",
+      "description": "Plante rare, base de nombreux remèdes.",
+      "category": "objet-de-quete",
+      "value": 0,
+      "buyable": false
+    },
+    {
+      "id": "potion",
+      "name": "Potion",
+      "description": "Breuvage qui referme les blessures.",
+      "category": "consommable",
+      "value": 25,
+      "buyable": true,
+      "healAmount": 50
+    },
+    {
+      "id": "boeuf",
+      "name": "Bœuf",
+      "description": "Belle pièce de viande, très nourrissante.",
+      "category": "consommable",
+      "value": 10,
+      "buyable": true,
+      "healAmount": 20
+    },
+    {
+      "id": "porc",
+      "name": "Porc",
+      "description": "Tranche grillée, qui redonne des forces.",
+      "category": "consommable",
+      "value": 10,
+      "buyable": true,
+      "healAmount": 15
+    },
+    {
+      "id": "poulet",
+      "name": "Poulet",
+      "description": "Cuisse rôtie, parfaite pour un petit creux.",
+      "category": "consommable",
+      "value": 10,
+      "buyable": true,
+      "healAmount": 10
+    },
+    {
+      "id": "hache",
+      "name": "Hache",
+      "description": "Outil de bûcheron au tranchant solide.",
+      "category": "outil",
+      "value": 30,
+      "buyable": true
+    },
+    {
+      "id": "pioche",
+      "name": "Pioche",
+      "description": "Outil robuste, indispensable aux mineurs.",
+      "category": "outil",
+      "value": 30,
+      "buyable": true
+    },
+    {
+      "id": "lance-ferite",
+      "name": "Lance en ferite",
+      "description": "Lance simple, qui tient l'ennemi à distance.",
+      "category": "armes",
+      "value": 30,
+      "buyable": true,
+      "equipSlot": "lance",
+      "tier": 1,
+      "damageBonus": 0
+    },
+    {
+      "id": "lance-acier",
+      "name": "Lance en acier",
+      "description": "Lance équilibrée, à la pointe d'acier trempé.",
+      "category": "armes",
+      "value": 60,
+      "buyable": true,
+      "equipSlot": "lance",
+      "tier": 2,
+      "damageBonus": 5
+    },
+    {
+      "id": "lance-carbone",
+      "name": "Lance en carbone",
+      "description": "Lance légère, au tranchant exceptionnel.",
+      "category": "armes",
+      "value": 120,
+      "buyable": true,
+      "equipSlot": "lance",
+      "tier": 3,
+      "damageBonus": 10
+    },
+    {
+      "id": "epee-fer",
+      "name": "Épée en fer",
+      "description": "Épée sobre et fiable, idéale pour débuter.",
+      "category": "armes",
+      "value": 30,
+      "buyable": true,
+      "equipSlot": "epee",
+      "tier": 1,
+      "damageBonus": 0
+    },
+    {
+      "id": "epee-acier",
+      "name": "Épée en acier",
+      "description": "Lame bien affûtée, appréciée des soldats.",
+      "category": "armes",
+      "value": 60,
+      "buyable": true,
+      "equipSlot": "epee",
+      "tier": 2,
+      "damageBonus": 5
+    },
+    {
+      "id": "epee-carbone",
+      "name": "Épée en carbone",
+      "description": "Lame sombre, d'un tranchant inégalé.",
+      "category": "armes",
+      "value": 120,
+      "buyable": true,
+      "equipSlot": "epee",
+      "tier": 3,
+      "damageBonus": 10
+    },
+    {
+      "id": "arc-bois",
+      "name": "Arc en bois",
+      "description": "Arc de chasse souple et facile à manier.",
+      "category": "armes",
+      "value": 30,
+      "buyable": true,
+      "equipSlot": "arc",
+      "tier": 1,
+      "damageBonus": 0
+    },
+    {
+      "id": "arc-fer",
+      "name": "Arc en fer",
+      "description": "Arc renforcé de fer, au tir plus puissant.",
+      "category": "armes",
+      "value": 60,
+      "buyable": true,
+      "equipSlot": "arc",
+      "tier": 2,
+      "damageBonus": 5
+    },
+    {
+      "id": "arc-carbone",
+      "name": "Arc en carbone",
+      "description": "Arc nerveux, digne des meilleurs archers.",
+      "category": "armes",
+      "value": 120,
+      "buyable": true,
+      "equipSlot": "arc",
+      "tier": 3,
+      "damageBonus": 10
+    },
+    {
+      "id": "bouclier-bois",
+      "name": "Bouclier en bois",
+      "description": "Bouclier modeste, qui amortit les coups.",
+      "category": "armes",
+      "value": 30,
+      "buyable": true,
+      "equipSlot": "bouclier",
+      "tier": 1,
+      "blockPercent": 60
+    },
+    {
+      "id": "bouclier-fer",
+      "name": "Bouclier en fer",
+      "description": "Bouclier solide, qui arrête les coups de face.",
+      "category": "armes",
+      "value": 60,
+      "buyable": true,
+      "equipSlot": "bouclier",
+      "tier": 2,
+      "blockPercent": 75
+    },
+    {
+      "id": "bouclier-carbone",
+      "name": "Bouclier en carbone",
+      "description": "Bouclier léger, presque infranchissable.",
+      "category": "armes",
+      "value": 120,
+      "buyable": true,
+      "equipSlot": "bouclier",
+      "tier": 3,
+      "blockPercent": 90
+    },
+    {
+      "id": "fleche-bois",
+      "name": "Flèche en bois",
+      "description": "Flèche ordinaire, taillée dans un bois droit.",
+      "category": "armes",
+      "value": 30,
+      "buyable": true,
+      "equipSlot": "carquois",
+      "tier": 1,
+      "damageBonus": 0
+    },
+    {
+      "id": "fleche-fer",
+      "name": "Flèche en fer",
+      "description": "Flèche à pointe de fer, plus pénétrante.",
+      "category": "armes",
+      "value": 60,
+      "buyable": true,
+      "equipSlot": "carquois",
+      "tier": 2,
+      "damageBonus": 5
+    },
+    {
+      "id": "fleche-carbone",
+      "name": "Flèche en carbone",
+      "description": "Flèche rapide et précise, à la pointe acérée.",
+      "category": "armes",
+      "value": 120,
+      "buyable": true,
+      "equipSlot": "carquois",
+      "tier": 3,
+      "damageBonus": 10
+    },
+    {
+      "id": "armure-fer",
+      "name": "Armure de fer",
+      "description": "Armure simple, contre les coups légers.",
+      "category": "tenue",
+      "value": 30,
+      "buyable": true,
+      "equipSlot": "tenue",
+      "tier": 1,
+      "damageReductionPercent": 10
+    },
+    {
+      "id": "armure-acier",
+      "name": "Armure en acier",
+      "description": "Armure de soldat, résistante et bien ajustée.",
+      "category": "tenue",
+      "value": 60,
+      "buyable": true,
+      "equipSlot": "tenue",
+      "tier": 2,
+      "damageReductionPercent": 20
+    },
+    {
+      "id": "armure-carbone",
+      "name": "Armure en carbone",
+      "description": "Armure légère, à la protection remarquable.",
+      "category": "tenue",
+      "value": 120,
+      "buyable": true,
+      "equipSlot": "tenue",
+      "tier": 3,
+      "damageReductionPercent": 30
+    },
+    {
+      "id": "divers-1",
+      "name": "Divers 1",
+      "description": "Bibelot sans usage, qui trouvera preneur.",
+      "category": "divers",
+      "value": 10,
+      "buyable": true
+    },
+    {
+      "id": "divers-2",
+      "name": "Divers 2",
+      "description": "Curiosité un peu plus cotée que les autres.",
+      "category": "divers",
+      "value": 20,
+      "buyable": true
+    }
+  ]
+}

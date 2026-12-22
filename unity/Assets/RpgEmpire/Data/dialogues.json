@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "dialogues": [
+    {
+      "id": "duc-michel-proposition",
+      "npcId": "duc-michel",
+      "questId": 1,
+      "questState": "available",
+      "outcome": "questOffer",
+      "lines": [
+        {
+          "text": "Ah, un aventurier ! Vous tombez à pic. La région subit une véritable calamité... Ces derniers mois, des groupes de gobelins se sont installés dans des repaires tout proches de la capitale."
+        },
+        {
+          "text": "Ils sont devenus si audacieux qu'ils attaquent nos convois de marchandises et agressent nos pauvres fermiers. Nos ressources s'amenuisent, et nos gens vivent dans la peur."
+        },
+        {
+          "text": "J'ai besoin d'une personne qui sache manier l'épée et qui ait du courage pour s'attaquer à cette vermine. Ces gobelins ne sont peut-être pas les plus puissants, mais ils savent se cacher et attaquer en meute."
+        },
+        {
+          "text": "Je ne vous demande pas de les anéantir tous, bien sûr, mais d'en éliminer suffisamment pour faire passer le message. Rapportez-moi dix de leurs peaux... Oui, leurs peaux ! Cela suffira à prouver que vous avez fait le nécessaire."
+        },
+        {
+          "text": "...[Il marque une pause, le regard grave]"
+        },
+        {
+          "text": "Accomplissez cette tâche, et vous serez récompensé comme il se doit. Vous aurez non seulement l'or promis, mais également ma gratitude, et celle de tout le peuple. Faites vite, et que les dieux vous gardent."
+        },
+        {
+          "text": "Acceptez-vous cette mission ?",
+          "choice": true
+        }
+      ]
+    },
+    {
+      "id": "duc-michel-en-cours",
+      "npcId": "duc-michel",
+      "questId": 1,
+      "questState": "inProgress",
+      "outcome": "close",
+      "lines": [
+        {
+          "text": "Ces gobelins rôdent toujours autour de la capitale, aventurier. Rapportez-moi dix de leurs peaux, et vous serez récompensé comme il se doit."
+        }
+      ]
+    },
+    {
+      "id": "duc-michel-a-rendre",
+      "npcId": "duc-michel",
+      "questId": 1,
+      "questState": "readyToTurnIn",
+      "outcome": "questTurnIn",
+      "lines": [
+        {
+          "text": "Dix peaux de gobelin... Vous avez donc réussi ! Nos convois et nos fermiers vont enfin respirer."
+        },
+        {
+          "text": "Voici l'or promis, et avec lui ma gratitude, et celle de tout le peuple."
+        }
+      ]
+    },
+    {
+      "id": "duc-michel-rendue",
+      "npcId": "duc-michel",
+      "questId": 1,
+      "questState": "turnedIn",
+      "outcome": "close",
+      "lines": [
+        {
+          "text": "Grâce à vous, cette vermine a compris le message. Le peuple n'oubliera pas votre courage. Que les dieux vous gardent."
+        }
+      ]
+    },
+    {
+      "id": "jean-benoit",
+      "npcId": "jean-benoit",
+      "outcome": "openShop",
+      "lines": []
+    },
+    {
+      "id": "damien",
+      "npcId": "damien",
+      "outcome": "close",
+      "lines": [
+        {
+          "text": "La Cathédrale de la Lumière est plus qu'un simple bâtiment, c'est un symbole d'espoir pour tous les habitants du duché."
+        },
+        {
+          "text": "Chaque jour, je prie pour que l'Empire nous accorde sa protection et que les menaces qui nous entourent soient vaincues."
+        },
+        {
+          "text": "Mais parfois, je me demande si nos prières sont suffisantes face à des dangers aussi grands."
+        }
+      ]
+    },
+    {
+      "id": "morgane",
+      "npcId": "morgane",
+      "outcome": "close",
+      "lines": [
+        {
+          "text": "Depuis que je suis arrivée à la capitale, j'ai vu tellement de choses changer, mais les défis restent les mêmes."
+        },
+        {
+          "text": "Les gobelins sont de plus en plus audacieux, et même si nous faisons de notre mieux à la Guilde des Aventuriers, il semble que pour chaque menace éliminée, une autre apparaît."
+        },
+        {
+          "text": "Je me souviens de ma première mission, j'étais terrifiée, mais avec le temps, j'ai appris à faire face à mes peurs et à protéger ceux qui en ont besoin."
+        }
+      ]
+    },
+    {
+      "id": "fostine",
+      "npcId": "fostine",
+      "outcome": "close",
+      "lines": [
+        {
+          "text": "La vie dans la capitale est un mélange de luxe et de responsabilités, surtout pour quelqu'un comme moi qui doit naviguer entre les attentes de l'Empire et les besoins de notre peuple."
+        },
+        {
+          "text": "Les taxes élevées pèsent lourdement sur nos épaules, mais nous devons trouver un moyen de maintenir la paix et la prospérité."
+        },
+        {
+          "text": "Je passe beaucoup de temps à réfléchir à des solutions, mais parfois, il semble que les défis soient insurmontables."
+        }
+      ]
+    },
+    {
+      "id": "pierre",
+      "npcId": "pierre",
+      "outcome": "close",
+      "lines": [
+        {
+          "text": "La vie au village est dure, mais nous avons appris à nous débrouiller avec ce que nous avons."
+        },
+        {
+          "text": "Les gobelins sont une menace constante, mais nous avons formé des milices pour nous protéger, même si nos moyens sont limités."
+        },
+        {
+          "text": "Chaque récolte est une bataille, mais nous savons que notre travail est essentiel pour le duché."
+        }
+      ]
+    },
+    {
+      "id": "marie",
+      "npcId": "marie",
+      "outcome": "close",
+      "lines": [
+        {
+          "text": "En tant que milicienne, je dois être prête à tout moment à défendre notre village contre les gobelins."
+        },
+        {
+          "text": "Ce n'est pas une tâche facile, surtout avec nos ressources limitées, mais nous faisons de notre mieux pour protéger nos familles et nos récoltes."
+        },
+        {
+          "text": "Parfois, je me demande si nous pourrons un jour vivre en paix, sans la menace constante de ces créatures."
+        }
+      ]
+    },
+    {
+      "id": "jean",
+      "npcId": "jean",
+      "outcome": "close",
+      "lines": [
+        {
+          "text": "Le port est un lieu de contrastes, où les riches marchands côtoient les pêcheurs modestes comme moi."
+        },
+        {
+          "text": "Les navires impériaux rappellent constamment la surveillance de l'Empire, mais nous devons continuer à travailler pour subvenir à nos besoins."
+        },
+        {
+          "text": "Les rumeurs de trafics illicites inquiètent tout le monde, mais nous espérons que les autorités pourront y mettre fin."
+        }
+      ]
+    },
+    {
+      "id": "luc",
+      "npcId": "luc",
+      "outcome": "close",
+      "lines": [
+        {
+          "text": "La vie de pêcheur n'est pas facile, surtout avec les tensions croissantes au port."
+        },
+        {
+          "text": "Mais la mer est notre gagne-pain, et nous devons continuer à naviguer malgré les dangers."
+        },
+        {
+          "text": "J'espère que les choses s'amélioreront un jour, mais pour l'instant, nous devons nous contenter de ce que nous avons."
+        }
+      ]
+    },
+    {
+      "id": "paul",
+      "npcId": "paul",
+      "outcome": "close",
+      "lines": [
+        {
+          "text": "Le port est un endroit où les riches marchands côtoient des pêcheurs comme moi."
+        },
+        {
+          "text": "Les navires impériaux nous rappellent constamment la surveillance de l'Empire, mais nous devons continuer à travailler pour subvenir à nos besoins."
+        },
+        {
+          "text": "Les rumeurs de trafics illicites inquiètent tout le monde, mais nous espérons que les autorités pourront y mettre fin."
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "npcId": "claude",
+      "outcome": "close",
+      "lines": [
+        {
+          "text": "Les champs sont notre vie, mais ils sont aussi notre plus grande vulnérabilité."
+        },
+        {
+          "text": "Les gobelins et les étranges créatures de la Forêt Interdite rendent notre travail encore plus difficile, mais nous savons que notre récolte est essentielle pour le duché."
+        },
+        {
+          "text": "Chaque jour est une lutte, mais nous continuons à travailler la terre avec détermination."
+        }
+      ]
+    },
+    {
+      "id": "gaspard",
+      "npcId": "gaspard",
+      "outcome": "close",
+      "lines": [
+        {
+          "text": "La forêt et les plaines sont des lieux dangereux, mais en tant qu'aventurier, c'est là que je me sens le plus vivant."
+        },
+        {
+          "text": "Les gobelins sont une menace constante, mais nous devons les affronter pour protéger les villages et les voyageurs."
+        },
+        {
+          "text": "Parfois, je me demande si nous pourrons un jour éradiquer ces créatures, mais pour l'instant, nous devons continuer à lutter."
+        }
+      ]
+    },
+    {
+      "id": "radagast",
+      "npcId": "radagast",
+      "unused": true,
+      "outcome": "close",
+      "lines": [
+        {
+          "text": "Bonjour, aventurier. Puis-je t'aider ?"
+        },
+        {
+          "text": "Le chemin vers la forêt est dangereux, fais attention."
+        }
+      ]
+    }
+  ]
+}

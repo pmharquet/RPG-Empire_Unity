@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "quests": [
+    {
+      "id": 1,
+      "title": "La Menace Gobeline",
+      "description": "Dans la région proche de la capitale, se trouvent des repaires de groupes de gobelins qui ont commencé à attaquer les convois commerciaux et les fermiers aux alentours. Le Duc Michel a mis une récompense pour quiconque parviendrait à éliminer cette menace. Rapportez-lui 10 peaux de gobelin.",
+      "giver": "Duc Michel",
+      "offer": {
+        "type": "npc",
+        "npcId": "duc-michel"
+      },
+      "turnIn": {
+        "type": "npc",
+        "npcId": "duc-michel"
+      },
+      "repeatable": false,
+      "objective": {
+        "type": "collect",
+        "targetId": "peau-gobelin",
+        "quantity": 10,
+        "summary": "Rapporter 10 peaux de gobelin"
+      },
+      "reward": {
+        "itemId": "piece-astrale",
+        "quantity": 180
+      }
+    },
+    {
+      "id": 2,
+      "title": "La Cueillette des Herbes de Soin",
+      "description": "Maître Théon, herboriste du village, cherche désespérément des herbes médicinales rares pour concocter un remède. Rapportez-lui 5 herbes de soin.",
+      "giver": "Maître Théon",
+      "offer": {
+        "type": "board"
+      },
+      "turnIn": {
+        "type": "board"
+      },
+      "repeatable": true,
+      "objective": {
+        "type": "collect",
+        "targetId": "herbe-soin",
+        "quantity": 5,
+        "summary": "Rapporter 5 herbes de soin"
+      },
+      "reward": {
+        "itemId": "piece-astrale",
+        "quantity": 100
+      }
+    },
+    {
+      "id": 3,
+      "title": "Chasse aux lapins",
+      "description": "Le boucher du village a besoin de viande fraîche pour ses clients. Il vous demande de chasser 5 lapins pour lui.",
+      "giver": "Boucher",
+      "offer": {
+        "type": "board"
+      },
+      "turnIn": {
+        "type": "board"
+      },
+      "repeatable": true,
+      "objective": {
+        "type": "kill",
+        "targetId": "rabbit",
+        "quantity": 5,
+        "summary": "Chasser 5 lapins"
+      },
+      "reward": {
+        "itemId": "piece-astrale",
+        "quantity": 150
+      }
+    },
+    {
+      "id": 4,
+      "title": "Chasse aux lapins cornus",
+      "description": "Le boucher du village a besoin de viande fraîche pour ses clients. Il vous demande de chasser 5 lapins cornus pour lui.",
+      "giver": "Boucher",
+      "offer": {
+        "type": "board"
+      },
+      "turnIn": {
+        "type": "board"
+      },
+      "repeatable": true,
+      "objective": {
+        "type": "kill",
+        "targetId": "rabbit-horned",
+        "quantity": 5,
+        "summary": "Chasser 5 lapins cornus"
+      },
+      "reward": {
+        "itemId": "piece-astrale",
+        "quantity": 250
+      }
+    },
+    {
+      "id": 5,
+      "title": "Une ouïe Gobeline",
+      "description": "Un alchimiste recherche des oreilles de gobelin pour une expérience. Trouvez 5 oreilles de gobelin et rapportez-les-lui.",
+      "giver": "Alchimiste",
+      "offer": {
+        "type": "board"
+      },
+      "turnIn": {
+        "type": "board"
+      },
+      "repeatable": true,
+      "objective": {
+        "type": "collect",
+        "targetId": "oreille-gobelin",
+        "quantity": 5,
+        "summary": "Rapporter 5 oreilles de gobelin"
+      },
+      "reward": {
+        "itemId": "piece-astrale",
+        "quantity": 380
+      }
+    },
+    {
+      "id": 6,
+      "title": "Une odeur d'orc",
+      "description": "Le Capitaine de la milice a besoin de 5 peaux d'orc pour réparer les armures de ses hommes. Trouvez 5 peaux d'orc et rapportez-les-lui.",
+      "giver": "Capitaine Jean-Claude",
+      "offer": {
+        "type": "board"
+      },
+      "turnIn": {
+        "type": "board"
+      },
+      "repeatable": true,
+      "objective": {
+        "type": "collect",
+        "targetId": "peau-orc",
+        "quantity": 5,
+        "summary": "Rapporter 5 peaux d'orc"
+      },
+      "reward": {
+        "itemId": "piece-astrale",
+        "quantity": 850
+      }
+    },
+    {
+      "id": 7,
+      "title": "Invasion de nuisibles",
+      "description": "Les fermiers de la région sont envahis par des lapins qui dévorent leurs récoltes. Ils ont besoin de votre aide pour en éliminer 10.",
+      "giver": "Fermiers",
+      "offer": {
+        "type": "board"
+      },
+      "turnIn": {
+        "type": "board"
+      },
+      "repeatable": true,
+      "objective": {
+        "type": "kill",
+        "targetId": "rabbit",
+        "quantity": 10,
+        "summary": "Éliminer 10 lapins"
+      },
+      "reward": {
+        "itemId": "piece-astrale",
+        "quantity": 50
+      }
+    },
+    {
+      "id": 8,
+      "title": "Des pioches pour les mineurs",
+      "description": "Les mineurs de la région ont besoin de nouvelles pioches pour continuer leur travail. Rapportez-leur 5 pioches.",
+      "giver": "Archéologue",
+      "offer": {
+        "type": "board"
+      },
+      "turnIn": {
+        "type": "board"
+      },
+      "repeatable": false,
+      "objective": {
+        "type": "collect",
+        "targetId": "pioche",
+        "quantity": 5,
+        "summary": "Rapporter 5 pioches"
+      },
+      "reward": {
+        "itemId": "piece-astrale",
+        "quantity": 200
+      }
+    }
+  ]
+}

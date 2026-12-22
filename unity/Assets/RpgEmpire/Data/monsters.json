@@ -1,0 +1,85 @@
+{
+    "ai": {
+        "aggroRadius": 6.25,
+        "loseAggroRadius": 8.3333,
+        "leashRadius": 10.4167,
+        "returnStopRadius": 2,
+        "stopDistance": 0.4167,
+        "repathSeconds": 0.3,
+        "wanderPauseSeconds": 2,
+        "wanderRadius": 5,
+        "fleeDistance": 6,
+        "activeMargin": 3,
+        "deathSeconds": 0,
+        "respawnSeconds": 120
+    },
+    "monsters": [
+        {
+            "id": "goblin",
+            "name": "Goblin",
+            "behaviour": "pursue",
+            "maxHealth": 50,
+            "speed": 3.125,
+            "boxWidth": 0.6667,
+            "boxHeight": 1,
+            "attack": { "damage": 10, "cooldownSeconds": 2, "durationSeconds": 0.5, "range": 1.0417 },
+            "loot": [
+                { "itemId": "peau-gobelin", "quantity": 1, "chance": 1 },
+                { "itemId": "oreille-gobelin", "quantity": 1, "chance": 0.5 }
+            ]
+        },
+        {
+            "id": "ogre",
+            "name": "Ogre",
+            "behaviour": "pursue",
+            "maxHealth": 60,
+            "speed": 5.2083,
+            "boxWidth": 0.6667,
+            "boxHeight": 1,
+            "attack": { "damage": 15, "cooldownSeconds": 2, "durationSeconds": 0.5, "range": 1.0417 },
+            "loot": [{ "itemId": "peau-ogre", "quantity": 1, "chance": 1 }]
+        },
+        {
+            "id": "orc",
+            "name": "Orc",
+            "behaviour": "pursue",
+            "maxHealth": 70,
+            "speed": 7.2917,
+            "boxWidth": 0.6667,
+            "boxHeight": 1,
+            "attack": { "damage": 20, "cooldownSeconds": 2, "durationSeconds": 0.5, "range": 1.0417 },
+            "loot": [{ "itemId": "peau-orc", "quantity": 1, "chance": 1 }]
+        },
+        {
+            "id": "lucas",
+            "name": "Lucas",
+            "behaviour": "pursue",
+            "maxHealth": 200,
+            "speed": 8.3333,
+            "boxWidth": 0.6667,
+            "boxHeight": 1,
+            "attack": { "damage": 45, "cooldownSeconds": 1, "durationSeconds": 0.5, "range": 1.6667 },
+            "loot": [{ "itemId": "peau-lucas", "quantity": 1, "chance": 1 }]
+        },
+        {
+            "id": "rabbit",
+            "name": "Lapin",
+            "behaviour": "wander",
+            "maxHealth": 40,
+            "speed": 5.2083,
+            "boxWidth": 0.6667,
+            "boxHeight": 0.6667,
+            "loot": [{ "itemId": "peau-lapin", "quantity": 1, "chance": 1 }]
+        },
+        {
+            "id": "rabbit-horned",
+            "name": "Lapin Cornu",
+            "behaviour": "flee",
+            "maxHealth": 40,
+            "speed": 7.2917,
+            "boxWidth": 0.6667,
+            "boxHeight": 0.6667,
+            "loot": [{ "itemId": "peau-lapin-cornu", "quantity": 1, "chance": 1 }]
+        }
+    ]
+}

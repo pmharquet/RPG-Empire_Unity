@@ -1,0 +1,80 @@
+{
+  "pixelsPerTile": 48,
+  "comboWindowSeconds": 0.5,
+  "block": {
+    "defaultReductionPercent": 60,
+    "frontHalfAngleDegrees": 45
+  },
+  "attacks": [
+    {
+      "id": "ONE_SLASH1",
+      "name": "Fente tranchante droite",
+      "kind": "melee",
+      "durationSeconds": 0.3,
+      "damage": 10,
+      "cooldownSeconds": 1.0,
+      "hitboxPixels": { "width": 80, "height": 40 }
+    },
+    {
+      "id": "ONE_SLASH2",
+      "name": "Fente tranchante gauche",
+      "kind": "melee",
+      "durationSeconds": 0.3,
+      "damage": 10,
+      "cooldownSeconds": 1.0,
+      "hitboxPixels": { "width": 80, "height": 40 }
+    },
+    {
+      "id": "ONE_DODGE",
+      "name": "Blocage",
+      "kind": "block",
+      "durationSeconds": 0.3,
+      "damage": 0,
+      "cooldownSeconds": 1.0,
+      "hitboxPixels": { "width": 50, "height": 25 }
+    },
+    {
+      "id": "POL_SLASH1",
+      "name": "Coup tranchante",
+      "kind": "melee",
+      "durationSeconds": 0.3,
+      "damage": 15,
+      "cooldownSeconds": 1.0,
+      "hitboxPixels": { "width": 150, "height": 50 }
+    },
+    {
+      "id": "BOW_SHOOT1",
+      "name": "Tir à l'arc",
+      "kind": "projectile",
+      "durationSeconds": 1.08,
+      "damage": 0,
+      "cooldownSeconds": 2.2,
+      "hitboxPixels": { "width": 0, "height": 0 },
+      "projectile": {
+        "damage": 12,
+        "rangeTiles": 8,
+        "speedTilesPerSecond": 16,
+        "radiusTiles": 0.1,
+        "frameDurationsSeconds": [0.18, 0.1, 0.1, 0.1, 0.4, 0.05, 0.05, 0.1],
+        "releaseFrame": 5
+      }
+    }
+  ],
+  "tools": [
+    { "id": "AX01", "name": "Hache de guerre", "style": "oneHanded", "attacks": ["ONE_SLASH1", "ONE_SLASH2"] },
+    { "id": "MC01", "name": "Marteau de guerre", "style": "oneHanded", "attacks": ["ONE_SLASH1", "ONE_SLASH2"] },
+    { "id": "SW01", "name": "Epée", "style": "oneHanded", "attacks": ["ONE_SLASH1", "ONE_SLASH2"] },
+    { "id": "SW02", "name": "Epée lourde", "style": "oneHanded", "attacks": ["ONE_SLASH1", "ONE_SLASH2"] },
+    { "id": "SH01", "name": "Bouclier basique", "style": "shield", "attacks": ["ONE_DODGE"] },
+    { "id": "SH02", "name": "Bouclier moyen", "style": "shield", "attacks": ["ONE_DODGE"] },
+    { "id": "SH03", "name": "Bouclier lourd", "style": "shield", "attacks": ["ONE_DODGE"] },
+    { "id": "HB01", "name": "Hallebarde", "style": "polearm", "attacks": ["POL_SLASH1"] },
+    { "id": "BO02", "name": "Arc basique", "style": "bow", "attacks": ["BOW_SHOOT1"] },
+    { "id": "QV01", "name": "Carquois basique", "style": "quiver", "attacks": [] }
+  ],
+  "sets": [
+    { "primary": "SW01", "secondary": "SH01" },
+    { "primary": "HB01", "secondary": null },
+    { "primary": "BO02", "secondary": "QV01" }
+  ]
+}

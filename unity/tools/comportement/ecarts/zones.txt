@@ -1,0 +1,274 @@
+S zone-damien-java
+17 BUG-21 | dialogue damien 1 | = | = | =
+18 BUG-21 | dialogue damien 2 | = | = | =
+19 BUG-21 | dialogue damien 3 | = | = | =
+22 BUG-21 | - | = | = | =
+23 BUG-21 | - | = | = | =
+24 BUG-21 | - | = | = | =
+27 BUG-21 | - | = | = | =
+28 BUG-21 | - | = | = | =
+29 BUG-21 | - | = | = | =
+32 BUG-21 | - | = | = | =
+33 BUG-21 | - | = | = | =
+34 BUG-21 | - | = | = | =
+S zone-damien
+12 BUG-21 | - | = | = | =
+13 BUG-21 | - | = | = | =
+14 BUG-21 | - | = | = | =
+22 BUG-21 | dialogue damien 1 | = | = | =
+23 BUG-21 | dialogue damien 2 | = | = | =
+24 BUG-21 | dialogue damien 3 | = | = | =
+27 BUG-21 | dialogue damien 1 | = | = | =
+28 BUG-21 | dialogue damien 2 | = | = | =
+29 BUG-21 | dialogue damien 3 | = | = | =
+37 BUG-21 | dialogue damien 1 | = | = | =
+38 BUG-21 | dialogue damien 2 | = | = | =
+39 BUG-21 | dialogue damien 3 | = | = | =
+S zone-damien-diagonales
+2 BUG-21 | - | = | = | =
+3 BUG-21 | - | = | = | =
+4 BUG-21 | - | = | = | =
+27 BUG-21 | dialogue damien 1 | = | = | =
+28 BUG-21 | dialogue damien 2 | = | = | =
+29 BUG-21 | dialogue damien 3 | = | = | =
+32 BUG-21 | dialogue damien 1 | = | = | =
+33 BUG-21 | dialogue damien 2 | = | = | =
+34 BUG-21 | dialogue damien 3 | = | = | =
+37 BUG-21 | dialogue damien 1 | = | = | =
+38 BUG-21 | dialogue damien 2 | = | = | =
+39 BUG-21 | dialogue damien 3 | = | = | =
+S zone-duc-michel
+20 BUG-21 | - | = | = | =
+21 BUG-21 | - | = | = | =
+22 BUG-21 | - | = | = | =
+23 BUG-21 | - | = | = | =
+24 BUG-21 | - | = | = | =
+25 BUG-21 | - | = | = | =
+26 BUG-21 | - | = | = | =
+38 BUG-21 | dialogue duc-michel-proposition 1 | = | = | =
+39 BUG-21 | dialogue duc-michel-proposition 2 | = | = | =
+40 BUG-21 | dialogue duc-michel-proposition 3 | = | = | =
+41 BUG-21 | dialogue duc-michel-proposition 4 | = | = | =
+42 BUG-21 | dialogue duc-michel-proposition 5 | = | = | =
+43 BUG-21 | dialogue duc-michel-proposition 6 | = | = | =
+44 BUG-21 | dialogue duc-michel-proposition 7 | = | = | =
+47 BUG-21 | dialogue duc-michel-proposition 1 | = | = | =
+48 BUG-21 | dialogue duc-michel-proposition 2 | = | = | =
+49 BUG-21 | dialogue duc-michel-proposition 3 | = | = | =
+50 BUG-21 | dialogue duc-michel-proposition 4 | = | = | =
+51 BUG-21 | dialogue duc-michel-proposition 5 | = | = | =
+52 BUG-21 | dialogue duc-michel-proposition 6 | = | = | =
+53 BUG-21 | dialogue duc-michel-proposition 7 | = | = | =
+65 BUG-21 | dialogue duc-michel-proposition 1 | = | = | =
+66 BUG-21 | dialogue duc-michel-proposition 2 | = | = | =
+67 BUG-21 | dialogue duc-michel-proposition 3 | = | = | =
+68 BUG-21 | dialogue duc-michel-proposition 4 | = | = | =
+69 BUG-21 | dialogue duc-michel-proposition 5 | = | = | =
+70 BUG-21 | dialogue duc-michel-proposition 6 | = | = | =
+71 BUG-21 | dialogue duc-michel-proposition 7 | = | = | =
+S zone-morgane
+12 BUG-21 | - | = | = | =
+13 BUG-21 | - | = | = | =
+14 BUG-21 | - | = | = | =
+22 BUG-21 | dialogue morgane 1 | = | = | =
+23 BUG-21 | dialogue morgane 2 | = | = | =
+24 BUG-21 | dialogue morgane 3 | = | = | =
+27 BUG-21 | dialogue morgane 1 | = | = | =
+28 BUG-21 | dialogue morgane 2 | = | = | =
+29 BUG-21 | dialogue morgane 3 | = | = | =
+37 BUG-21 | dialogue morgane 1 | = | = | =
+38 BUG-21 | dialogue morgane 2 | = | = | =
+39 BUG-21 | dialogue morgane 3 | = | = | =
+S zone-fostine
+12 BUG-21 | - | = | = | =
+13 BUG-21 | - | = | = | =
+14 BUG-21 | - | = | = | =
+22 BUG-21 | dialogue fostine 1 | = | = | =
+23 BUG-21 | dialogue fostine 2 | = | = | =
+24 BUG-21 | dialogue fostine 3 | = | = | =
+27 BUG-21 | dialogue fostine 1 | = | = | =
+28 BUG-21 | dialogue fostine 2 | = | = | =
+29 BUG-21 | dialogue fostine 3 | = | = | =
+37 BUG-21 | dialogue fostine 1 | = | = | =
+38 BUG-21 | dialogue fostine 2 | = | = | =
+39 BUG-21 | dialogue fostine 3 | = | = | =
+S zone-pierre
+12 BUG-21 | - | = | = | =
+13 BUG-21 | - | = | = | =
+14 BUG-21 | - | = | = | =
+22 BUG-21 | dialogue pierre 1 | = | = | =
+23 BUG-21 | dialogue pierre 2 | = | = | =
+24 BUG-21 | dialogue pierre 3 | = | = | =
+27 BUG-21 | dialogue pierre 1 | = | = | =
+28 BUG-21 | dialogue pierre 2 | = | = | =
+29 BUG-21 | dialogue pierre 3 | = | = | =
+37 BUG-21 | dialogue pierre 1 | = | = | =
+38 BUG-21 | dialogue pierre 2 | = | = | =
+39 BUG-21 | dialogue pierre 3 | = | = | =
+S zone-marie
+12 BUG-21 | - | = | = | =
+13 BUG-21 | - | = | = | =
+14 BUG-21 | - | = | = | =
+22 BUG-21 | dialogue marie 1 | = | = | =
+23 BUG-21 | dialogue marie 2 | = | = | =
+24 BUG-21 | dialogue marie 3 | = | = | =
+27 BUG-21 | dialogue marie 1 | = | = | =
+28 BUG-21 | dialogue marie 2 | = | = | =
+29 BUG-21 | dialogue marie 3 | = | = | =
+37 BUG-21 | dialogue marie 1 | = | = | =
+38 BUG-21 | dialogue marie 2 | = | = | =
+39 BUG-21 | dialogue marie 3 | = | = | =
+S zone-jean
+12 BUG-21 | - | = | = | =
+13 BUG-21 | - | = | = | =
+14 BUG-21 | - | = | = | =
+22 BUG-21 | dialogue jean 1 | = | = | =
+23 BUG-21 | dialogue jean 2 | = | = | =
+24 BUG-21 | dialogue jean 3 | = | = | =
+27 BUG-21 | dialogue jean 1 | = | = | =
+28 BUG-21 | dialogue jean 2 | = | = | =
+29 BUG-21 | dialogue jean 3 | = | = | =
+37 BUG-21 | dialogue jean 1 | = | = | =
+38 BUG-21 | dialogue jean 2 | = | = | =
+39 BUG-21 | dialogue jean 3 | = | = | =
+S zone-luc
+12 BUG-21 | - | = | = | =
+13 BUG-21 | - | = | = | =
+14 BUG-21 | - | = | = | =
+22 BUG-21 | dialogue luc 1 | = | = | =
+23 BUG-21 | dialogue luc 2 | = | = | =
+24 BUG-21 | dialogue luc 3 | = | = | =
+27 BUG-21 | dialogue luc 1 | = | = | =
+28 BUG-21 | dialogue luc 2 | = | = | =
+29 BUG-21 | dialogue luc 3 | = | = | =
+37 BUG-21 | dialogue luc 1 | = | = | =
+38 BUG-21 | dialogue luc 2 | = | = | =
+39 BUG-21 | dialogue luc 3 | = | = | =
+S zone-paul
+12 BUG-21 | - | = | = | =
+13 BUG-21 | - | = | = | =
+14 BUG-21 | - | = | = | =
+22 BUG-21 | dialogue paul 1 | = | = | =
+23 BUG-21 | dialogue paul 2 | = | = | =
+24 BUG-21 | dialogue paul 3 | = | = | =
+27 BUG-21 | dialogue paul 1 | = | = | =
+28 BUG-21 | dialogue paul 2 | = | = | =
+29 BUG-21 | dialogue paul 3 | = | = | =
+37 BUG-21 | dialogue paul 1 | = | = | =
+38 BUG-21 | dialogue paul 2 | = | = | =
+39 BUG-21 | dialogue paul 3 | = | = | =
+S zone-claude
+12 BUG-21 | - | = | = | =
+13 BUG-21 | - | = | = | =
+14 BUG-21 | - | = | = | =
+22 BUG-21 | dialogue claude 1 | = | = | =
+23 BUG-21 | dialogue claude 2 | = | = | =
+24 BUG-21 | dialogue claude 3 | = | = | =
+27 BUG-21 | dialogue claude 1 | = | = | =
+28 BUG-21 | dialogue claude 2 | = | = | =
+29 BUG-21 | dialogue claude 3 | = | = | =
+37 BUG-21 | dialogue claude 1 | = | = | =
+38 BUG-21 | dialogue claude 2 | = | = | =
+39 BUG-21 | dialogue claude 3 | = | = | =
+S zone-gaspard
+12 BUG-21 | - | = | = | =
+13 BUG-21 | - | = | = | =
+14 BUG-21 | - | = | = | =
+22 BUG-21 | dialogue gaspard 1 | = | = | =
+23 BUG-21 | dialogue gaspard 2 | = | = | =
+24 BUG-21 | dialogue gaspard 3 | = | = | =
+27 BUG-21 | dialogue gaspard 1 | = | = | =
+28 BUG-21 | dialogue gaspard 2 | = | = | =
+29 BUG-21 | dialogue gaspard 3 | = | = | =
+37 BUG-21 | dialogue gaspard 1 | = | = | =
+38 BUG-21 | dialogue gaspard 2 | = | = | =
+39 BUG-21 | dialogue gaspard 3 | = | = | =
+S zone-marchand-java
+2 BUG-20 BUG-21 | achat 0 c 0 0 [lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1] | = | = | =
+5 BUG-20 | achat 0 c 0 0 [lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1] | = | = | =
+8 BUG-20 | achat 0 c 0 0 [lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1] | = | = | =
+11 BUG-20 BUG-21 | achat 0 c 0 0 [lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1] | = | = | =
+S zone-marchand
+14 BUG-20 BUG-21 | achat 0 c 0 0 [lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1] | = | = | =
+17 BUG-20 BUG-21 | achat 0 c 0 0 [lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1] | = | = | =
+20 BUG-20 | achat 0 c 0 0 [lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1] | = | = | =
+23 BUG-20 BUG-21 | achat 0 c 0 0 [lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1] | = | = | =
+S zone-herbes
+4 CHOIX-34 | = | = | herbe-soin=1 | =
+5 CHOIX-34 | = | = | herbe-soin=1 | =
+6 CHOIX-34 | = | = | herbe-soin=1 | =
+7 CHOIX-34 | = | = | herbe-soin=1 | =
+8 CHOIX-34 | = | = | herbe-soin=2 | =
+9 CHOIX-34 | = | = | herbe-soin=2 | =
+10 CHOIX-34 | = | = | herbe-soin=2 | =
+11 CHOIX-34 | = | = | herbe-soin=2 | =
+12 CHOIX-34 | = | = | herbe-soin=3 | =
+13 CHOIX-34 | = | = | herbe-soin=3 | =
+14 CHOIX-34 | = | = | herbe-soin=3 | =
+15 CHOIX-34 | = | = | herbe-soin=3 | =
+16 CHOIX-34 | = | = | herbe-soin=4 | =
+17 CHOIX-34 | = | = | herbe-soin=4 | =
+18 CHOIX-34 | = | = | herbe-soin=4 | =
+19 CHOIX-34 | = | = | herbe-soin=4 | =
+20 CHOIX-34 | = | = | herbe-soin=5 | =
+21 CHOIX-34 | = | = | herbe-soin=5 | =
+22 CHOIX-34 | = | = | herbe-soin=5 | =
+23 CHOIX-34 | = | = | herbe-soin=5 | =
+24 CHOIX-34 | = | = | herbe-soin=6 | =
+25 CHOIX-34 | = | = | herbe-soin=6 | =
+26 CHOIX-34 | = | = | herbe-soin=6 | =
+27 CHOIX-34 | = | = | herbe-soin=6 | =
+28 CHOIX-34 | = | = | herbe-soin=7 | =
+29 CHOIX-34 | = | = | herbe-soin=7 | =
+30 CHOIX-34 | = | = | herbe-soin=7 | =
+31 CHOIX-34 | = | = | herbe-soin=7 | =
+32 CHOIX-34 | = | = | herbe-soin=8 | =
+33 CHOIX-34 | = | = | herbe-soin=8 | =
+34 CHOIX-34 | = | = | herbe-soin=8 | =
+35 CHOIX-34 | = | = | herbe-soin=8 | =
+36 CHOIX-34 | = | = | herbe-soin=9 | =
+37 CHOIX-34 | = | = | herbe-soin=9 | =
+38 CHOIX-34 | = | = | herbe-soin=9 | =
+39 CHOIX-34 | = | = | herbe-soin=9 | =
+40 CHOIX-34 | = | = | herbe-soin=10 | =
+41 CHOIX-34 | = | = | herbe-soin=10 | =
+42 CHOIX-34 | = | = | herbe-soin=10 | =
+43 CHOIX-34 | = | = | herbe-soin=10 | =
+44 CHOIX-34 | = | = | herbe-soin=11 | =
+45 CHOIX-34 | = | = | herbe-soin=11 | =
+46 CHOIX-34 | = | = | herbe-soin=11 | =
+47 CHOIX-34 | = | = | herbe-soin=11 | =
+48 CHOIX-34 | = | = | herbe-soin=12 | =
+S marge-damien
+3 BUG-21 CHOIX-76 | dialogue damien 1 | = | = | =
+4 BUG-21 CHOIX-76 | dialogue damien 2 | = | = | =
+5 BUG-21 CHOIX-76 | dialogue damien 3 | = | = | =
+S marge-marchand
+3 BUG-20 BUG-21 CHOIX-76 | achat 0 c 0 0 [lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1] | = | = | =
+S marge-tableau
+3 CHOIX-76 | tableau 2,3,4,5,6,7,8 | = | = | =
+S deux-pnj-java
+3 BUG-21 CHOIX-17 | dialogue damien 1 | = | = | =
+4 BUG-21 CHOIX-17 | dialogue damien 2 | = | = | =
+5 BUG-21 CHOIX-17 | dialogue damien 3 | = | = | =
+S deux-pnj
+3 BUG-21 CHOIX-17 | dialogue damien 1 | = | = | =
+4 BUG-21 CHOIX-17 | dialogue damien 2 | = | = | =
+5 BUG-21 CHOIX-17 | dialogue damien 3 | = | = | =
+S deux-pnj-marge
+4 BUG-21 CHOIX-17 CHOIX-76 | dialogue damien 1 | = | = | =
+5 BUG-21 CHOIX-17 CHOIX-76 | dialogue damien 2 | = | = | =
+6 BUG-21 CHOIX-17 CHOIX-76 | dialogue damien 3 | = | = | =
+S pnj-et-tableau
+3 BUG-21 CHOIX-17 | tableau 2,3,4,5,6,7,8 | = | = | =
+4 BUG-21 CHOIX-17 | - | = | = | =
+5 BUG-21 CHOIX-17 | - | = | = | =
+6 BUG-21 CHOIX-17 | - | = | = | =
+9 CHOIX-17 | dialogue damien 1 | = | = | =
+S pnj-et-marchand
+3 BUG-21 CHOIX-17 | achat 0 c 0 0 [lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1] | = | = | =
+4 BUG-21 CHOIX-17 | - | = | = | =
+5 BUG-21 CHOIX-17 | - | = | = | =
+6 BUG-21 CHOIX-17 | - | = | = | =
+S diaporama-et-pnj
+3 CHOIX-17 | dialogue luc 1 | = | = | =

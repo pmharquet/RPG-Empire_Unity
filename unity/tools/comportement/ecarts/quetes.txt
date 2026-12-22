@@ -1,0 +1,1163 @@
+S duc-accepter
+9 BUG-02 | = | 1:1,0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:1,0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:1,0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:1,0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:1,0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+14 BUG-02 CHOIX-27 | dialogue duc-michel-en-cours 1 | 1:1,0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+15 BUG-02 CHOIX-27 | - | 1:1,0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+16 BUG-02 CHOIX-27 | dialogue duc-michel-en-cours 1 | 1:1,0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S duc-O-trop-tot
+3 BUG-09 | dialogue duc-michel-proposition 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+4 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-09 | dialogue duc-michel-proposition 4 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S duc-N-trop-tot
+3 BUG-09 | dialogue duc-michel-proposition 1 | = | = | =
+8 BUG-09 | dialogue duc-michel-proposition 4 | = | = | =
+S duc-refuser-puis-accepter
+17 BUG-02 | = | 1:1,0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S duc-F-pendant
+5 CHOIX-45 | dialogue duc-michel-proposition 3 | = | = | =
+6 CHOIX-45 | dialogue duc-michel-proposition 3 | = | = | =
+7 CHOIX-45 | dialogue duc-michel-proposition 4 | = | = | =
+S duc-echap
+5 CHOIX-19 | - | = | = | =
+6 CHOIX-19 | pause Reprendre | = | = | =
+7 CHOIX-19 | pause Reprendre | = | = | =
+8 CHOIX-19 | - | = | = | =
+S duc-espace
+3 CHOIX-65 | dialogue duc-michel-proposition 2 | = | = | =
+4 CHOIX-65 | dialogue duc-michel-proposition 3 | = | = | =
+5 CHOIX-65 | dialogue duc-michel-proposition 4 | = | = | =
+S duc-journal-pendant
+3 CHOIX-18/24 | dialogue duc-michel-proposition 1 | = | = | =
+S duc-complet
+9 BUG-02 | = | 1:1,0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:1,1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:1,2 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:1,3 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:1,4 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:1,5 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+15 BUG-02 | = | 1:1,6 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+16 BUG-02 | = | 1:1,7 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+17 BUG-02 | = | 1:1,8 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+18 BUG-02 | = | 1:1,9 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+19 BUG-02 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+20 BUG-02 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+21 BUG-02 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+22 BUG-02 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+23 BUG-02 CHOIX-27 | dialogue duc-michel-a-rendre 1 | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+24 BUG-02 CHOIX-27 | dialogue duc-michel-a-rendre 2 | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+25 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+26 BUG-02 CHOIX-27 | journal vide | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+27 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+28 BUG-02 CHOIX-27 | dialogue duc-michel-rendue 1 | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+29 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+30 BUG-02 CHOIX-27 | dialogue duc-michel-rendue 1 | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+31 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+32 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+33 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+34 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+35 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+36 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+37 BUG-02 CHOIX-27 | = | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+S duc-9-peaux
+9 BUG-02 | = | 1:1,0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:1,9 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 CHOIX-27 | dialogue duc-michel-en-cours 1 | 1:1,9 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 CHOIX-27 | - | 1:1,9 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+13 BUG-02 CHOIX-27 | - | 1:1,9 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+14 BUG-02 CHOIX-27 | - | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+15 BUG-02 CHOIX-27 | dialogue duc-michel-a-rendre 1 | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+16 BUG-02 CHOIX-27 | dialogue duc-michel-a-rendre 2 | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+17 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+S duc-peaux-avant
+9 BUG-02 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 CHOIX-27 | dialogue duc-michel-a-rendre 1 | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 CHOIX-27 | dialogue duc-michel-a-rendre 2 | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 peau-gobelin=2 | =
+S duc-rendre-echap
+9 BUG-02 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 CHOIX-27 | dialogue duc-michel-a-rendre 1 | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 CHOIX-27 | dialogue duc-michel-a-rendre 2 | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 CHOIX-19 | - | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+13 BUG-02 CHOIX-19 | pause Reprendre | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+14 BUG-02 CHOIX-19 | pause Reprendre | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+15 BUG-02 CHOIX-19 | - | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+16 BUG-02 CHOIX-19 | - | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S duc-gobelins
+9 BUG-02 | = | 1:1,0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 BUG-03 CHOIX-35 | = | 1:1,1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=1 oreille-gobelin=1 | =
+11 BUG-02 BUG-03 CHOIX-35 | = | 1:1,2 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=2 oreille-gobelin=2 | =
+12 BUG-02 BUG-03 CHOIX-35 | = | 1:1,3 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=3 oreille-gobelin=3 | =
+13 BUG-02 BUG-03 CHOIX-35 | = | 1:1,4 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=4 oreille-gobelin=4 | =
+14 BUG-02 BUG-03 CHOIX-35 | = | 1:1,5 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=5 oreille-gobelin=5 | =
+15 BUG-02 BUG-03 CHOIX-35 | = | 1:1,6 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=6 oreille-gobelin=6 | =
+16 BUG-02 BUG-03 CHOIX-35 | = | 1:1,7 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=7 oreille-gobelin=7 | =
+17 BUG-02 BUG-03 CHOIX-35 | = | 1:1,8 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=8 oreille-gobelin=8 | =
+18 BUG-02 BUG-03 CHOIX-35 | = | 1:1,9 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=9 oreille-gobelin=9 | =
+19 BUG-02 BUG-03 CHOIX-35 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 oreille-gobelin=10 | =
+20 BUG-02 BUG-03 CHOIX-27 CHOIX-35 | dialogue duc-michel-a-rendre 1 | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 oreille-gobelin=10 | =
+21 BUG-02 BUG-03 CHOIX-27 CHOIX-35 | dialogue duc-michel-a-rendre 2 | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 oreille-gobelin=10 | =
+22 BUG-02 BUG-03 CHOIX-27 CHOIX-35 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 oreille-gobelin=10 | =
+S damien-O
+3 BUG-09 | dialogue damien 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+4 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-09 | dialogue damien 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S morgane-O
+3 BUG-09 | dialogue morgane 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+4 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-09 | dialogue morgane 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S fostine-O
+3 BUG-09 | dialogue fostine 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+4 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-09 | dialogue fostine 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S pierre-O
+3 BUG-09 | dialogue pierre 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+4 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-09 | dialogue pierre 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S marie-O
+3 BUG-09 | dialogue marie 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+4 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-09 | dialogue marie 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S jean-O
+3 BUG-09 | dialogue jean 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+4 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-09 | dialogue jean 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S luc-O
+3 BUG-09 | dialogue luc 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+4 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-09 | dialogue luc 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S paul-O
+3 BUG-09 | dialogue paul 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+4 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-09 | dialogue paul 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S claude-O
+3 BUG-09 | dialogue claude 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+4 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-09 | dialogue claude 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S gaspard-O
+3 BUG-09 | dialogue gaspard 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+4 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-09 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-09 | dialogue gaspard 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S damien-duc-a-rendre
+9 BUG-02 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+15 BUG-02 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+16 BUG-02 BUG-09 | dialogue damien 1 | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S quete-2
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:1,1 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:1,2 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:1,3 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:1,4 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+16 BUG-02 | = | 1:0 2:P 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+17 BUG-02 | tableau 2,3,4,5,6,7,8 | 1:0 2:P 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+18 BUG-02 | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:P 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+19 BUG-02 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+20 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+21 BUG-02 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+22 BUG-02 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+23 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+24 BUG-02 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+25 BUG-02 CHOIX-33 | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+26 BUG-02 CHOIX-33 | tableau 3,4,5,6,7,8 | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+27 BUG-02 CHOIX-33 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+28 BUG-02 CHOIX-33 CHOIX-74 | journal 2 | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+29 BUG-02 CHOIX-33 | journal 2* | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+30 BUG-02 CHOIX-33 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+S quete-2-trop-tot
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,1 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,2 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,3 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:1,4 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:1,4 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:1,4 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:1,4 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:1,4 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:1,4 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:1,4 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+16 BUG-02 | = | 1:0 2:1,4 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+17 BUG-02 | = | 1:0 2:P 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+18 BUG-02 | tableau 2,4,5,6,7,8 | 1:0 2:P 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+19 BUG-02 | tableau 2*,4,5,6,7,8 | 1:0 2:P 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+20 BUG-02 | = | 1:0 2:P 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+S quete-3
+6 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+13 BUG-02 BUG-03 | = | 1:0 2:0 3:1,1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=1 | =
+14 BUG-02 BUG-03 | = | 1:0 2:0 3:1,2 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=2 | =
+15 BUG-02 BUG-03 | = | 1:0 2:0 3:1,3 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=3 | =
+16 BUG-02 BUG-03 | = | 1:0 2:0 3:1,4 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=4 | =
+17 BUG-02 BUG-03 | = | 1:0 2:0 3:P 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+18 BUG-02 BUG-03 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:P 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+19 BUG-02 BUG-03 | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:P 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+20 BUG-02 BUG-03 | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:P 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+21 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=300 peau-lapin=5 | =
+22 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=300 peau-lapin=5 | =
+23 BUG-02 BUG-03 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=300 peau-lapin=5 | =
+24 BUG-02 BUG-03 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=300 peau-lapin=5 | =
+25 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=300 peau-lapin=5 | =
+26 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=300 peau-lapin=5 | =
+27 BUG-02 BUG-03 CHOIX-33 | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=300 peau-lapin=5 | =
+28 BUG-02 BUG-03 CHOIX-33 | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=300 peau-lapin=5 | =
+29 BUG-02 BUG-03 CHOIX-33 | tableau 2,4,5,6,7,8 | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=300 peau-lapin=5 | =
+30 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=300 peau-lapin=5 | =
+31 BUG-02 BUG-03 CHOIX-33 CHOIX-74 | journal 3 | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=300 peau-lapin=5 | =
+32 BUG-02 BUG-03 CHOIX-33 | journal 3* | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=300 peau-lapin=5 | =
+33 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=300 peau-lapin=5 | =
+S quete-3-trop-tot
+5 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 BUG-03 | = | 1:0 2:0 3:1,1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=1 | =
+8 BUG-02 BUG-03 | = | 1:0 2:0 3:1,2 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=2 | =
+9 BUG-02 BUG-03 | = | 1:0 2:0 3:1,3 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=3 | =
+10 BUG-02 BUG-03 | = | 1:0 2:0 3:1,4 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=4 | =
+11 BUG-02 BUG-03 | = | 1:0 2:0 3:1,4 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=4 | =
+12 BUG-02 BUG-03 | = | 1:0 2:0 3:1,4 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=4 | =
+13 BUG-02 BUG-03 | = | 1:0 2:0 3:1,4 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=4 | =
+14 BUG-02 BUG-03 | = | 1:0 2:0 3:1,4 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=4 | =
+15 BUG-02 BUG-03 | = | 1:0 2:0 3:1,4 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=4 | =
+16 BUG-02 BUG-03 | = | 1:0 2:0 3:1,4 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=4 | =
+17 BUG-02 BUG-03 | = | 1:0 2:0 3:1,4 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=4 | =
+18 BUG-02 BUG-03 | = | 1:0 2:0 3:1,4 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=4 | =
+19 BUG-02 BUG-03 | = | 1:0 2:0 3:P 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+20 BUG-02 BUG-03 | tableau 2,3,5,6,7,8 | 1:0 2:0 3:P 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+21 BUG-02 BUG-03 | tableau 2*,3,5,6,7,8 | 1:0 2:0 3:P 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+22 BUG-02 BUG-03 | tableau 2,3*,5,6,7,8 | 1:0 2:0 3:P 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+23 BUG-02 BUG-03 | = | 1:0 2:0 3:P 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+S quete-4
+7 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+14 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,1 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=1 | =
+15 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,2 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=2 | =
+16 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,3 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=3 | =
+17 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,4 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=4 | =
+18 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:P 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=5 | =
+19 BUG-02 BUG-03 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:P 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=5 | =
+20 BUG-02 BUG-03 | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:0 4:P 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=5 | =
+21 BUG-02 BUG-03 | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:P 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=5 | =
+22 BUG-02 BUG-03 | tableau 2,3,4*,5,6,7,8 detail | 1:0 2:0 3:0 4:P 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=5 | =
+23 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=400 peau-lapin-cornu=5 | =
+24 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=400 peau-lapin-cornu=5 | =
+25 BUG-02 BUG-03 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=400 peau-lapin-cornu=5 | =
+26 BUG-02 BUG-03 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=400 peau-lapin-cornu=5 | =
+27 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=400 peau-lapin-cornu=5 | =
+28 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=400 peau-lapin-cornu=5 | =
+29 BUG-02 BUG-03 CHOIX-33 | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=400 peau-lapin-cornu=5 | =
+30 BUG-02 BUG-03 CHOIX-33 | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=400 peau-lapin-cornu=5 | =
+31 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4*,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=400 peau-lapin-cornu=5 | =
+32 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,5,6,7,8 | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=400 peau-lapin-cornu=5 | =
+33 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=400 peau-lapin-cornu=5 | =
+34 BUG-02 BUG-03 CHOIX-33 CHOIX-74 | journal 4 | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=400 peau-lapin-cornu=5 | =
+35 BUG-02 BUG-03 CHOIX-33 | journal 4* | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=400 peau-lapin-cornu=5 | =
+36 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=400 peau-lapin-cornu=5 | =
+S quete-4-trop-tot
+6 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,1 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=1 | =
+9 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,2 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=2 | =
+10 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,3 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=3 | =
+11 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,4 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=4 | =
+12 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,4 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=4 | =
+13 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,4 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=4 | =
+14 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,4 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=4 | =
+15 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,4 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=4 | =
+16 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,4 5:1,0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=4 | =
+17 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,4 5:1,0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=4 | =
+18 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,4 5:1,0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=4 | =
+19 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,4 5:1,0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=4 | =
+20 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:1,4 5:1,0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=4 | =
+21 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:P 5:1,0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=5 | =
+22 BUG-02 BUG-03 | tableau 2,3,4,6,7,8 | 1:0 2:0 3:0 4:P 5:1,0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=5 | =
+23 BUG-02 BUG-03 | tableau 2*,3,4,6,7,8 | 1:0 2:0 3:0 4:P 5:1,0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=5 | =
+24 BUG-02 BUG-03 | tableau 2,3*,4,6,7,8 | 1:0 2:0 3:0 4:P 5:1,0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=5 | =
+25 BUG-02 BUG-03 | tableau 2,3,4*,6,7,8 | 1:0 2:0 3:0 4:P 5:1,0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=5 | =
+26 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:P 5:1,0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=5 | =
+S quete-5
+8 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,1 6:0 7:0 8:0 | = | =
+16 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,2 6:0 7:0 8:0 | = | =
+17 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,3 6:0 7:0 8:0 | = | =
+18 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,4 6:0 7:0 8:0 | = | =
+19 BUG-02 | = | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | = | =
+20 BUG-02 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | = | =
+21 BUG-02 | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | = | =
+22 BUG-02 | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | = | =
+23 BUG-02 | tableau 2,3,4*,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | = | =
+24 BUG-02 | tableau 2,3,4,5*,6,7,8 detail | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | = | =
+25 BUG-02 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 | =
+26 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 | =
+27 BUG-02 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 | =
+28 BUG-02 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 | =
+29 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 | =
+30 BUG-02 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 | =
+31 BUG-02 CHOIX-33 | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 | =
+32 BUG-02 CHOIX-33 | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 | =
+33 BUG-02 CHOIX-33 | tableau 2,3,4*,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 | =
+34 BUG-02 CHOIX-33 | tableau 2,3,4,5*,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 | =
+35 BUG-02 CHOIX-33 | tableau 2,3,4,6,7,8 | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | piece-astrale=530 | =
+36 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | piece-astrale=530 | =
+37 BUG-02 CHOIX-33 CHOIX-74 | journal 5 | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | piece-astrale=530 | =
+38 BUG-02 CHOIX-33 | journal 5* | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | piece-astrale=530 | =
+39 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | piece-astrale=530 | =
+S quete-5-trop-tot
+7 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,1 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,2 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,3 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,4 6:0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,4 6:0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,4 6:0 7:0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,4 6:0 7:0 8:0 | = | =
+16 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,4 6:0 7:0 8:0 | = | =
+17 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,4 6:0 7:0 8:0 | = | =
+18 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,4 6:1,0 7:0 8:0 | = | =
+19 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,4 6:1,0 7:0 8:0 | = | =
+20 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,4 6:1,0 7:0 8:0 | = | =
+21 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,4 6:1,0 7:0 8:0 | = | =
+22 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,4 6:1,0 7:0 8:0 | = | =
+23 BUG-02 | = | 1:0 2:0 3:0 4:0 5:P 6:1,0 7:0 8:0 | = | =
+24 BUG-02 | tableau 2,3,4,5,7,8 | 1:0 2:0 3:0 4:0 5:P 6:1,0 7:0 8:0 | = | =
+25 BUG-02 | tableau 2*,3,4,5,7,8 | 1:0 2:0 3:0 4:0 5:P 6:1,0 7:0 8:0 | = | =
+26 BUG-02 | tableau 2,3*,4,5,7,8 | 1:0 2:0 3:0 4:0 5:P 6:1,0 7:0 8:0 | = | =
+27 BUG-02 | tableau 2,3,4*,5,7,8 | 1:0 2:0 3:0 4:0 5:P 6:1,0 7:0 8:0 | = | =
+28 BUG-02 | tableau 2,3,4,5*,7,8 | 1:0 2:0 3:0 4:0 5:P 6:1,0 7:0 8:0 | = | =
+29 BUG-02 | = | 1:0 2:0 3:0 4:0 5:P 6:1,0 7:0 8:0 | = | =
+S quete-6
+9 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | = | =
+16 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,1 7:0 8:0 | = | =
+17 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,2 7:0 8:0 | = | =
+18 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,3 7:0 8:0 | = | =
+19 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,4 7:0 8:0 | = | =
+20 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | = | =
+21 BUG-02 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | = | =
+22 BUG-02 | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | = | =
+23 BUG-02 | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | = | =
+24 BUG-02 | tableau 2,3,4*,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | = | =
+25 BUG-02 | tableau 2,3,4,5*,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | = | =
+26 BUG-02 | tableau 2,3,4,5,6*,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | = | =
+27 BUG-02 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 | =
+28 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 | =
+29 BUG-02 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 | =
+30 BUG-02 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 | =
+31 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 | =
+32 BUG-02 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 | =
+33 BUG-02 CHOIX-33 | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 | =
+34 BUG-02 CHOIX-33 | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 | =
+35 BUG-02 CHOIX-33 | tableau 2,3,4*,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 | =
+36 BUG-02 CHOIX-33 | tableau 2,3,4,5*,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 | =
+37 BUG-02 CHOIX-33 | tableau 2,3,4,5,6*,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 | =
+38 BUG-02 CHOIX-33 | tableau 2,3,4,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | piece-astrale=1000 | =
+39 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | piece-astrale=1000 | =
+40 BUG-02 CHOIX-33 CHOIX-74 | journal 6 | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | piece-astrale=1000 | =
+41 BUG-02 CHOIX-33 | journal 6* | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | piece-astrale=1000 | =
+42 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | piece-astrale=1000 | =
+S quete-6-trop-tot
+8 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,1 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,2 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,3 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,4 7:0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,4 7:0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,4 7:0 8:0 | = | =
+16 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,4 7:0 8:0 | = | =
+17 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,4 7:0 8:0 | = | =
+18 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,4 7:0 8:0 | = | =
+19 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,4 7:0 8:0 | = | =
+20 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,4 7:1,0 8:0 | = | =
+21 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,4 7:1,0 8:0 | = | =
+22 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,4 7:1,0 8:0 | = | =
+23 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,4 7:1,0 8:0 | = | =
+24 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,4 7:1,0 8:0 | = | =
+25 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:P 7:1,0 8:0 | = | =
+26 BUG-02 | tableau 2,3,4,5,6,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:1,0 8:0 | = | =
+27 BUG-02 | tableau 2*,3,4,5,6,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:1,0 8:0 | = | =
+28 BUG-02 | tableau 2,3*,4,5,6,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:1,0 8:0 | = | =
+29 BUG-02 | tableau 2,3,4*,5,6,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:1,0 8:0 | = | =
+30 BUG-02 | tableau 2,3,4,5*,6,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:1,0 8:0 | = | =
+31 BUG-02 | tableau 2,3,4,5,6*,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:1,0 8:0 | = | =
+32 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:P 7:1,0 8:0 | = | =
+S quete-7
+10 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,0 8:0 | = | =
+16 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,0 8:0 | = | =
+17 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,1 8:0 | piece-astrale=150 peau-lapin=1 | =
+18 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,2 8:0 | piece-astrale=150 peau-lapin=2 | =
+19 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,3 8:0 | piece-astrale=150 peau-lapin=3 | =
+20 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,4 8:0 | piece-astrale=150 peau-lapin=4 | =
+21 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,5 8:0 | piece-astrale=150 peau-lapin=5 | =
+22 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,6 8:0 | piece-astrale=150 peau-lapin=6 | =
+23 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,7 8:0 | piece-astrale=150 peau-lapin=7 | =
+24 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,8 8:0 | piece-astrale=150 peau-lapin=8 | =
+25 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,9 8:0 | piece-astrale=150 peau-lapin=9 | =
+26 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=150 peau-lapin=10 | =
+27 BUG-02 BUG-03 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=150 peau-lapin=10 | =
+28 BUG-02 BUG-03 | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=150 peau-lapin=10 | =
+29 BUG-02 BUG-03 | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=150 peau-lapin=10 | =
+30 BUG-02 BUG-03 | tableau 2,3,4*,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=150 peau-lapin=10 | =
+31 BUG-02 BUG-03 | tableau 2,3,4,5*,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=150 peau-lapin=10 | =
+32 BUG-02 BUG-03 | tableau 2,3,4,5,6*,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=150 peau-lapin=10 | =
+33 BUG-02 BUG-03 | tableau 2,3,4,5,6,7*,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=150 peau-lapin=10 | =
+34 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=200 peau-lapin=10 | =
+35 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=200 peau-lapin=10 | =
+36 BUG-02 BUG-03 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=200 peau-lapin=10 | =
+37 BUG-02 BUG-03 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=200 peau-lapin=10 | =
+38 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=200 peau-lapin=10 | =
+39 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=200 peau-lapin=10 | =
+40 BUG-02 BUG-03 CHOIX-33 | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=200 peau-lapin=10 | =
+41 BUG-02 BUG-03 CHOIX-33 | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=200 peau-lapin=10 | =
+42 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4*,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=200 peau-lapin=10 | =
+43 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5*,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=200 peau-lapin=10 | =
+44 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5,6*,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=200 peau-lapin=10 | =
+45 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5,6,7*,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=200 peau-lapin=10 | =
+46 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5,6,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,0 8:0 | piece-astrale=200 peau-lapin=10 | =
+47 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,0 8:0 | piece-astrale=200 peau-lapin=10 | =
+48 BUG-02 BUG-03 CHOIX-33 CHOIX-74 | journal 7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,0 8:0 | piece-astrale=200 peau-lapin=10 | =
+49 BUG-02 BUG-03 CHOIX-33 | journal 7* | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,0 8:0 | piece-astrale=200 peau-lapin=10 | =
+50 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,0 8:0 | piece-astrale=200 peau-lapin=10 | =
+S quete-7-trop-tot
+9 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,0 8:0 | = | =
+11 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,1 8:0 | piece-astrale=150 peau-lapin=1 | =
+12 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,2 8:0 | piece-astrale=150 peau-lapin=2 | =
+13 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,3 8:0 | piece-astrale=150 peau-lapin=3 | =
+14 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,4 8:0 | piece-astrale=150 peau-lapin=4 | =
+15 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,5 8:0 | piece-astrale=150 peau-lapin=5 | =
+16 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,6 8:0 | piece-astrale=150 peau-lapin=6 | =
+17 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,7 8:0 | piece-astrale=150 peau-lapin=7 | =
+18 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,8 8:0 | piece-astrale=150 peau-lapin=8 | =
+19 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,9 8:0 | piece-astrale=150 peau-lapin=9 | =
+20 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,9 8:0 | piece-astrale=150 peau-lapin=9 | =
+21 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,9 8:0 | piece-astrale=150 peau-lapin=9 | =
+22 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,9 8:0 | piece-astrale=150 peau-lapin=9 | =
+23 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,9 8:0 | piece-astrale=150 peau-lapin=9 | =
+24 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,9 8:0 | piece-astrale=150 peau-lapin=9 | =
+25 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,9 8:0 | piece-astrale=150 peau-lapin=9 | =
+26 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,9 8:0 | piece-astrale=150 peau-lapin=9 | =
+27 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,9 8:1,0 | piece-astrale=150 peau-lapin=9 | =
+28 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,9 8:1,0 | piece-astrale=150 peau-lapin=9 | =
+29 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,9 8:1,0 | piece-astrale=150 peau-lapin=9 | =
+30 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,9 8:1,0 | piece-astrale=150 peau-lapin=9 | =
+31 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,9 8:1,0 | piece-astrale=150 peau-lapin=9 | =
+32 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:1,0 | piece-astrale=150 peau-lapin=10 | =
+33 BUG-02 BUG-03 | tableau 2,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:1,0 | piece-astrale=150 peau-lapin=10 | =
+34 BUG-02 BUG-03 | tableau 2*,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:1,0 | piece-astrale=150 peau-lapin=10 | =
+35 BUG-02 BUG-03 | tableau 2,3*,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:1,0 | piece-astrale=150 peau-lapin=10 | =
+36 BUG-02 BUG-03 | tableau 2,3,4*,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:1,0 | piece-astrale=150 peau-lapin=10 | =
+37 BUG-02 BUG-03 | tableau 2,3,4,5*,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:1,0 | piece-astrale=150 peau-lapin=10 | =
+38 BUG-02 BUG-03 | tableau 2,3,4,5,6*,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:1,0 | piece-astrale=150 peau-lapin=10 | =
+39 BUG-02 BUG-03 | tableau 2,3,4,5,6,7* | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:1,0 | piece-astrale=150 peau-lapin=10 | =
+40 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:1,0 | piece-astrale=150 peau-lapin=10 | =
+S quete-8
+11 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+12 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+13 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+14 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+15 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+16 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+17 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+18 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,1 | = | =
+19 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,2 | = | =
+20 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,3 | = | =
+21 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | = | =
+22 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+23 BUG-02 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+24 BUG-02 | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+25 BUG-02 | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+26 BUG-02 | tableau 2,3,4*,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+27 BUG-02 | tableau 2,3,4,5*,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+28 BUG-02 | tableau 2,3,4,5,6*,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+29 BUG-02 | tableau 2,3,4,5,6,7*,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+30 BUG-02 | tableau 2,3,4,5,6,7,8* detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+31 BUG-02 CHOIX-32 | tableau 2,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+32 BUG-02 CHOIX-32 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+33 BUG-02 CHOIX-32 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+34 BUG-02 CHOIX-32 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+35 BUG-02 CHOIX-32 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+36 BUG-02 CHOIX-32 | tableau 2,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+37 BUG-02 CHOIX-32 | tableau 2*,3,4,5,6,7 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+38 BUG-02 CHOIX-32 | tableau 2,3*,4,5,6,7 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+39 BUG-02 CHOIX-32 | tableau 2,3,4*,5,6,7 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+40 BUG-02 CHOIX-32 | tableau 2,3,4,5*,6,7 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+41 BUG-02 CHOIX-32 | tableau 2,3,4,5,6*,7 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+42 BUG-02 CHOIX-32 | tableau 2,3,4,5,6,7* detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+43 BUG-02 CHOIX-32 | tableau 2*,3,4,5,6,7 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+44 BUG-02 CHOIX-32 | tableau 3,4,5,6,7 | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+45 BUG-02 CHOIX-32 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+46 BUG-02 CHOIX-32 | journal 2 | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+47 BUG-02 CHOIX-32 | journal 2* | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+48 BUG-02 CHOIX-32 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 | =
+S quete-8-trop-tot
+10 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+11 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+12 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,1 | = | =
+13 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,2 | = | =
+14 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,3 | = | =
+15 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | = | =
+16 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | = | =
+17 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | = | =
+18 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | = | =
+19 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | = | =
+20 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | = | =
+21 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | = | =
+22 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | = | =
+23 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | = | =
+24 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:1,4 | = | =
+25 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:1,4 | = | =
+26 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:1,4 | = | =
+27 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:1,4 | = | =
+28 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:1,4 | = | =
+29 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+30 BUG-02 | tableau 3,4,5,6,7,8 | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+31 BUG-02 | tableau 3*,4,5,6,7,8 | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+32 BUG-02 | tableau 3,4*,5,6,7,8 | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+33 BUG-02 | tableau 3,4,5*,6,7,8 | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+34 BUG-02 | tableau 3,4,5,6*,7,8 | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+35 BUG-02 | tableau 3,4,5,6,7*,8 | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+36 BUG-02 | tableau 3,4,5,6,7,8* | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+37 BUG-02 | tableau 3*,4,5,6,7,8 | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+38 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+S quete-2-objets-avant
+4 BUG-02 | tableau 2,3,4,5,6,7,8 | 1:0 2:P 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | tableau 2*,3,4,5,6,7,8 | 1:0 2:P 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 herbe-soin=6 | =
+7 BUG-02 CHOIX-33 | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 herbe-soin=6 | =
+8 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 herbe-soin=6 | =
+9 BUG-02 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 herbe-soin=6 | =
+10 BUG-02 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 herbe-soin=6 | =
+11 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 herbe-soin=6 | =
+S quete-5-objets-avant
+7 BUG-02 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | = | =
+8 BUG-02 | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | = | =
+9 BUG-02 | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | = | =
+10 BUG-02 | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | = | =
+11 BUG-02 | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | = | =
+12 BUG-02 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 oreille-gobelin=6 | =
+13 BUG-02 CHOIX-33 | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 oreille-gobelin=6 | =
+14 BUG-02 CHOIX-33 | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 oreille-gobelin=6 | =
+15 BUG-02 CHOIX-33 | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 oreille-gobelin=6 | =
+16 BUG-02 CHOIX-33 | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 oreille-gobelin=6 | =
+17 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 oreille-gobelin=6 | =
+18 BUG-02 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 oreille-gobelin=6 | =
+19 BUG-02 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 oreille-gobelin=6 | =
+20 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 oreille-gobelin=6 | =
+S quete-6-objets-avant
+8 BUG-02 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | = | =
+9 BUG-02 | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | = | =
+10 BUG-02 | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | = | =
+11 BUG-02 | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | = | =
+12 BUG-02 | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | = | =
+13 BUG-02 | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | = | =
+14 BUG-02 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 peau-orc=6 | =
+15 BUG-02 CHOIX-33 | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 peau-orc=6 | =
+16 BUG-02 CHOIX-33 | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 peau-orc=6 | =
+17 BUG-02 CHOIX-33 | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 peau-orc=6 | =
+18 BUG-02 CHOIX-33 | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 peau-orc=6 | =
+19 BUG-02 CHOIX-33 | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 peau-orc=6 | =
+20 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 peau-orc=6 | =
+21 BUG-02 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 peau-orc=6 | =
+22 BUG-02 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 peau-orc=6 | =
+23 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 peau-orc=6 | =
+S quete-8-objets-avant
+10 BUG-02 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+11 BUG-02 | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+12 BUG-02 | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+13 BUG-02 | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+14 BUG-02 | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+15 BUG-02 | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+16 BUG-02 | tableau 2,3,4,5,6,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+17 BUG-02 | tableau 2,3,4,5,6,7,8* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+18 BUG-02 CHOIX-32 | tableau 2,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 pioche=6 | =
+19 BUG-02 CHOIX-32 | tableau 2*,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 pioche=6 | =
+20 BUG-02 CHOIX-32 | tableau 2,3*,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 pioche=6 | =
+21 BUG-02 CHOIX-32 | tableau 2,3,4*,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 pioche=6 | =
+22 BUG-02 CHOIX-32 | tableau 2,3,4,5*,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 pioche=6 | =
+23 BUG-02 CHOIX-32 | tableau 2,3,4,5,6*,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 pioche=6 | =
+24 BUG-02 CHOIX-32 | tableau 2,3,4,5,6,7* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 pioche=6 | =
+25 BUG-02 CHOIX-32 | tableau 2*,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 pioche=6 | =
+26 BUG-02 CHOIX-32 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 pioche=6 | =
+27 BUG-02 CHOIX-32 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 pioche=6 | =
+28 BUG-02 CHOIX-32 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 pioche=6 | =
+29 BUG-02 CHOIX-32 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:R | piece-astrale=350 pioche=6 | =
+S quete-5-gobelins
+7 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+9 BUG-02 BUG-03 CHOIX-35 | = | 1:0 2:0 3:0 4:0 5:1,1 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=1 oreille-gobelin=1 | =
+10 BUG-02 BUG-03 CHOIX-35 | = | 1:0 2:0 3:0 4:0 5:1,2 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=2 oreille-gobelin=2 | =
+11 BUG-02 BUG-03 CHOIX-35 | = | 1:0 2:0 3:0 4:0 5:1,3 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=3 oreille-gobelin=3 | =
+12 BUG-02 BUG-03 CHOIX-35 | = | 1:0 2:0 3:0 4:0 5:1,4 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=4 oreille-gobelin=4 | =
+13 BUG-02 BUG-03 CHOIX-35 | = | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=5 oreille-gobelin=5 | =
+14 BUG-02 BUG-03 CHOIX-35 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=5 oreille-gobelin=5 | =
+15 BUG-02 BUG-03 CHOIX-35 | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=5 oreille-gobelin=5 | =
+16 BUG-02 BUG-03 CHOIX-35 | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=5 oreille-gobelin=5 | =
+17 BUG-02 BUG-03 CHOIX-35 | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=5 oreille-gobelin=5 | =
+18 BUG-02 BUG-03 CHOIX-35 | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:P 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=5 oreille-gobelin=5 | =
+19 BUG-02 BUG-03 CHOIX-33 CHOIX-35 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 peau-gobelin=5 | =
+20 BUG-02 BUG-03 CHOIX-33 CHOIX-35 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=530 peau-gobelin=5 | =
+S quete-6-orcs
+8 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:1,0 7:0 8:0 | = | =
+10 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:1,1 7:0 8:0 | piece-astrale=150 peau-orc=1 | =
+11 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:1,2 7:0 8:0 | piece-astrale=150 peau-orc=2 | =
+12 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:1,3 7:0 8:0 | piece-astrale=150 peau-orc=3 | =
+13 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:1,4 7:0 8:0 | piece-astrale=150 peau-orc=4 | =
+14 BUG-02 BUG-03 | = | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | piece-astrale=150 peau-orc=5 | =
+15 BUG-02 BUG-03 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | piece-astrale=150 peau-orc=5 | =
+16 BUG-02 BUG-03 | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | piece-astrale=150 peau-orc=5 | =
+17 BUG-02 BUG-03 | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | piece-astrale=150 peau-orc=5 | =
+18 BUG-02 BUG-03 | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | piece-astrale=150 peau-orc=5 | =
+19 BUG-02 BUG-03 | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | piece-astrale=150 peau-orc=5 | =
+20 BUG-02 BUG-03 | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:P 7:0 8:0 | piece-astrale=150 peau-orc=5 | =
+21 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 | =
+22 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=1000 | =
+S quete-3-kills-avant
+1 BUG-03 | = | = | piece-astrale=150 peau-lapin=1 | =
+2 BUG-03 | = | = | piece-astrale=150 peau-lapin=2 | =
+3 BUG-03 | = | = | piece-astrale=150 peau-lapin=3 | =
+4 BUG-03 | = | = | piece-astrale=150 peau-lapin=4 | =
+5 BUG-03 | = | = | piece-astrale=150 peau-lapin=5 | =
+6 BUG-03 | = | = | piece-astrale=150 peau-lapin=5 | =
+7 BUG-03 | = | = | piece-astrale=150 peau-lapin=5 | =
+8 BUG-03 | = | = | piece-astrale=150 peau-lapin=5 | =
+9 BUG-03 | = | = | piece-astrale=150 peau-lapin=5 | =
+10 BUG-02 BUG-03 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+11 BUG-02 BUG-03 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+12 BUG-02 BUG-03 | = | 1:0 2:0 3:1,1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=6 | =
+13 BUG-02 BUG-03 | = | 1:0 2:0 3:1,1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=6 | =
+14 BUG-02 BUG-03 | = | 1:0 2:0 3:1,1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=6 | =
+15 BUG-02 BUG-03 | = | 1:0 2:0 3:1,1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=6 | =
+16 BUG-02 BUG-03 | = | 1:0 2:0 3:1,1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=6 | =
+S quete-3-autre-espece
+5 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 BUG-03 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=1 | =
+8 BUG-02 BUG-03 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=2 | =
+9 BUG-02 BUG-03 CHOIX-35 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=2 peau-gobelin=1 oreille-gobelin=1 | =
+10 BUG-02 BUG-03 CHOIX-35 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=2 peau-gobelin=1 oreille-gobelin=1 peau-ogre=1 | =
+11 BUG-02 BUG-03 CHOIX-35 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=2 peau-gobelin=1 oreille-gobelin=1 peau-ogre=1 peau-orc=1 | =
+12 BUG-02 BUG-03 CHOIX-35 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=2 peau-gobelin=1 oreille-gobelin=1 peau-ogre=1 peau-orc=1 peau-lucas=1 | =
+13 BUG-02 BUG-03 CHOIX-35 | = | 1:0 2:0 3:1,1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=2 peau-gobelin=1 oreille-gobelin=1 peau-ogre=1 peau-orc=1 peau-lucas=1 peau-lapin=1 | =
+14 BUG-02 BUG-03 CHOIX-35 | = | 1:0 2:0 3:1,1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=2 peau-gobelin=1 oreille-gobelin=1 peau-ogre=1 peau-orc=1 peau-lucas=1 peau-lapin=1 | =
+15 BUG-02 BUG-03 CHOIX-35 | = | 1:0 2:0 3:1,1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=2 peau-gobelin=1 oreille-gobelin=1 peau-ogre=1 peau-orc=1 peau-lucas=1 peau-lapin=1 | =
+16 BUG-02 BUG-03 CHOIX-35 | = | 1:0 2:0 3:1,1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin-cornu=2 peau-gobelin=1 oreille-gobelin=1 peau-ogre=1 peau-orc=1 peau-lucas=1 peau-lapin=1 | =
+S quetes-3-et-7
+5 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:1,0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:1,0 8:0 | = | =
+15 BUG-02 BUG-03 | = | 1:0 2:0 3:1,1 4:0 5:0 6:0 7:1,1 8:0 | piece-astrale=150 peau-lapin=1 | =
+16 BUG-02 BUG-03 | = | 1:0 2:0 3:1,2 4:0 5:0 6:0 7:1,2 8:0 | piece-astrale=150 peau-lapin=2 | =
+17 BUG-02 BUG-03 | = | 1:0 2:0 3:1,3 4:0 5:0 6:0 7:1,3 8:0 | piece-astrale=150 peau-lapin=3 | =
+18 BUG-02 BUG-03 | = | 1:0 2:0 3:1,4 4:0 5:0 6:0 7:1,4 8:0 | piece-astrale=150 peau-lapin=4 | =
+19 BUG-02 BUG-03 | = | 1:0 2:0 3:P 4:0 5:0 6:0 7:1,5 8:0 | piece-astrale=150 peau-lapin=5 | =
+20 BUG-02 BUG-03 | tableau 2,3,4,5,6,8 | 1:0 2:0 3:P 4:0 5:0 6:0 7:1,5 8:0 | piece-astrale=150 peau-lapin=5 | =
+21 BUG-02 BUG-03 | tableau 2*,3,4,5,6,8 | 1:0 2:0 3:P 4:0 5:0 6:0 7:1,5 8:0 | piece-astrale=150 peau-lapin=5 | =
+22 BUG-02 BUG-03 | tableau 2,3*,4,5,6,8 | 1:0 2:0 3:P 4:0 5:0 6:0 7:1,5 8:0 | piece-astrale=150 peau-lapin=5 | =
+23 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5,6,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,5 8:0 | piece-astrale=300 peau-lapin=5 | =
+24 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,5 8:0 | piece-astrale=300 peau-lapin=5 | =
+25 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,6 8:0 | piece-astrale=300 peau-lapin=6 | =
+26 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,7 8:0 | piece-astrale=300 peau-lapin=7 | =
+27 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,8 8:0 | piece-astrale=300 peau-lapin=8 | =
+28 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:1,9 8:0 | piece-astrale=300 peau-lapin=9 | =
+29 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=300 peau-lapin=10 | =
+30 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=300 peau-lapin=10 | =
+31 BUG-02 BUG-03 CHOIX-33 | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=300 peau-lapin=10 | =
+32 BUG-02 BUG-03 CHOIX-33 | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=300 peau-lapin=10 | =
+33 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=300 peau-lapin=10 | =
+34 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=300 peau-lapin=10 | =
+35 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=300 peau-lapin=10 | =
+36 BUG-02 BUG-03 CHOIX-33 | tableau 2,3,4,5,6,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=300 peau-lapin=10 | =
+37 BUG-02 BUG-03 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:P 8:0 | piece-astrale=300 peau-lapin=10 | =
+S quete-2-deux-fois
+4 BUG-02 | tableau 2,3,4,5,6,7,8 | 1:0 2:P 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | tableau 2*,3,4,5,6,7,8 | 1:0 2:P 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 herbe-soin=5 | =
+7 BUG-02 CHOIX-33 | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 herbe-soin=5 | =
+8 BUG-02 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:P 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 herbe-soin=5 | =
+9 BUG-02 CHOIX-33 | tableau 2*,3,4,5,6,7,8 | 1:0 2:P 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 herbe-soin=5 | =
+10 BUG-02 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=350 | =
+11 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=350 | =
+S quete-8-objets-vendus
+10 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+11 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+12 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+13 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+14 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+15 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+16 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+17 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+18 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+19 BUG-02 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:P | = | =
+20 BUG-02 CHOIX-30 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | piece-astrale=165 pioche=4 | =
+21 BUG-02 CHOIX-30 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | piece-astrale=165 pioche=4 | =
+22 BUG-02 CHOIX-30 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | piece-astrale=165 pioche=4 | =
+23 BUG-02 CHOIX-30 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | piece-astrale=165 pioche=4 | =
+24 BUG-02 CHOIX-30 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | piece-astrale=165 pioche=4 | =
+25 BUG-02 CHOIX-30 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | piece-astrale=165 pioche=4 | =
+26 BUG-02 CHOIX-30 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | piece-astrale=165 pioche=4 | =
+27 BUG-02 CHOIX-30 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | piece-astrale=165 pioche=4 | =
+28 BUG-02 CHOIX-30 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | piece-astrale=165 pioche=4 | =
+29 BUG-02 CHOIX-30 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | piece-astrale=165 pioche=4 | =
+30 BUG-02 CHOIX-30 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | piece-astrale=165 pioche=4 | =
+31 BUG-02 CHOIX-30 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | piece-astrale=165 pioche=4 | =
+32 BUG-02 CHOIX-30 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | piece-astrale=165 pioche=4 | =
+33 BUG-02 CHOIX-30 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | piece-astrale=165 pioche=4 | =
+34 BUG-02 CHOIX-30 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1,4 | piece-astrale=165 pioche=4 | =
+S tableau-W
+3 BUG-26 | tableau 2,3,4,5,6,7,8* | = | = | =
+4 BUG-26 | tableau 2,3,4,5,6,7*,8 | = | = | =
+5 BUG-26 | tableau 2,3,4,5,6*,7,8 | = | = | =
+6 BUG-26 | tableau 2,3,4,5*,6,7,8 | = | = | =
+7 BUG-26 | tableau 2,3,4*,5,6,7,8 | = | = | =
+8 BUG-26 | tableau 2,3*,4,5,6,7,8 | = | = | =
+9 BUG-26 | tableau 2*,3,4,5,6,7,8 | = | = | =
+10 BUG-26 | tableau 2,3,4,5,6,7,8* | = | = | =
+11 BUG-26 | tableau 2,3,4,5,6,7*,8 | = | = | =
+S tableau-W-S
+3 BUG-26 | tableau 2,3,4,5,6,7,8* | = | = | =
+4 BUG-26 | tableau 2*,3,4,5,6,7,8 | = | = | =
+5 BUG-26 | tableau 2,3*,4,5,6,7,8 | = | = | =
+6 BUG-26 | tableau 2*,3,4,5,6,7,8 | = | = | =
+7 BUG-26 | tableau 2,3,4,5,6,7,8* | = | = | =
+S tableau-entree-deux-fois
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S tableau-detail-puis-accepter
+6 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+S tableau-choix-garde
+9 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+S tableau-espace
+5 BUG-02 CHOIX-65 | tableau 2,4,5,6,7,8 | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 CHOIX-65 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+S tableau-fleches
+3 CHOIX-66 | tableau 2*,3,4,5,6,7,8 | = | = | =
+4 CHOIX-66 | tableau 2,3*,4,5,6,7,8 | = | = | =
+5 CHOIX-66 | tableau 2*,3,4,5,6,7,8 | = | = | =
+S tableau-echap
+4 CHOIX-19 | - | = | = | =
+5 CHOIX-19 | pause Reprendre | = | = | =
+6 CHOIX-19 | pause Reprendre | = | = | =
+7 CHOIX-19 | - | = | = | =
+8 CHOIX-19 | pause Reprendre | = | = | =
+S tableau-journal
+4 CHOIX-18/24 | tableau 2*,3,4,5,6,7,8 | = | = | =
+5 CHOIX-18/24 | tableau 2,3*,4,5,6,7,8 | = | = | =
+S tableau-tout-prendre
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:0 | = | =
+16 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+17 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+18 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+19 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+20 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+21 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+22 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+23 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+24 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+25 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+26 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+27 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+28 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+29 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+30 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+31 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+S tableau-vide-S
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:0 | = | =
+16 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+17 BUG-02 BUG-15 | tableau vide | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | piece-astrale=150 | 100 2496 2205 B 1
+S tableau-vide-W
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:0 | = | =
+16 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+17 BUG-02 BUG-15 | tableau vide | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | piece-astrale=150 | 100 2496 2205 B 1
+S tableau-trous
+5 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+S journal-S
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+9 BUG-02 BUG-26 | tableau 3,4,6,7,8* | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+10 BUG-02 BUG-26 | tableau 3,4,6,7 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+11 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+12 BUG-02 BUG-26 | journal 2,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+13 BUG-02 BUG-26 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+14 BUG-02 BUG-26 | journal 2,5*,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+15 BUG-02 BUG-26 | journal 2,5,8* | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+16 BUG-02 BUG-26 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+17 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+S journal-W
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+9 BUG-02 BUG-26 | tableau 3,4,6,7,8* | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+10 BUG-02 BUG-26 | tableau 3,4,6,7 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+11 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+12 BUG-02 BUG-26 | journal 2,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+13 BUG-02 BUG-26 CHOIX-68 | journal 2,5,8* | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+14 BUG-02 BUG-26 CHOIX-68 | journal 2,5*,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+15 BUG-02 BUG-26 CHOIX-68 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+16 BUG-02 BUG-26 CHOIX-68 | journal 2,5,8* | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+17 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+S journal-W-avec-8
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+12 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+13 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+14 BUG-02 CHOIX-68 | journal 2,8* | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+15 BUG-02 CHOIX-68 | journal 2*,8 | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+16 BUG-02 CHOIX-68 | journal 2,8* | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+17 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:1,0 | = | =
+S journal-detail
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+9 BUG-02 BUG-26 | tableau 3,4,6,7,8* | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+10 BUG-02 BUG-26 | tableau 3,4,6,7 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+11 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+12 BUG-02 BUG-26 | journal 2,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+13 BUG-02 BUG-26 | journal 2,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+14 BUG-02 BUG-26 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+15 BUG-02 BUG-26 | journal 2*,5,8 detail | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+16 BUG-02 BUG-26 | journal 2,5*,8 detail | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+17 BUG-02 BUG-26 | journal 2,5*,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+18 BUG-02 BUG-26 | journal 2,5*,8 detail | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+19 BUG-02 BUG-26 | journal 2*,5,8 detail | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+20 BUG-02 BUG-26 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+21 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+S journal-garde
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+9 BUG-02 BUG-26 | tableau 3,4,6,7,8* | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+10 BUG-02 BUG-26 | tableau 3,4,6,7 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+11 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+12 BUG-02 BUG-26 | journal 2,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+13 BUG-02 BUG-26 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+14 BUG-02 BUG-26 | journal 2,5*,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+15 BUG-02 BUG-26 | journal 2,5*,8 detail | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+16 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+17 BUG-02 BUG-26 | journal 2,5*,8 detail | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+18 BUG-02 BUG-26 | journal 2,5,8* detail | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+19 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+S journal-garde-rendue
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+16 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+17 BUG-02 | = | 1:0 2:P 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+18 BUG-02 | tableau 2,3,5,7,8 | 1:0 2:P 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+19 BUG-02 | tableau 2*,3,5,7,8 | 1:0 2:P 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+20 BUG-02 CHOIX-33 | tableau 2,3,5,7,8 | 1:0 2:0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | piece-astrale=250 | =
+21 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | piece-astrale=250 | =
+22 BUG-02 CHOIX-33 CHOIX-74 | journal 4*,6 detail | 1:0 2:0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | piece-astrale=250 | =
+23 BUG-02 CHOIX-33 CHOIX-74 | journal 4,6* detail | 1:0 2:0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | piece-astrale=250 | =
+24 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | piece-astrale=250 | =
+S journal-garde-autre-rendue
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+16 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+17 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+18 BUG-02 | = | 1:0 2:P 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+19 BUG-02 | tableau 2,3,5,7,8 | 1:0 2:P 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+20 BUG-02 | tableau 2*,3,5,7,8 | 1:0 2:P 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | = | =
+21 BUG-02 CHOIX-33 | tableau 2,3,5,7,8 | 1:0 2:0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | piece-astrale=250 | =
+22 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | piece-astrale=250 | =
+23 BUG-02 CHOIX-33 | journal 4*,6 detail | 1:0 2:0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | piece-astrale=250 | =
+24 BUG-02 CHOIX-33 | journal 4,6* detail | 1:0 2:0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | piece-astrale=250 | =
+25 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:1,0 5:0 6:1,0 7:0 8:0 | piece-astrale=250 | =
+S journal-garde-derniere-rendue
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:P 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 | tableau 2,3,4,5,6,7,8 | 1:0 2:P 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 | tableau 2*,3,4,5,6,7,8 | 1:0 2:P 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+13 BUG-02 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+14 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+15 BUG-02 CHOIX-33 CHOIX-74 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+16 BUG-02 CHOIX-33 CHOIX-74 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+17 BUG-02 CHOIX-33 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+18 BUG-02 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=250 | =
+S journal-garde-nouvelle
+6 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+16 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+17 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+18 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+S journal-entree
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+9 BUG-02 BUG-26 | tableau 3,4,6,7,8* | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+10 BUG-02 BUG-26 | tableau 3,4,6,7 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+11 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+12 BUG-02 BUG-26 | journal 2,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+13 BUG-02 BUG-26 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+14 BUG-02 BUG-26 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+15 BUG-02 BUG-26 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+16 BUG-02 BUG-26 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+17 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+S journal-echap
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+9 BUG-02 BUG-26 | tableau 3,4,6,7,8* | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+10 BUG-02 BUG-26 | tableau 3,4,6,7 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+11 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+12 BUG-02 BUG-26 | journal 2,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+13 BUG-02 BUG-26 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+14 BUG-02 BUG-26 CHOIX-19 | - | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+15 BUG-02 BUG-26 CHOIX-19 | pause Reprendre | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+16 BUG-02 BUG-26 CHOIX-19 | pause Reprendre | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+17 BUG-02 BUG-26 CHOIX-19 | pause Reprendre | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+S journal-F-au-tableau
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+9 BUG-02 BUG-26 | tableau 3,4,6,7,8* | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+10 BUG-02 BUG-26 | tableau 3,4,6,7 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+11 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+12 BUG-02 BUG-26 | journal 2,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+13 BUG-02 BUG-26 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+14 BUG-02 BUG-26 CHOIX-18/24 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+15 BUG-02 BUG-26 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+16 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+S journal-inventaire
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+9 BUG-02 BUG-26 | tableau 3,4,6,7,8* | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+10 BUG-02 BUG-26 | tableau 3,4,6,7 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+11 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+12 BUG-02 BUG-26 | journal 2,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+13 BUG-02 BUG-26 | journal 2,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+14 BUG-02 BUG-26 | journal 2,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+15 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+S journal-fleches
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+9 BUG-02 BUG-26 | tableau 3,4,6,7,8* | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:0 | = | =
+10 BUG-02 BUG-26 | tableau 3,4,6,7 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+11 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+12 BUG-02 BUG-26 | journal 2,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+13 BUG-02 BUG-26 CHOIX-66 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+14 BUG-02 BUG-26 CHOIX-66 | journal 2,5*,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+15 BUG-02 BUG-26 CHOIX-66 | journal 2*,5,8 | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+16 BUG-02 BUG-26 | = | 1:0 2:1,0 3:0 4:0 5:1,0 6:0 7:0 8:1,0 | = | =
+S blocage
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:0 | = | =
+16 BUG-02 | = | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | = | =
+17 BUG-02 BUG-15 | tableau vide | 1:0 2:1,0 3:1,0 4:1,0 5:1,0 6:1,0 7:1,0 8:1,0 | piece-astrale=150 | 100 2496 2205 B 1

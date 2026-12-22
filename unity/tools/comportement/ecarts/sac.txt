@@ -1,0 +1,893 @@
+S achat-lance-ferite-30
+9 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=15 | =
+10 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=15 | =
+11 CHOIX-30 | = | = | piece-astrale=15 | =
+S achat-lance-acier-30
+5 CHOIX-29 | = | = | piece-astrale=30 | =
+6 CHOIX-29 | = | = | piece-astrale=30 | =
+7 CHOIX-29 | = | = | piece-astrale=30 | =
+8 CHOIX-29 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+9 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+10 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+11 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+S achat-lance-acier-59
+5 CHOIX-29 | = | = | piece-astrale=59 | =
+6 CHOIX-29 | = | = | piece-astrale=59 | =
+S achat-lance-acier-60
+5 CHOIX-29 | = | = | lance-acier=1 | =
+6 CHOIX-29 | = | = | lance-acier=1 | =
+7 CHOIX-29 | = | = | lance-acier=1 | =
+8 CHOIX-29 | vente 0 c 0 0 [lance-acier=1] | = | lance-acier=1 | =
+9 CHOIX-29 | vente 0 o 0 0 [lance-acier=1] | = | lance-acier=1 | =
+10 CHOIX-29 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+11 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+12 CHOIX-30 | = | = | piece-astrale=30 | =
+S achat-lance-carbone-30
+6 CHOIX-29 | = | = | piece-astrale=30 | =
+7 CHOIX-29 | = | = | piece-astrale=30 | =
+8 CHOIX-29 | = | = | piece-astrale=30 | =
+9 CHOIX-29 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+10 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+11 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+12 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+S achat-lance-carbone-119
+6 CHOIX-29 | = | = | piece-astrale=119 | =
+7 CHOIX-29 | = | = | piece-astrale=119 | =
+S achat-lance-carbone-120
+6 CHOIX-29 | = | = | lance-carbone=1 | =
+7 CHOIX-29 | = | = | lance-carbone=1 | =
+8 CHOIX-29 | = | = | lance-carbone=1 | =
+9 CHOIX-29 | vente 0 c 0 0 [lance-carbone=1] | = | lance-carbone=1 | =
+10 CHOIX-29 | vente 0 o 0 0 [lance-carbone=1] | = | lance-carbone=1 | =
+11 CHOIX-29 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=60 | =
+12 CHOIX-29 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=60 | =
+13 CHOIX-29 CHOIX-30 | = | = | piece-astrale=60 | =
+S achat-epee-fer-30
+12 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=15 | =
+13 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=15 | =
+14 CHOIX-30 | = | = | piece-astrale=15 | =
+S achat-epee-acier-30
+8 CHOIX-29 | = | = | piece-astrale=30 | =
+9 CHOIX-29 | = | = | piece-astrale=30 | =
+10 CHOIX-29 | = | = | piece-astrale=30 | =
+11 CHOIX-29 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+12 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+13 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+14 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+S achat-epee-acier-59
+8 CHOIX-29 | = | = | piece-astrale=59 | =
+9 CHOIX-29 | = | = | piece-astrale=59 | =
+S achat-epee-acier-60
+8 CHOIX-29 | = | = | epee-acier=1 | =
+9 CHOIX-29 | = | = | epee-acier=1 | =
+10 CHOIX-29 | = | = | epee-acier=1 | =
+11 CHOIX-29 | vente 0 c 0 0 [epee-acier=1] | = | epee-acier=1 | =
+12 CHOIX-29 | vente 0 o 0 0 [epee-acier=1] | = | epee-acier=1 | =
+13 CHOIX-29 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+14 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+15 CHOIX-30 | = | = | piece-astrale=30 | =
+S achat-epee-carbone-30
+9 CHOIX-29 | = | = | piece-astrale=30 | =
+10 CHOIX-29 | = | = | piece-astrale=30 | =
+11 CHOIX-29 | = | = | piece-astrale=30 | =
+12 CHOIX-29 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+13 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+14 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+15 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+S achat-epee-carbone-119
+9 CHOIX-29 | = | = | piece-astrale=119 | =
+10 CHOIX-29 | = | = | piece-astrale=119 | =
+S achat-epee-carbone-120
+9 CHOIX-29 | = | = | epee-carbone=1 | =
+10 CHOIX-29 | = | = | epee-carbone=1 | =
+11 CHOIX-29 | = | = | epee-carbone=1 | =
+12 CHOIX-29 | vente 0 c 0 0 [epee-carbone=1] | = | epee-carbone=1 | =
+13 CHOIX-29 | vente 0 o 0 0 [epee-carbone=1] | = | epee-carbone=1 | =
+14 CHOIX-29 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=60 | =
+15 CHOIX-29 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=60 | =
+16 CHOIX-29 CHOIX-30 | = | = | piece-astrale=60 | =
+S achat-arc-bois-30
+15 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=15 | =
+16 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=15 | =
+17 CHOIX-30 | = | = | piece-astrale=15 | =
+S achat-arc-fer-30
+11 CHOIX-29 | = | = | piece-astrale=30 | =
+12 CHOIX-29 | = | = | piece-astrale=30 | =
+13 CHOIX-29 | = | = | piece-astrale=30 | =
+14 CHOIX-29 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+15 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+16 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+17 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+S achat-arc-fer-59
+11 CHOIX-29 | = | = | piece-astrale=59 | =
+12 CHOIX-29 | = | = | piece-astrale=59 | =
+S achat-arc-fer-60
+11 CHOIX-29 | = | = | arc-fer=1 | =
+12 CHOIX-29 | = | = | arc-fer=1 | =
+13 CHOIX-29 | = | = | arc-fer=1 | =
+14 CHOIX-29 | vente 0 c 0 0 [arc-fer=1] | = | arc-fer=1 | =
+15 CHOIX-29 | vente 0 o 0 0 [arc-fer=1] | = | arc-fer=1 | =
+16 CHOIX-29 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+17 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+18 CHOIX-30 | = | = | piece-astrale=30 | =
+S achat-arc-carbone-30
+12 CHOIX-29 | = | = | piece-astrale=30 | =
+13 CHOIX-29 | = | = | piece-astrale=30 | =
+14 CHOIX-29 | = | = | piece-astrale=30 | =
+15 CHOIX-29 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+16 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+17 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+18 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+S achat-arc-carbone-119
+12 CHOIX-29 | = | = | piece-astrale=119 | =
+13 CHOIX-29 | = | = | piece-astrale=119 | =
+S achat-arc-carbone-120
+12 CHOIX-29 | = | = | arc-carbone=1 | =
+13 CHOIX-29 | = | = | arc-carbone=1 | =
+14 CHOIX-29 | = | = | arc-carbone=1 | =
+15 CHOIX-29 | vente 0 c 0 0 [arc-carbone=1] | = | arc-carbone=1 | =
+16 CHOIX-29 | vente 0 o 0 0 [arc-carbone=1] | = | arc-carbone=1 | =
+17 CHOIX-29 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=60 | =
+18 CHOIX-29 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=60 | =
+19 CHOIX-29 CHOIX-30 | = | = | piece-astrale=60 | =
+S achat-bouclier-bois-30
+18 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=15 | =
+19 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=15 | =
+20 CHOIX-30 | = | = | piece-astrale=15 | =
+S achat-bouclier-fer-30
+14 CHOIX-29 | = | = | piece-astrale=30 | =
+15 CHOIX-29 | = | = | piece-astrale=30 | =
+16 CHOIX-29 | = | = | piece-astrale=30 | =
+17 CHOIX-29 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+18 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+19 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+20 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+S achat-bouclier-fer-59
+14 CHOIX-29 | = | = | piece-astrale=59 | =
+15 CHOIX-29 | = | = | piece-astrale=59 | =
+S achat-bouclier-fer-60
+14 CHOIX-29 | = | = | bouclier-fer=1 | =
+15 CHOIX-29 | = | = | bouclier-fer=1 | =
+16 CHOIX-29 | = | = | bouclier-fer=1 | =
+17 CHOIX-29 | vente 0 c 0 0 [bouclier-fer=1] | = | bouclier-fer=1 | =
+18 CHOIX-29 | vente 0 o 0 0 [bouclier-fer=1] | = | bouclier-fer=1 | =
+19 CHOIX-29 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+20 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+21 CHOIX-30 | = | = | piece-astrale=30 | =
+S achat-bouclier-carbone-30
+15 CHOIX-29 | = | = | piece-astrale=30 | =
+16 CHOIX-29 | = | = | piece-astrale=30 | =
+17 CHOIX-29 | = | = | piece-astrale=30 | =
+18 CHOIX-29 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+19 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+20 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+21 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+S achat-bouclier-carbone-119
+15 CHOIX-29 | = | = | piece-astrale=119 | =
+16 CHOIX-29 | = | = | piece-astrale=119 | =
+S achat-bouclier-carbone-120
+15 CHOIX-29 | = | = | bouclier-carbone=1 | =
+16 CHOIX-29 | = | = | bouclier-carbone=1 | =
+17 CHOIX-29 | = | = | bouclier-carbone=1 | =
+18 CHOIX-29 | vente 0 c 0 0 [bouclier-carbone=1] | = | bouclier-carbone=1 | =
+19 CHOIX-29 | vente 0 o 0 0 [bouclier-carbone=1] | = | bouclier-carbone=1 | =
+20 CHOIX-29 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=60 | =
+21 CHOIX-29 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=60 | =
+22 CHOIX-29 CHOIX-30 | = | = | piece-astrale=60 | =
+S achat-fleche-bois-30
+21 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=15 | =
+22 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=15 | =
+23 CHOIX-30 | = | = | piece-astrale=15 | =
+S achat-fleche-fer-30
+17 CHOIX-29 | = | = | piece-astrale=30 | =
+18 CHOIX-29 | = | = | piece-astrale=30 | =
+19 CHOIX-29 | = | = | piece-astrale=30 | =
+20 CHOIX-29 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+21 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+22 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+23 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+S achat-fleche-fer-59
+17 CHOIX-29 | = | = | piece-astrale=59 | =
+18 CHOIX-29 | = | = | piece-astrale=59 | =
+S achat-fleche-fer-60
+17 CHOIX-29 | = | = | fleche-fer=1 | =
+18 CHOIX-29 | = | = | fleche-fer=1 | =
+19 CHOIX-29 | = | = | fleche-fer=1 | =
+20 CHOIX-29 | vente 0 c 0 0 [fleche-fer=1] | = | fleche-fer=1 | =
+21 CHOIX-29 | vente 0 o 0 0 [fleche-fer=1] | = | fleche-fer=1 | =
+22 CHOIX-29 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+23 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+24 CHOIX-30 | = | = | piece-astrale=30 | =
+S achat-fleche-carbone-30
+18 CHOIX-29 | = | = | piece-astrale=30 | =
+19 CHOIX-29 | = | = | piece-astrale=30 | =
+20 CHOIX-29 | = | = | piece-astrale=30 | =
+21 CHOIX-29 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+22 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=30 | =
+23 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+24 CHOIX-29 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+S achat-fleche-carbone-119
+18 CHOIX-29 | = | = | piece-astrale=119 | =
+19 CHOIX-29 | = | = | piece-astrale=119 | =
+S achat-fleche-carbone-120
+18 CHOIX-29 | = | = | fleche-carbone=1 | =
+19 CHOIX-29 | = | = | fleche-carbone=1 | =
+20 CHOIX-29 | = | = | fleche-carbone=1 | =
+21 CHOIX-29 | vente 0 c 0 0 [fleche-carbone=1] | = | fleche-carbone=1 | =
+22 CHOIX-29 | vente 0 o 0 0 [fleche-carbone=1] | = | fleche-carbone=1 | =
+23 CHOIX-29 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=60 | =
+24 CHOIX-29 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=60 | =
+25 CHOIX-29 CHOIX-30 | = | = | piece-astrale=60 | =
+S achat-armure-fer-30
+11 CHOIX-30 CHOIX-67 | vente 1 c 0 0 [] | = | piece-astrale=15 | =
+12 CHOIX-30 CHOIX-67 | vente 1 c 0 0 [] | = | piece-astrale=15 | =
+13 CHOIX-30 | = | = | piece-astrale=15 | =
+S achat-armure-acier-30
+6 CHOIX-29 | = | = | piece-astrale=30 | =
+7 CHOIX-29 | = | = | piece-astrale=30 | =
+8 CHOIX-29 | = | = | piece-astrale=30 | =
+9 CHOIX-29 | = | = | piece-astrale=30 | =
+10 CHOIX-29 | vente 1 c 0 0 [] | = | piece-astrale=30 | =
+11 CHOIX-29 CHOIX-67 | vente 1 c 0 0 [] | = | piece-astrale=30 | =
+12 CHOIX-29 CHOIX-67 | vente 1 c 0 0 [] | = | = | =
+13 CHOIX-29 CHOIX-67 | vente 1 c 0 0 [] | = | = | =
+S achat-armure-acier-59
+6 CHOIX-29 | = | = | piece-astrale=59 | =
+7 CHOIX-29 | = | = | piece-astrale=59 | =
+S achat-armure-acier-60
+6 CHOIX-29 | = | = | armure-acier=1 | =
+7 CHOIX-29 | = | = | armure-acier=1 | =
+8 CHOIX-29 | = | = | armure-acier=1 | =
+9 CHOIX-29 | = | = | armure-acier=1 | =
+10 CHOIX-29 | vente 1 c 0 0 [armure-acier=1] | = | armure-acier=1 | =
+11 CHOIX-29 | vente 1 o 0 0 [armure-acier=1] | = | armure-acier=1 | =
+12 CHOIX-29 CHOIX-30 CHOIX-67 | vente 1 c 0 0 [] | = | piece-astrale=30 | =
+13 CHOIX-30 CHOIX-67 | vente 1 c 0 0 [] | = | piece-astrale=30 | =
+14 CHOIX-30 | = | = | piece-astrale=30 | =
+S achat-armure-carbone-30
+7 CHOIX-29 | = | = | piece-astrale=30 | =
+8 CHOIX-29 | = | = | piece-astrale=30 | =
+9 CHOIX-29 | = | = | piece-astrale=30 | =
+10 CHOIX-29 | = | = | piece-astrale=30 | =
+11 CHOIX-29 | vente 1 c 0 0 [] | = | piece-astrale=30 | =
+12 CHOIX-29 CHOIX-67 | vente 1 c 0 0 [] | = | piece-astrale=30 | =
+13 CHOIX-29 CHOIX-67 | vente 1 c 0 0 [] | = | = | =
+14 CHOIX-29 CHOIX-67 | vente 1 c 0 0 [] | = | = | =
+S achat-armure-carbone-119
+7 CHOIX-29 | = | = | piece-astrale=119 | =
+8 CHOIX-29 | = | = | piece-astrale=119 | =
+S achat-armure-carbone-120
+7 CHOIX-29 | = | = | armure-carbone=1 | =
+8 CHOIX-29 | = | = | armure-carbone=1 | =
+9 CHOIX-29 | = | = | armure-carbone=1 | =
+10 CHOIX-29 | = | = | armure-carbone=1 | =
+11 CHOIX-29 | vente 1 c 0 0 [armure-carbone=1] | = | armure-carbone=1 | =
+12 CHOIX-29 | vente 1 o 0 0 [armure-carbone=1] | = | armure-carbone=1 | =
+13 CHOIX-29 CHOIX-30 CHOIX-67 | vente 1 c 0 0 [] | = | piece-astrale=60 | =
+14 CHOIX-29 CHOIX-30 CHOIX-67 | vente 1 c 0 0 [] | = | piece-astrale=60 | =
+15 CHOIX-29 CHOIX-30 | = | = | piece-astrale=60 | =
+S achat-hache-30
+15 CHOIX-30 CHOIX-67 | vente 3 c 0 0 [] | = | piece-astrale=15 | =
+16 CHOIX-30 CHOIX-67 | vente 3 c 0 0 [] | = | piece-astrale=15 | =
+17 CHOIX-30 | = | = | piece-astrale=15 | =
+S achat-pioche-30
+16 CHOIX-30 CHOIX-67 | vente 3 c 0 0 [] | = | piece-astrale=15 | =
+17 CHOIX-30 CHOIX-67 | vente 3 c 0 0 [] | = | piece-astrale=15 | =
+18 CHOIX-30 | = | = | piece-astrale=15 | =
+S achat-potion-25
+13 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=12 | =
+14 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=12 | =
+15 CHOIX-30 | = | = | piece-astrale=12 | =
+S achat-boeuf-10
+14 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=5 | =
+15 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=5 | =
+16 CHOIX-30 | = | = | piece-astrale=5 | =
+S achat-porc-10
+15 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=5 | =
+16 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=5 | =
+17 CHOIX-30 | = | = | piece-astrale=5 | =
+S achat-poulet-10
+16 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=5 | =
+17 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=5 | =
+18 CHOIX-30 | = | = | piece-astrale=5 | =
+S achat-divers-1-10
+19 CHOIX-30 | vente 5 o 0 0 [piece-astrale=5] | = | piece-astrale=5 | =
+20 CHOIX-30 | vente 5 o 0 0 [piece-astrale=5] | = | piece-astrale=5 | =
+21 CHOIX-30 | = | = | piece-astrale=5 | =
+S achat-divers-2-20
+20 CHOIX-30 | vente 5 o 0 0 [piece-astrale=10] | = | piece-astrale=10 | =
+21 CHOIX-30 | vente 5 o 0 0 [piece-astrale=10] | = | piece-astrale=10 | =
+22 CHOIX-30 | = | = | piece-astrale=10 | =
+S achat-serie
+16 CHOIX-30 | = | = | potion=3 piece-astrale=12 | =
+17 CHOIX-30 | = | = | potion=2 piece-astrale=24 | =
+18 CHOIX-30 | = | = | potion=1 piece-astrale=36 | =
+19 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=48 | =
+20 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=48 | =
+21 CHOIX-30 | = | = | piece-astrale=48 | =
+S vente-pile
+7 CHOIX-30 | = | = | potion=2 boeuf=2 piece-astrale=12 | =
+8 CHOIX-30 | = | = | potion=1 boeuf=2 piece-astrale=24 | =
+9 CHOIX-30 | = | = | boeuf=2 piece-astrale=36 | =
+10 CHOIX-30 | = | = | boeuf=1 piece-astrale=41 | =
+11 CHOIX-30 | = | = | boeuf=1 piece-astrale=41 | =
+S vente-dernier
+7 CHOIX-30 | = | = | piece-astrale=25 epee-fer=1 arc-bois=1 | =
+8 CHOIX-30 | = | = | piece-astrale=40 epee-fer=1 | =
+9 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=55 | =
+10 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=55 | =
+11 CHOIX-30 | = | = | piece-astrale=55 | =
+S vente-premier
+5 CHOIX-30 | = | = | piece-astrale=25 arc-bois=1 bouclier-bois=1 | =
+6 CHOIX-30 | = | = | piece-astrale=40 bouclier-bois=1 | =
+7 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=55 | =
+8 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=55 | =
+9 CHOIX-30 | = | = | piece-astrale=55 | =
+S vente-equipe
+5 CHOIX-30 | = | = | piece-astrale=25 epee-fer=1* arc-bois=1* | =
+6 CHOIX-30 | = | = | piece-astrale=40 arc-bois=1* | =
+7 CHOIX-30 | = | = | piece-astrale=40 arc-bois=1* | =
+8 CHOIX-30 | = | = | piece-astrale=40 arc-bois=1* | =
+9 CHOIX-30 | = | = | piece-astrale=40 arc-bois=1* | =
+10 CHOIX-30 | = | = | piece-astrale=40 arc-bois=1* | =
+S vente-equipe-puis-rachat
+5 CHOIX-30 CHOIX-67 | vente 0 c 0 0 [] | = | piece-astrale=215 | =
+6 CHOIX-30 | = | = | piece-astrale=215 | =
+7 CHOIX-30 | = | = | piece-astrale=215 | =
+8 CHOIX-30 | = | = | piece-astrale=215 | =
+9 CHOIX-30 | = | = | piece-astrale=215 | =
+10 CHOIX-30 | = | = | piece-astrale=215 | =
+11 BUG-16 CHOIX-30 | = | = | piece-astrale=185 epee-fer=1 | =
+12 BUG-16 CHOIX-30 | = | = | piece-astrale=185 epee-fer=1 | =
+13 BUG-16 CHOIX-30 | inventaire 0 c 0 0 [epee-fer=1] | = | piece-astrale=185 epee-fer=1 | =
+14 BUG-16 CHOIX-30 | inventaire 0 o 0 0 [epee-fer=1] | = | piece-astrale=185 epee-fer=1 | =
+15 BUG-16 CHOIX-30 | inventaire 0 o 0 0 [epee-fer=1*] | = | piece-astrale=185 epee-fer=1* | =
+16 BUG-16 CHOIX-30 | = | = | piece-astrale=185 epee-fer=1* | =
+S vente-sans-prix
+17 CHOIX-29 CHOIX-30 | vente 5 o 1 0 [piece-astrale=15 peau-gobelin=1 peau-lucas=1] | = | piece-astrale=15 peau-gobelin=1 herbe-soin=2 oreille-gobelin=1 peau-lucas=1 | =
+18 CHOIX-29 CHOIX-30 | vente 5 o 2 0 [piece-astrale=15 peau-gobelin=1 peau-lucas=1] | = | piece-astrale=15 peau-gobelin=1 herbe-soin=2 oreille-gobelin=1 peau-lucas=1 | =
+19 CHOIX-29 CHOIX-30 | vente 5 o 1 0 [piece-astrale=75 peau-gobelin=1] | = | piece-astrale=75 peau-gobelin=1 herbe-soin=2 oreille-gobelin=1 | =
+20 CHOIX-29 CHOIX-30 | = | = | piece-astrale=75 peau-gobelin=1 herbe-soin=2 oreille-gobelin=1 | =
+S vente-puis-achat
+7 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+8 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+9 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+10 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+11 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+12 BUG-16 CHOIX-30 | = | = | piece-astrale=87 potion=2 | =
+13 BUG-16 CHOIX-30 | = | = | piece-astrale=87 potion=2 | =
+14 BUG-16 CHOIX-30 | = | = | piece-astrale=87 potion=2 | =
+15 BUG-16 CHOIX-30 | = | = | piece-astrale=87 potion=2 | =
+S vente-puis-achat-refuse
+7 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=22 | =
+8 CHOIX-30 | = | = | piece-astrale=22 | =
+9 CHOIX-30 | = | = | piece-astrale=22 | =
+10 CHOIX-30 | = | = | piece-astrale=22 | =
+11 CHOIX-30 | = | = | piece-astrale=22 | =
+12 CHOIX-30 | = | = | piece-astrale=22 | =
+13 CHOIX-30 | = | = | piece-astrale=22 | =
+S vente-puis-inventaire
+7 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+8 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+9 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+10 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+11 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+12 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+13 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+S vente-puis-achat-apres-E
+7 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+8 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+9 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+10 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+11 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+12 CHOIX-30 | = | = | piece-astrale=112 potion=1 | =
+13 CHOIX-30 | = | = | piece-astrale=82 potion=1 lance-ferite=1 | =
+14 CHOIX-30 | = | = | piece-astrale=82 potion=1 lance-ferite=1 | =
+S vente-garde-objet-achete
+17 CHOIX-30 | = | = | piece-astrale=470 potion=2 boeuf=1 porc=1 | =
+18 CHOIX-30 | = | = | piece-astrale=470 potion=2 boeuf=1 porc=1 | =
+S vente-garde-vide
+7 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=162 | =
+8 CHOIX-30 | = | = | piece-astrale=162 | =
+9 CHOIX-30 | = | = | piece-astrale=162 | =
+10 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=162 | =
+11 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=162 | =
+12 CHOIX-30 | = | = | piece-astrale=162 | =
+13 CHOIX-30 | = | = | piece-astrale=162 | =
+14 CHOIX-30 | = | = | piece-astrale=162 | =
+15 CHOIX-30 | = | = | piece-astrale=162 | =
+16 BUG-16 CHOIX-30 | = | = | piece-astrale=137 potion=1 | =
+17 BUG-16 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [potion=1] | = | piece-astrale=137 potion=1 | =
+18 BUG-16 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [potion=1] | = | piece-astrale=137 potion=1 | =
+19 BUG-16 CHOIX-30 CHOIX-67 | = | = | piece-astrale=137 potion=1 | =
+S vente-garde-objet
+14 BUG-12 | inventaire 2 o 0 0 [boeuf=2] | = | piece-astrale=150 boeuf=2 | 70 1330 1850 B 1
+15 BUG-12 | = | = | piece-astrale=150 boeuf=2 | 70 1330 1850 B 1
+16 BUG-12 | = | = | piece-astrale=150 boeuf=2 | 70 1330 1850 B 1
+17 BUG-12 CHOIX-74 | vente 2 o 0 0 [boeuf=2] | = | piece-astrale=150 boeuf=2 | 70 1330 1850 B 1
+18 BUG-12 | vente 2 o 0 0 [boeuf=2] | = | piece-astrale=150 boeuf=2 | 70 1330 1850 B 1
+19 BUG-12 CHOIX-30 | vente 2 o 0 0 [boeuf=1] | = | piece-astrale=155 boeuf=1 | 70 1330 1850 B 1
+20 BUG-12 CHOIX-30 | = | = | piece-astrale=155 boeuf=1 | 70 1330 1850 B 1
+S vente-garde-voisin
+15 BUG-12 | inventaire 2 o 1 0 [potion=1 porc=1] | = | piece-astrale=150 potion=1 porc=1 | 40 1330 1850 B 1
+16 BUG-12 | = | = | piece-astrale=150 potion=1 porc=1 | 40 1330 1850 B 1
+17 BUG-12 | = | = | piece-astrale=150 potion=1 porc=1 | 40 1330 1850 B 1
+18 BUG-12 | vente 2 o 1 0 [potion=1 porc=1] | = | piece-astrale=150 potion=1 porc=1 | 40 1330 1850 B 1
+19 BUG-12 CHOIX-30 | vente 2 o 0 0 [potion=1] | = | piece-astrale=155 potion=1 | 40 1330 1850 B 1
+20 BUG-12 CHOIX-30 | = | = | piece-astrale=155 potion=1 | 40 1330 1850 B 1
+S vente-garde-dernier
+17 BUG-12 | inventaire 2 o 1 0 [potion=1 boeuf=1] | = | piece-astrale=150 potion=1 boeuf=1 | 35 1330 1850 B 1
+18 BUG-12 | = | = | piece-astrale=150 potion=1 boeuf=1 | 35 1330 1850 B 1
+19 BUG-12 | = | = | piece-astrale=150 potion=1 boeuf=1 | 35 1330 1850 B 1
+20 BUG-12 CHOIX-74 | vente 2 o 1 0 [potion=1 boeuf=1] | = | piece-astrale=150 potion=1 boeuf=1 | 35 1330 1850 B 1
+21 BUG-12 CHOIX-74 | vente 2 o 0 0 [potion=1 boeuf=1] | = | piece-astrale=150 potion=1 boeuf=1 | 35 1330 1850 B 1
+22 BUG-12 CHOIX-30 CHOIX-74 | vente 2 o 0 0 [boeuf=1] | = | piece-astrale=162 boeuf=1 | 35 1330 1850 B 1
+23 BUG-12 CHOIX-30 CHOIX-74 | = | = | piece-astrale=162 boeuf=1 | 35 1330 1850 B 1
+S vente-garde-consomme
+13 BUG-12 CHOIX-67 | inventaire 2 c 0 0 [] | = | piece-astrale=150 | 70 1330 1850 B 1
+14 BUG-12 | = | = | piece-astrale=150 | 70 1330 1850 B 1
+15 BUG-12 | = | = | piece-astrale=150 | 70 1330 1850 B 1
+16 BUG-12 CHOIX-67 CHOIX-74 | vente 2 c 0 0 [] | = | piece-astrale=150 | 70 1330 1850 B 1
+17 BUG-12 CHOIX-67 CHOIX-74 | vente 2 c 0 0 [] | = | piece-astrale=150 | 70 1330 1850 B 1
+18 BUG-12 CHOIX-67 CHOIX-74 | vente 2 c 0 0 [] | = | piece-astrale=150 | 70 1330 1850 B 1
+19 BUG-12 | = | = | piece-astrale=150 | 70 1330 1850 B 1
+S vente-garde-quete-rendue
+21 BUG-02 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+22 BUG-02 CHOIX-27 | dialogue duc-michel-a-rendre 1 | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+23 BUG-02 CHOIX-27 | dialogue duc-michel-a-rendre 2 | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+24 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 peau-orc=2 | =
+25 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 peau-orc=2 | =
+26 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 peau-orc=2 | =
+27 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 peau-orc=2 | =
+28 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 peau-orc=2 | =
+29 BUG-02 CHOIX-27 | = | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 peau-orc=2 | =
+30 BUG-02 CHOIX-27 | = | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 peau-orc=2 | =
+31 BUG-02 CHOIX-27 | = | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 peau-orc=2 | =
+32 BUG-02 CHOIX-27 CHOIX-74 | vente 5 o 1 0 [piece-astrale=330 peau-orc=2] | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 peau-orc=2 | =
+33 BUG-02 CHOIX-27 CHOIX-74 | vente 5 o 0 0 [piece-astrale=330 peau-orc=2] | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 peau-orc=2 | =
+34 BUG-02 CHOIX-27 CHOIX-74 | vente 5 o 0 0 [piece-astrale=330 peau-orc=2] | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 peau-orc=2 | =
+35 BUG-02 CHOIX-27 CHOIX-74 | = | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 peau-orc=2 | =
+S vente-vide
+4 CHOIX-67 | vente 0 c 0 0 [] | = | = | =
+5 CHOIX-67 | vente 1 c 0 0 [] | = | = | =
+6 CHOIX-67 | vente 1 c 0 0 [] | = | = | =
+7 CHOIX-67 | vente 1 c 0 0 [] | = | = | =
+8 CHOIX-67 | vente 1 c 0 0 [] | = | = | =
+9 CHOIX-67 | vente 2 c 0 0 [] | = | = | =
+S boutique-entree
+4 CHOIX-65 | = | = | piece-astrale=120 lance-ferite=1 | =
+5 CHOIX-65 | = | = | piece-astrale=120 lance-ferite=1 | =
+S boutique-fleches
+3 CHOIX-66 | achat 1 c 0 0 [armure-fer=1 armure-acier=1 armure-carbone=1] | = | = | =
+6 CHOIX-66 | achat 0 o 1 0 [lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1] | = | = | =
+S vente-entree
+8 CHOIX-30 CHOIX-65 | vente 2 o 0 0 [potion=1 boeuf=1] | = | piece-astrale=162 potion=1 boeuf=1 | =
+9 CHOIX-30 CHOIX-65 | vente 2 o 1 0 [potion=1 boeuf=1] | = | piece-astrale=162 potion=1 boeuf=1 | =
+10 CHOIX-30 CHOIX-65 | vente 2 o 0 0 [potion=1] | = | piece-astrale=167 potion=1 | =
+11 CHOIX-30 CHOIX-65 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=179 | =
+12 CHOIX-30 CHOIX-65 | = | = | piece-astrale=179 | =
+S vente-fleches
+4 CHOIX-66 | vente 1 c 0 0 [] | = | = | =
+5 CHOIX-66 | vente 2 c 0 0 [potion=2 boeuf=1] | = | = | =
+6 CHOIX-66 | vente 1 c 0 0 [] | = | = | =
+7 CHOIX-66 | vente 2 c 0 0 [potion=2 boeuf=1] | = | = | =
+8 CHOIX-66 | vente 2 o 0 0 [potion=2 boeuf=1] | = | = | =
+9 CHOIX-66 | vente 2 o 1 0 [potion=2 boeuf=1] | = | = | =
+10 CHOIX-66 | vente 2 o 0 0 [potion=2 boeuf=1] | = | = | =
+11 CHOIX-66 | vente 2 o 1 0 [potion=2 boeuf=1] | = | = | =
+12 CHOIX-30 CHOIX-66 | vente 2 o 0 0 [potion=2] | = | piece-astrale=155 potion=2 | =
+13 CHOIX-30 CHOIX-66 | vente 2 c 0 0 [potion=2] | = | piece-astrale=155 potion=2 | =
+14 CHOIX-30 CHOIX-66 | vente 1 c 0 0 [] | = | piece-astrale=155 potion=2 | =
+15 CHOIX-30 CHOIX-66 | = | = | piece-astrale=155 potion=2 | =
+S boutique-fleches-cotes
+3 CHOIX-66 | achat 1 c 0 0 [armure-fer=1 armure-acier=1 armure-carbone=1] | = | = | =
+4 CHOIX-66 | achat 2 c 0 0 [potion=1 boeuf=1 porc=1 poulet=1] | = | = | =
+5 CHOIX-66 | achat 2 o 0 0 [potion=1 boeuf=1 porc=1 poulet=1] | = | = | =
+6 CHOIX-66 | achat 2 o 1 0 [potion=1 boeuf=1 porc=1 poulet=1] | = | = | =
+7 CHOIX-66 | achat 2 c 0 0 [potion=1 boeuf=1 porc=1 poulet=1] | = | = | =
+S boutique-echap
+5 CHOIX-19 | - | = | = | =
+6 CHOIX-19 | pause Reprendre | = | = | =
+7 CHOIX-19 | pause Reprendre | = | = | =
+8 CHOIX-19 | - | = | = | =
+9 CHOIX-19 | pause Reprendre | = | = | =
+S boutique-journal
+3 CHOIX-18/24 | achat 0 c 0 0 [lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1] | = | = | =
+4 CHOIX-18/24 | achat 1 c 0 0 [armure-fer=1 armure-acier=1 armure-carbone=1] | = | = | =
+S sac-plein
+23 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+24 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+25 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+26 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+27 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+28 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+29 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+30 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+31 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+32 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+33 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+34 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+35 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+36 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+37 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+38 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+39 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+40 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+41 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+42 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+43 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+44 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+45 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+46 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+47 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+48 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+49 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+50 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+51 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+52 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+53 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+54 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+55 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999* lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+56 CHOIX-29 CHOIX-30 | = | = | piece-astrale=100035 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=1000 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999* lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=998 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | =
+S or-au-maximum
+7 CHOIX-69 | vente 2 o 0 0 [potion=1] | = | piece-astrale=2147483640 potion=1 | =
+8 CHOIX-69 | = | = | piece-astrale=2147483640 potion=1 | =
+S consommer
+6 BUG-12 | inventaire 2 o 0 0 [boeuf=2] | = | piece-astrale=150 boeuf=2 | 90 8276 960 B 1
+7 BUG-12 | inventaire 2 o 0 0 [boeuf=1] | = | piece-astrale=150 boeuf=1 | 100 8276 960 B 1
+8 BUG-12 | inventaire 2 o 0 0 [boeuf=1] | = | piece-astrale=150 boeuf=1 | 100 8276 960 B 1
+9 BUG-12 | = | = | piece-astrale=150 boeuf=1 | 100 8276 960 B 1
+10 BUG-12 | inventaire 2 o 0 0 [boeuf=1] | = | piece-astrale=150 boeuf=1 | 100 8276 960 B 1
+S consommer-pv-pleins
+5 BUG-12 | inventaire 2 o 0 0 [potion=1 boeuf=2] | = | piece-astrale=150 potion=1 boeuf=2 | =
+6 BUG-12 | inventaire 2 o 1 0 [potion=1 boeuf=2] | = | piece-astrale=150 potion=1 boeuf=2 | =
+7 BUG-12 | inventaire 2 o 1 0 [potion=1 boeuf=2] | = | piece-astrale=150 potion=1 boeuf=2 | =
+8 BUG-12 | = | = | piece-astrale=150 potion=1 boeuf=2 | =
+S consommer-potion
+6 BUG-12 | inventaire 2 o 0 0 [potion=7] | = | piece-astrale=150 potion=7 | 80 8276 960 B 1
+7 BUG-12 | inventaire 2 o 0 0 [potion=6] | = | piece-astrale=150 potion=6 | 100 8276 960 B 1
+8 BUG-12 | inventaire 2 o 0 0 [potion=6] | = | piece-astrale=150 potion=6 | 100 8276 960 B 1
+9 BUG-12 | inventaire 2 o 0 0 [potion=6] | = | piece-astrale=150 potion=6 | 100 8276 960 B 1
+10 BUG-12 | inventaire 2 o 0 0 [potion=6] | = | piece-astrale=150 potion=6 | 100 8276 960 B 1
+11 BUG-12 | inventaire 2 o 0 0 [potion=6] | = | piece-astrale=150 potion=6 | 100 8276 960 B 1
+12 BUG-12 | inventaire 2 o 0 0 [potion=6] | = | piece-astrale=150 potion=6 | 100 8276 960 B 1
+13 BUG-12 | inventaire 2 o 0 0 [potion=6] | = | piece-astrale=150 potion=6 | 100 8276 960 B 1
+14 BUG-12 | = | = | piece-astrale=150 potion=6 | 100 8276 960 B 1
+S consommer-boeuf
+6 BUG-12 | inventaire 2 o 0 0 [boeuf=7] | = | piece-astrale=150 boeuf=7 | 50 8276 960 B 1
+7 BUG-12 | inventaire 2 o 0 0 [boeuf=6] | = | piece-astrale=150 boeuf=6 | 70 8276 960 B 1
+8 BUG-12 | inventaire 2 o 0 0 [boeuf=5] | = | piece-astrale=150 boeuf=5 | 90 8276 960 B 1
+9 BUG-12 | inventaire 2 o 0 0 [boeuf=4] | = | piece-astrale=150 boeuf=4 | 100 8276 960 B 1
+10 BUG-12 | inventaire 2 o 0 0 [boeuf=4] | = | piece-astrale=150 boeuf=4 | 100 8276 960 B 1
+11 BUG-12 | inventaire 2 o 0 0 [boeuf=4] | = | piece-astrale=150 boeuf=4 | 100 8276 960 B 1
+12 BUG-12 | inventaire 2 o 0 0 [boeuf=4] | = | piece-astrale=150 boeuf=4 | 100 8276 960 B 1
+13 BUG-12 | inventaire 2 o 0 0 [boeuf=4] | = | piece-astrale=150 boeuf=4 | 100 8276 960 B 1
+14 BUG-12 | = | = | piece-astrale=150 boeuf=4 | 100 8276 960 B 1
+S consommer-porc
+6 BUG-12 | inventaire 2 o 0 0 [porc=7] | = | piece-astrale=150 porc=7 | 45 8276 960 B 1
+7 BUG-12 | inventaire 2 o 0 0 [porc=6] | = | piece-astrale=150 porc=6 | 60 8276 960 B 1
+8 BUG-12 | inventaire 2 o 0 0 [porc=5] | = | piece-astrale=150 porc=5 | 75 8276 960 B 1
+9 BUG-12 | inventaire 2 o 0 0 [porc=4] | = | piece-astrale=150 porc=4 | 90 8276 960 B 1
+10 BUG-12 | inventaire 2 o 0 0 [porc=3] | = | piece-astrale=150 porc=3 | 100 8276 960 B 1
+11 BUG-12 | inventaire 2 o 0 0 [porc=3] | = | piece-astrale=150 porc=3 | 100 8276 960 B 1
+12 BUG-12 | inventaire 2 o 0 0 [porc=3] | = | piece-astrale=150 porc=3 | 100 8276 960 B 1
+13 BUG-12 | inventaire 2 o 0 0 [porc=3] | = | piece-astrale=150 porc=3 | 100 8276 960 B 1
+14 BUG-12 | = | = | piece-astrale=150 porc=3 | 100 8276 960 B 1
+S consommer-poulet
+6 BUG-12 | inventaire 2 o 0 0 [poulet=7] | = | piece-astrale=150 poulet=7 | 40 8276 960 B 1
+7 BUG-12 | inventaire 2 o 0 0 [poulet=6] | = | piece-astrale=150 poulet=6 | 50 8276 960 B 1
+8 BUG-12 | inventaire 2 o 0 0 [poulet=5] | = | piece-astrale=150 poulet=5 | 60 8276 960 B 1
+9 BUG-12 | inventaire 2 o 0 0 [poulet=4] | = | piece-astrale=150 poulet=4 | 70 8276 960 B 1
+10 BUG-12 | inventaire 2 o 0 0 [poulet=3] | = | piece-astrale=150 poulet=3 | 80 8276 960 B 1
+11 BUG-12 | inventaire 2 o 0 0 [poulet=2] | = | piece-astrale=150 poulet=2 | 90 8276 960 B 1
+12 BUG-12 | inventaire 2 o 0 0 [poulet=1] | = | piece-astrale=150 poulet=1 | 100 8276 960 B 1
+13 BUG-12 | inventaire 2 o 0 0 [poulet=1] | = | piece-astrale=150 poulet=1 | 100 8276 960 B 1
+14 BUG-12 | = | = | piece-astrale=150 poulet=1 | 100 8276 960 B 1
+S inventaire-garde-objet
+10 CHOIX-30 | = | = | piece-astrale=165 arc-bois=1 bouclier-bois=1 | =
+11 CHOIX-30 | = | = | piece-astrale=165 arc-bois=1 bouclier-bois=1 | =
+12 CHOIX-30 CHOIX-74 | inventaire 0 o 1 0 [arc-bois=1 bouclier-bois=1] | = | piece-astrale=165 arc-bois=1 bouclier-bois=1 | =
+13 CHOIX-30 CHOIX-74 | inventaire 0 o 0 0 [arc-bois=1 bouclier-bois=1] | = | piece-astrale=165 arc-bois=1 bouclier-bois=1 | =
+14 CHOIX-30 | = | = | piece-astrale=165 arc-bois=1 bouclier-bois=1 | =
+S inventaire-garde-voisin
+10 CHOIX-30 | = | = | piece-astrale=165 epee-fer=1 bouclier-bois=1 | =
+11 CHOIX-30 | = | = | piece-astrale=165 epee-fer=1 bouclier-bois=1 | =
+12 CHOIX-30 | = | = | piece-astrale=165 epee-fer=1 bouclier-bois=1 | =
+13 CHOIX-30 | = | = | piece-astrale=165 epee-fer=1 bouclier-bois=1 | =
+14 CHOIX-30 | = | = | piece-astrale=165 epee-fer=1 bouclier-bois=1 | =
+S inventaire-garde-dernier
+12 CHOIX-30 | = | = | piece-astrale=165 epee-fer=1 arc-bois=1 | =
+13 CHOIX-30 | = | = | piece-astrale=165 epee-fer=1 arc-bois=1 | =
+14 CHOIX-30 CHOIX-74 | inventaire 0 o 1 0 [epee-fer=1 arc-bois=1] | = | piece-astrale=165 epee-fer=1 arc-bois=1 | =
+15 CHOIX-30 CHOIX-74 | inventaire 0 o 1 0 [epee-fer=1 arc-bois=1] | = | piece-astrale=165 epee-fer=1 arc-bois=1 | =
+16 CHOIX-30 CHOIX-74 | inventaire 0 o 0 0 [epee-fer=1 arc-bois=1] | = | piece-astrale=165 epee-fer=1 arc-bois=1 | =
+17 CHOIX-30 | = | = | piece-astrale=165 epee-fer=1 arc-bois=1 | =
+S inventaire-garde-vide
+12 CHOIX-30 CHOIX-67 | vente 2 c 0 0 [] | = | piece-astrale=162 | =
+13 CHOIX-30 | = | = | piece-astrale=162 | =
+14 CHOIX-30 CHOIX-67 CHOIX-74 | inventaire 2 c 0 0 [] | = | piece-astrale=162 | =
+15 CHOIX-30 CHOIX-67 CHOIX-74 | inventaire 3 c 0 0 [] | = | piece-astrale=162 | =
+16 CHOIX-30 CHOIX-67 CHOIX-74 | inventaire 3 c 0 0 [] | = | piece-astrale=162 | =
+17 CHOIX-30 CHOIX-67 CHOIX-74 | inventaire 3 c 0 0 [] | = | piece-astrale=162 | =
+18 CHOIX-30 | = | = | piece-astrale=162 | =
+S inventaire-garde-consomme
+9 BUG-12 | inventaire 2 o 0 0 [potion=1] | = | piece-astrale=150 potion=1 | 40 8276 960 B 1
+10 BUG-12 | = | = | piece-astrale=150 potion=1 | 40 8276 960 B 1
+11 BUG-12 | inventaire 2 o 0 0 [potion=1] | = | piece-astrale=150 potion=1 | 40 8276 960 B 1
+12 BUG-12 CHOIX-67 | inventaire 2 c 0 0 [] | = | piece-astrale=150 | 90 8276 960 B 1
+13 BUG-12 | = | = | piece-astrale=150 | 90 8276 960 B 1
+14 BUG-12 CHOIX-67 | inventaire 2 c 0 0 [] | = | piece-astrale=150 | 90 8276 960 B 1
+15 BUG-12 CHOIX-67 | inventaire 2 c 0 0 [] | = | piece-astrale=150 | 90 8276 960 B 1
+16 BUG-12 | = | = | piece-astrale=150 | 90 8276 960 B 1
+S inventaire-vide
+2 CHOIX-67 | inventaire 0 c 0 0 [] | = | = | =
+3 CHOIX-67 | inventaire 1 c 0 0 [] | = | = | =
+4 CHOIX-67 | inventaire 1 c 0 0 [] | = | = | =
+5 CHOIX-67 | inventaire 1 c 0 0 [] | = | = | =
+6 CHOIX-67 | inventaire 1 c 0 0 [] | = | = | =
+7 CHOIX-67 | inventaire 2 c 0 0 [] | = | = | =
+8 CHOIX-67 | inventaire 1 c 0 0 [] | = | = | =
+S inventaire-entree
+3 CHOIX-65 | inventaire 0 o 0 0 [epee-fer=1*] | = | piece-astrale=150 epee-fer=1* | =
+S inventaire-fleches
+2 CHOIX-66 | inventaire 1 c 0 0 [] | = | = | =
+5 CHOIX-66 | inventaire 0 o 1 0 [epee-fer=1 arc-bois=1] | = | = | =
+S inventaire-fleches-cotes
+2 CHOIX-66 | inventaire 0 o 0 0 [epee-fer=1 arc-bois=1] | = | = | =
+3 CHOIX-66 | inventaire 0 o 1 0 [epee-fer=1 arc-bois=1] | = | = | =
+5 CHOIX-66 | inventaire 1 c 0 0 [] | = | = | =
+S inventaire-echap
+3 CHOIX-19 | - | = | = | =
+4 CHOIX-19 | pause Reprendre | = | = | =
+5 CHOIX-19 | pause Reprendre | = | = | =
+6 CHOIX-19 | pause Reprendre | = | = | =
+7 CHOIX-19 | - | = | = | =
+8 CHOIX-19 | pause Reprendre | = | = | =
+S inventaire-journal
+2 CHOIX-18/24 | inventaire 0 c 0 0 [] | = | = | =
+3 CHOIX-18/24 | inventaire 1 c 0 0 [] | = | = | =
+S inventaire-F-pnj
+3 CHOIX-18/24 | inventaire 0 c 0 0 [] | = | = | =
+4 CHOIX-18/24 | inventaire 0 c 0 0 [] | = | = | =
+5 CHOIX-18/24 | - | = | = | =
+S inventaire-F-tableau
+3 CHOIX-18/24 | inventaire 0 c 0 0 [] | = | = | =
+S dialogue-inventaire
+3 CHOIX-18/24 | dialogue damien 1 | = | = | =
+S inventaire-sans-rien
+3 CHOIX-67 | inventaire 1 c 0 0 [] | = | = | =
+S sauver-tout
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+14 BUG-02 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+15 BUG-02 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+16 BUG-02 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+17 BUG-02 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+18 BUG-02 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+19 BUG-02 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+20 BUG-02 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+21 BUG-02 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+22 BUG-02 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+23 BUG-02 | = | 1:0 2:1,2 3:1,0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+24 BUG-02 | = | 1:0 2:1,2 3:1,0 4:1,0 5:0 6:0 7:0 8:0 | = | =
+25 BUG-02 BUG-11 CHOIX-43 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=123 epee-fer=1* potion=2 herbe-soin=2 | 37 798 2560 B 3
+26 BUG-02 BUG-11 CHOIX-43 | journal 2,4 | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=123 epee-fer=1* potion=2 herbe-soin=2 | 37 798 2560 B 3
+27 BUG-02 BUG-11 CHOIX-43 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=123 epee-fer=1* potion=2 herbe-soin=2 | 37 798 2560 B 3
+28 BUG-02 BUG-11 CHOIX-43 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=123 epee-fer=1* potion=2 herbe-soin=2 | 37 798 2560 B 3
+29 BUG-02 BUG-11 CHOIX-43 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=123 epee-fer=1* potion=2 herbe-soin=2 | 37 798 2560 B 3
+30 BUG-02 BUG-11 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=123 epee-fer=1* potion=2 herbe-soin=2 | =
+31 BUG-02 BUG-11 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=123 epee-fer=1* potion=2 herbe-soin=2 | =
+32 BUG-02 BUG-11 | = | 1:0 2:1,2 3:0 4:1,0 5:0 6:0 7:0 8:0 | piece-astrale=123 epee-fer=1* potion=2 herbe-soin=2 | =
+S sauver-equipement
+13 BUG-11 | = | = | piece-astrale=150 epee-fer=1* arc-bois=1* | =
+14 BUG-11 | inventaire 0 c 0 0 [epee-fer=1* arc-bois=1*] | = | piece-astrale=150 epee-fer=1* arc-bois=1* | =
+15 BUG-11 | inventaire 0 o 0 0 [epee-fer=1* arc-bois=1*] | = | piece-astrale=150 epee-fer=1* arc-bois=1* | =
+16 BUG-11 | = | = | piece-astrale=150 epee-fer=1* arc-bois=1* | =
+S sauver-quete-en-cours
+5 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:0 3:1,0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 BUG-03 | = | 1:0 2:0 3:1,1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=1 | =
+8 BUG-02 BUG-03 | = | 1:0 2:0 3:1,2 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=2 | =
+9 BUG-02 BUG-03 | = | 1:0 2:0 3:1,3 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=3 | =
+10 BUG-02 BUG-03 | = | 1:0 2:0 3:1,3 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=3 | =
+11 BUG-02 BUG-03 | = | 1:0 2:0 3:1,3 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=3 | =
+12 BUG-02 BUG-03 | = | 1:0 2:0 3:1,3 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=3 | =
+13 BUG-02 BUG-03 | = | 1:0 2:0 3:1,3 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=3 | =
+14 BUG-02 BUG-03 | = | 1:0 2:0 3:1,4 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=4 | =
+15 BUG-02 BUG-03 BUG-11 CHOIX-43 | = | 1:0 2:0 3:1,3 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=3 | 100 2496 2205 D 1
+16 BUG-02 BUG-03 BUG-11 | = | 1:0 2:0 3:1,4 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=4 | =
+17 BUG-02 BUG-03 BUG-11 | = | 1:0 2:0 3:P 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+18 BUG-02 BUG-03 BUG-11 | = | 1:0 2:0 3:P 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+19 BUG-02 BUG-03 BUG-11 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:P 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+20 BUG-02 BUG-03 BUG-11 | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:P 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+21 BUG-02 BUG-03 BUG-11 | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:P 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-lapin=5 | =
+22 BUG-02 BUG-03 BUG-11 CHOIX-33 | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=300 peau-lapin=5 | =
+23 BUG-02 BUG-03 BUG-11 CHOIX-33 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=300 peau-lapin=5 | =
+S sauver-quete-rendue
+9 BUG-02 | = | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 CHOIX-27 | dialogue duc-michel-a-rendre 1 | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 CHOIX-27 | dialogue duc-michel-a-rendre 2 | 1:P 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+13 BUG-02 CHOIX-27 | pause Reprendre | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+14 BUG-02 CHOIX-27 | pause Sauvegarder | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+15 BUG-02 CHOIX-27 | pause Sauvegarder : Partie sauvegardée ! | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+16 BUG-02 CHOIX-27 | = | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+17 BUG-02 CHOIX-27 | = | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+18 BUG-02 CHOIX-27 | = | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+19 BUG-02 CHOIX-27 | dialogue duc-michel-rendue 1 | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+20 BUG-02 CHOIX-27 | - | 1:R 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=330 | =
+S sauver-deux-fois
+8 CHOIX-08 | pause Reprendre | = | = | =
+9 CHOIX-08 | pause Sauvegarder | = | = | =
+10 CHOIX-08 | pause Sauvegarder : Partie sauvegardée ! | = | = | =
+13 CHOIX-08 | = | = | = | 60 8276 960 B 1
+S charger-sans-sauvegarde
+3 BUG-01 | = | - | - | -
+4 BUG-11 CHOIX-31 | = | = | piece-astrale=150 boeuf=3 potion=1 | =
+S sauver-puis-nouvelle
+7 BUG-11 CHOIX-31 | = | = | piece-astrale=150 boeuf=3 potion=1 | =
+8 BUG-11 | = | = | piece-astrale=150 | =
+S nouvelle-apres-progres
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-11 CHOIX-31 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 boeuf=3 potion=1 | =
+9 BUG-11 CHOIX-31 | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 boeuf=3 potion=1 | =
+10 BUG-11 CHOIX-31 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 boeuf=3 potion=1 | =
+11 BUG-11 CHOIX-31 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 boeuf=3 potion=1 | =
+12 BUG-11 CHOIX-31 | = | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 boeuf=3 potion=1 | =
+S mourir-sans-sauver
+4 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+5 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+6 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+7 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+8 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+9 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+10 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+11 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+12 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+13 BUG-02 | = | 1:0 2:1,0 3:0 4:0 5:0 6:0 7:0 8:0 | = | =
+S pause-navigation
+4 CHOIX-08 | pause Retour au menu | = | = | =
+5 CHOIX-08 | pause Options | = | = | =
+6 CHOIX-08 | pause Reprendre | = | = | =
+7 CHOIX-08 | pause Sauvegarder | = | = | =
+8 CHOIX-08 | pause Reprendre | = | = | =
+9 CHOIX-08 | pause Options | = | = | =
+10 CHOIX-08 | pause Retour au menu | = | = | =
+18 CHOIX-08 | pause Reprendre | = | = | =
+19 CHOIX-08 | - | = | = | =
+S pause-lettres
+2 CHOIX-66 | pause Sauvegarder | = | = | =
+4 CHOIX-66 | pause Sauvegarder | = | = | =
+5 CHOIX-65 CHOIX-66 | pause Sauvegarder : Partie sauvegardée ! | = | = | =
+S cueillir
+2 CHOIX-34 | = | = | piece-astrale=150 herbe-soin=1 | =
+3 CHOIX-34 | = | = | piece-astrale=150 herbe-soin=1 | =
+4 CHOIX-34 | = | = | piece-astrale=150 herbe-soin=1 | =
+5 CHOIX-34 | = | = | piece-astrale=150 herbe-soin=1 | =
+6 CHOIX-34 | = | = | piece-astrale=150 herbe-soin=1 | =
+7 BUG-02 CHOIX-34 | = | 1:0 2:1,1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=1 | =
+8 BUG-02 CHOIX-34 | = | 1:0 2:1,1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=1 | =
+S menu-navigation
+1 BUG-01 | = | - | - | -
+2 BUG-01 | = | - | - | -
+3 BUG-01 | = | - | - | -
+4 BUG-01 CHOIX-08 | menu Options | - | - | -
+5 BUG-01 CHOIX-08 | menu Nouvelle Partie | - | - | -
+6 BUG-01 CHOIX-08 | menu Charger la dernière partie | - | - | -
+7 BUG-01 CHOIX-08 | menu Nouvelle Partie | - | - | -
+8 BUG-01 CHOIX-08 | menu Options | - | - | -
+9 BUG-01 | = | - | - | -
+10 BUG-01 | = | - | - | -
+11 BUG-01 | = | - | - | -
+S menu-lettres
+1 BUG-01 | = | - | - | -
+2 BUG-01 CHOIX-66 | menu Charger la dernière partie | - | - | -
+3 BUG-01 CHOIX-66 | menu Quitter le jeu | - | - | -
+4 BUG-01 CHOIX-08 CHOIX-66 | menu Options | - | - | -
+5 BUG-01 CHOIX-08 | = | - | - | -
+6 BUG-01 CHOIX-08 CHOIX-66 | menu Charger la dernière partie | - | - | -
+7 BUG-01 CHOIX-08 | = | - | - | -
+8 BUG-01 CHOIX-08 CHOIX-66 | menu Options | - | - | -
+9 BUG-01 CHOIX-66 | menu Quitter le jeu | - | - | -
+10 BUG-01 CHOIX-66 | menu Charger la dernière partie | - | - | -
+11 BUG-01 | = | - | - | -
+12 BUG-01 | = | - | - | -
+13 BUG-01 | = | - | - | -
+S menu-cotes
+1 BUG-01 | = | - | - | -
+2 BUG-01 | = | - | - | -
+3 BUG-01 | = | - | - | -
+4 BUG-01 | = | - | - | -
+S menu-nouvelle
+1 BUG-01 | = | - | - | -
+2 BUG-01 CHOIX-09 | menu Nouvelle Partie nom «Joueur» | - | - | -
+3 BUG-01 CHOIX-09 | menu Nouvelle Partie nom «Essai» | - | - | -
+4 BUG-01 BUG-11 CHOIX-09 CHOIX-31 | - | = | piece-astrale=150 boeuf=3 potion=1 | =
+5 BUG-01 BUG-11 CHOIX-09 CHOIX-31 | inventaire 0 c 0 0 [] | = | piece-astrale=150 boeuf=3 potion=1 | =
+6 BUG-01 BUG-11 CHOIX-09 CHOIX-31 | - | = | piece-astrale=150 boeuf=3 potion=1 | =
+7 BUG-01 BUG-11 CHOIX-09 CHOIX-31 | journal vide | = | piece-astrale=150 boeuf=3 potion=1 | =
+8 BUG-01 BUG-11 CHOIX-09 CHOIX-31 | - | = | piece-astrale=150 boeuf=3 potion=1 | =
+S menu-nouvelle-espace
+1 BUG-01 | = | - | - | -
+2 BUG-01 CHOIX-09 CHOIX-65 | menu Nouvelle Partie nom «Joueur» | - | - | -
+3 BUG-01 CHOIX-09 CHOIX-65 | menu Nouvelle Partie nom «Joueur» | - | - | -
+4 BUG-01 CHOIX-09 CHOIX-65 | menu Nouvelle Partie nom «Essai» | - | - | -
+5 BUG-01 BUG-11 CHOIX-09 CHOIX-31 CHOIX-65 | - | = | piece-astrale=150 boeuf=3 potion=1 | =
+S menu-nom-propose
+1 BUG-01 | = | - | - | -
+2 BUG-01 CHOIX-09 | menu Nouvelle Partie nom «Joueur» | - | - | -
+3 BUG-01 BUG-11 CHOIX-09 CHOIX-31 | - | = | piece-astrale=150 boeuf=3 potion=1 | =
+4 BUG-01 | = | - | - | -
+S menu-nom-vide
+1 BUG-01 | = | - | - | -
+2 BUG-01 CHOIX-09 | menu Nouvelle Partie nom «Joueur» | - | - | -
+3 BUG-01 | = | - | - | -
+4 BUG-01 CHOIX-09 | menu Nouvelle Partie nom «» : Entrez un nom pour commencer | - | - | -
+5 BUG-01 CHOIX-09 | menu Nouvelle Partie nom «Essai» | - | - | -
+6 BUG-01 BUG-11 CHOIX-09 CHOIX-31 | - | = | piece-astrale=150 boeuf=3 potion=1 | =
+S menu-nom-fleches
+1 BUG-01 | = | - | - | -
+2 BUG-01 CHOIX-09 | menu Nouvelle Partie nom «Joueur» | - | - | -
+3 BUG-01 CHOIX-09 | menu Nouvelle Partie nom «Joueur» | - | - | -
+4 BUG-01 CHOIX-09 | menu Nouvelle Partie nom «Joueur» | - | - | -
+S menu-nom-echap
+1 BUG-01 | = | - | - | -
+2 BUG-01 CHOIX-09 | menu Nouvelle Partie nom «Joueur» | - | - | -
+3 BUG-01 CHOIX-09 | menu Nouvelle Partie | - | - | -
+4 BUG-01 CHOIX-09 | menu Nouvelle Partie | - | - | -
+S menu-charger
+8 BUG-01 | = | - | - | -
+9 BUG-01 | = | - | - | -
+10 BUG-11 | = | = | piece-astrale=150 potion=1 | =
+11 BUG-11 | = | = | piece-astrale=150 potion=1 | =
+12 BUG-11 | = | = | piece-astrale=150 potion=1 | =
+S menu-charger-lettres
+8 BUG-01 | = | - | - | -
+9 BUG-01 CHOIX-66 | menu Charger la dernière partie | - | - | -
+10 BUG-11 CHOIX-65 CHOIX-66 | - | = | piece-astrale=150 potion=1 | 50 8276 960 B 1
+11 BUG-11 CHOIX-65 CHOIX-66 | inventaire 0 c 0 0 [] | = | piece-astrale=150 potion=1 | 50 8276 960 B 1
+12 BUG-11 CHOIX-65 CHOIX-66 | - | = | piece-astrale=150 potion=1 | 50 8276 960 B 1
+S menu-sans-sauvegarde
+1 BUG-01 | = | - | - | -
+2 BUG-01 | = | - | - | -
+3 BUG-01 | = | - | - | -
+4 BUG-01 | = | - | - | -
+5 BUG-01 CHOIX-09 | menu Nouvelle Partie nom «Joueur» | - | - | -
+S menu-sans-sauvegarde-lettres
+1 BUG-01 | = | - | - | -
+2 BUG-01 CHOIX-66 | menu Charger la dernière partie | - | - | -
+3 BUG-01 CHOIX-65 CHOIX-66 | menu Charger la dernière partie : Aucune sauvegarde trouvée | - | - | -
+4 BUG-01 CHOIX-65 CHOIX-66 | menu Nouvelle Partie : Aucune sauvegarde trouvée | - | - | -
+5 BUG-01 CHOIX-09 CHOIX-65 | menu Nouvelle Partie nom «Joueur» | - | - | -
+S menu-quitter
+1 BUG-01 | = | - | - | -
+2 BUG-01 | = | - | - | -
+3 BUG-01 | = | - | - | -
+4 BUG-01 | = | - | - | -
+S menu-quitter-lettres
+1 BUG-01 | = | - | - | -
+2 BUG-01 CHOIX-66 | menu Charger la dernière partie | - | - | -
+3 BUG-01 CHOIX-66 | menu Quitter le jeu | - | - | -
+4 BUG-01 CHOIX-65 CHOIX-66 | menu Quitter le jeu : jeu fermé | - | - | -
+S menu-touches-du-jeu
+1 BUG-01 | = | - | - | -
+2 BUG-01 | menu Nouvelle Partie | - | - | -
+3 BUG-01 | menu Nouvelle Partie | - | - | -
+4 BUG-01 | = | - | - | -
+5 BUG-01 | menu Nouvelle Partie | - | - | -
+6 BUG-01 | = | - | - | -
+7 BUG-01 | menu Nouvelle Partie | - | - | -
+8 BUG-01 | menu Nouvelle Partie | - | - | -
+9 BUG-01 | menu Nouvelle Partie | - | - | -
+10 BUG-01 | menu Nouvelle Partie | - | - | -

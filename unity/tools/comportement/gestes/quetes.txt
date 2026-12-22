@@ -1,0 +1,131 @@
+# nom | sac de départ | gestes. X*3 répète ; objet=quantité, * s'il est équipé.
+@ | lance-ferite | Lance en ferite
+@ | lance-acier | Lance en acier
+@ | lance-carbone | Lance en carbone
+@ | epee-fer | Épée en fer
+@ | epee-acier | Épée en acier
+@ | epee-carbone | Épée en carbone
+@ | arc-bois | Arc en bois
+@ | arc-fer | Arc en fer
+@ | arc-carbone | Arc en carbone
+@ | bouclier-bois | Bouclier en bois
+@ | bouclier-fer | Bouclier en fer
+@ | bouclier-carbone | Bouclier en carbone
+@ | fleche-bois | flèche en bois
+@ | fleche-fer | flèche en fer
+@ | fleche-carbone | flèche en carbone
+@ | armure-fer | Armure de fer
+@ | armure-acier | Armure en acier
+@ | armure-carbone | Armure en carbone
+@ | hache | Hache
+@ | pioche | Pioche
+@ | potion | Potion
+@ | boeuf | boeuf
+@ | porc | Porc
+@ | poulet | poulet
+@ | divers-1 | Divers 1
+@ | divers-2 | Divers 2
+@ | piece-astrale | Pièce Astrale | Divers | 0
+@ | peau-gobelin | Peau de Gobelin | Divers | 0
+@ | peau-ogre | Peau d'Ogre | Divers | 0
+@ | peau-orc | Peau d'Orc | Divers | 0
+@ | peau-lucas | Peau de Lucas | Divers | 0
+@ | peau-lapin | Peau de Lapin | Divers | 0
+@ | peau-lapin-cornu | Peau de Lapin Horned | Divers | 0
+@ | oreille-gobelin | Oreille de gobelin | Objet de quête | 0
+@ | herbe-soin | Herbe de soin | Objet de quête | 0
+# Quête 1, chez le Duc
+duc-accepter | piece-astrale=150 | aller:Duc_Michel F ENTREE*6 O G S D G F ENTREE F
+duc-refuser | piece-astrale=150 | aller:Duc_Michel F ENTREE*6 N G G
+duc-finir-sans-repondre | piece-astrale=150 | aller:Duc_Michel F ENTREE*7 F ENTREE*2
+duc-O-trop-tot | piece-astrale=150 | aller:Duc_Michel F O F ENTREE*3 O
+duc-N-trop-tot | piece-astrale=150 | aller:Duc_Michel F N F ENTREE*3 N
+duc-refuser-puis-accepter | piece-astrale=150 | aller:Duc_Michel F ENTREE*6 N F ENTREE*6 O
+duc-F-pendant | piece-astrale=150 | aller:Duc_Michel F ENTREE*2 F F ENTREE
+duc-echap | piece-astrale=150 | aller:Duc_Michel F ENTREE*2 ECHAP ECHAP F ENTREE
+duc-espace | piece-astrale=150 | aller:Duc_Michel F ESPACE*2 ENTREE
+duc-journal-pendant | piece-astrale=150 | aller:Duc_Michel F G G ENTREE
+duc-complet | piece-astrale=150 | aller:Duc_Michel F ENTREE*6 O donner:peau-gobelin=1*10 G S G F ENTREE*2 G G F ENTREE F ENTREE*6 O
+duc-9-peaux | piece-astrale=150 | aller:Duc_Michel F ENTREE*6 O donner:peau-gobelin=9 F ENTREE*2 donner:peau-gobelin=1 F ENTREE ENTREE
+duc-peaux-avant | piece-astrale=150 peau-gobelin=12 | aller:Duc_Michel F ENTREE*6 O F ENTREE*2
+duc-rendre-echap | piece-astrale=150 peau-gobelin=10 | aller:Duc_Michel F ENTREE*6 O F ENTREE ECHAP ECHAP F ENTREE*2
+duc-gobelins | piece-astrale=150 | aller:Duc_Michel F ENTREE*6 O tuer:goblin*10 F ENTREE*2
+damien-O | piece-astrale=150 | aller:Damien F O F ENTREE*3 F ENTREE N
+morgane-O | piece-astrale=150 | aller:Morgane F O F ENTREE*3 F ENTREE N
+fostine-O | piece-astrale=150 | aller:Fostine F O F ENTREE*3 F ENTREE N
+pierre-O | piece-astrale=150 | aller:Pierre F O F ENTREE*3 F ENTREE N
+marie-O | piece-astrale=150 | aller:Marie F O F ENTREE*3 F ENTREE N
+jean-O | piece-astrale=150 | aller:Jean F O F ENTREE*3 F ENTREE N
+luc-O | piece-astrale=150 | aller:Luc F O F ENTREE*3 F ENTREE N
+paul-O | piece-astrale=150 | aller:Paul F O F ENTREE*3 F ENTREE N
+claude-O | piece-astrale=150 | aller:Claude F O F ENTREE*3 F ENTREE N
+gaspard-O | piece-astrale=150 | aller:Gaspard F O F ENTREE*3 F ENTREE N
+damien-duc-a-rendre | piece-astrale=150 peau-gobelin=10 | aller:Duc_Michel F ENTREE*6 O aller:Damien F ENTREE*3 F O
+loin-de-tout | piece-astrale=150 | F O N ENTREE G G
+# Tableau : chaque quête prise, avancée, rendue, reprise
+quete-2 | piece-astrale=150 | aller:tableau F S*1 D ENTREE F G S D D G donner:herbe-soin=1*5 F S*1 ENTREE F G S G F S*1 ENTREE F G S G
+quete-2-trop-tot | piece-astrale=150 | aller:tableau F S*1 ENTREE F donner:herbe-soin=1*4 F S*1 ENTREE F G S G donner:herbe-soin=1 F S*1 F
+quete-3 | piece-astrale=150 | aller:tableau F S*2 D ENTREE F G S D D G tuer:rabbit*5 F S*2 ENTREE F G S G F S*2 ENTREE F G S G
+quete-3-trop-tot | piece-astrale=150 | aller:tableau F S*2 ENTREE F tuer:rabbit*4 F S*2 ENTREE F G S G tuer:rabbit F S*2 F
+quete-4 | piece-astrale=150 | aller:tableau F S*3 D ENTREE F G S D D G tuer:rabbit-horned*5 F S*3 ENTREE F G S G F S*3 ENTREE F G S G
+quete-4-trop-tot | piece-astrale=150 | aller:tableau F S*3 ENTREE F tuer:rabbit-horned*4 F S*3 ENTREE F G S G tuer:rabbit-horned F S*3 F
+quete-5 | piece-astrale=150 | aller:tableau F S*4 D ENTREE F G S D D G donner:oreille-gobelin=1*5 F S*4 ENTREE F G S G F S*4 ENTREE F G S G
+quete-5-trop-tot | piece-astrale=150 | aller:tableau F S*4 ENTREE F donner:oreille-gobelin=1*4 F S*4 ENTREE F G S G donner:oreille-gobelin=1 F S*4 F
+quete-6 | piece-astrale=150 | aller:tableau F S*5 D ENTREE F G S D D G donner:peau-orc=1*5 F S*5 ENTREE F G S G F S*5 ENTREE F G S G
+quete-6-trop-tot | piece-astrale=150 | aller:tableau F S*5 ENTREE F donner:peau-orc=1*4 F S*5 ENTREE F G S G donner:peau-orc=1 F S*5 F
+quete-7 | piece-astrale=150 | aller:tableau F S*6 D ENTREE F G S D D G tuer:rabbit*10 F S*6 ENTREE F G S G F S*6 ENTREE F G S G
+quete-7-trop-tot | piece-astrale=150 | aller:tableau F S*6 ENTREE F tuer:rabbit*9 F S*6 ENTREE F G S G tuer:rabbit F S*6 F
+quete-8 | piece-astrale=150 | aller:tableau F S*7 D ENTREE F G S D D G donner:pioche=1*5 F S*7 ENTREE F G S G F S*7 ENTREE F G S G
+quete-8-trop-tot | piece-astrale=150 | aller:tableau F S*7 ENTREE F donner:pioche=1*4 F S*7 ENTREE F G S G donner:pioche=1 F S*7 F
+quete-2-objets-avant | piece-astrale=150 herbe-soin=11 | aller:tableau F S*1 ENTREE S*1 ENTREE S*1 F G S G
+quete-5-objets-avant | piece-astrale=150 oreille-gobelin=11 | aller:tableau F S*4 ENTREE S*4 ENTREE S*4 F G S G
+quete-6-objets-avant | piece-astrale=150 peau-orc=11 | aller:tableau F S*5 ENTREE S*5 ENTREE S*5 F G S G
+quete-8-objets-avant | piece-astrale=150 pioche=11 | aller:tableau F S*7 ENTREE S*7 ENTREE S*7 F G S G
+quete-5-gobelins | piece-astrale=150 | aller:tableau F S*4 ENTREE F tuer:goblin*5 F S*4 ENTREE F
+quete-6-orcs | piece-astrale=150 | aller:tableau F S*5 ENTREE F tuer:orc*5 F S*5 ENTREE F
+quete-3-kills-avant | piece-astrale=150 | tuer:rabbit*5 aller:tableau F S*2 ENTREE F tuer:rabbit F S*2 F
+quete-3-autre-espece | piece-astrale=150 | aller:tableau F S*2 ENTREE F tuer:rabbit-horned*2 tuer:goblin tuer:ogre tuer:orc tuer:lucas tuer:rabbit G S G
+quetes-3-et-7 | piece-astrale=150 | aller:tableau F S*2 ENTREE S*6 W ENTREE F tuer:rabbit*5 F S*2 ENTREE F tuer:rabbit*5 F S*6 F
+quete-2-deux-fois | piece-astrale=150 herbe-soin=10 | aller:tableau F S ENTREE S ENTREE S ENTREE S ENTREE F
+quete-8-objets-vendus | piece-astrale=150 | aller:tableau F S*7 ENTREE F donner:pioche=5 aller:marchand F E S*3 D ESPACE F aller:tableau F S*7 F G S G
+# Tableau : navigation
+tableau-S | piece-astrale=150 | aller:tableau F S*9 F
+tableau-W | piece-astrale=150 | aller:tableau F W*9 F
+tableau-W-S | piece-astrale=150 | aller:tableau F W S S W W F
+tableau-detail | piece-astrale=150 | aller:tableau F D S D S D D W D F
+tableau-entree-sans-choix | piece-astrale=150 | aller:tableau F ENTREE D F
+tableau-entree-deux-fois | piece-astrale=150 | aller:tableau F S ENTREE ENTREE S F
+tableau-detail-puis-accepter | piece-astrale=150 | aller:tableau F S S D ENTREE S D F
+tableau-choix-garde | piece-astrale=150 | aller:tableau F S S S F F S ENTREE F
+tableau-detail-garde | piece-astrale=150 | aller:tableau F S S D F F S F
+tableau-garde-ailleurs | piece-astrale=150 | aller:tableau F S S D F aller:Damien F ENTREE ENTREE ENTREE aller:tableau F W F
+tableau-espace | piece-astrale=150 | aller:tableau F S S ESPACE F
+tableau-A-Q-E-O-N | piece-astrale=150 | aller:tableau F S A Q O N F
+tableau-fleches | piece-astrale=150 | aller:tableau F BAS BAS HAUT F
+tableau-echap | piece-astrale=150 | aller:tableau F S ECHAP ECHAP F ECHAP ECHAP
+tableau-journal | piece-astrale=150 | aller:tableau F S G S G F
+tableau-inventaire | piece-astrale=150 | aller:tableau F S E E F
+tableau-S-ferme | piece-astrale=150 | aller:tableau F S F S S ENTREE F
+tableau-tout-prendre | piece-astrale=150 | aller:tableau F S ENTREE S ENTREE S ENTREE S ENTREE S ENTREE S ENTREE S ENTREE D ENTREE F F F G S*8 G
+tableau-vide-S | piece-astrale=150 | aller:tableau F S ENTREE S ENTREE S ENTREE S ENTREE S ENTREE S ENTREE S ENTREE S S F
+tableau-vide-W | piece-astrale=150 | aller:tableau F S ENTREE S ENTREE S ENTREE S ENTREE S ENTREE S ENTREE S ENTREE W F
+tableau-trous | piece-astrale=150 | aller:tableau F S*2 ENTREE S*3 ENTREE S*2 W*3 F
+# Journal
+journal-vide | piece-astrale=150 | G S W D ENTREE ESPACE G
+journal-S | piece-astrale=150 | aller:tableau F S ENTREE S*3 ENTREE W ENTREE F G S*4 G
+journal-W | piece-astrale=150 | aller:tableau F S ENTREE S*3 ENTREE W ENTREE F G W*4 G
+journal-W-avec-8 | piece-astrale=150 | aller:tableau F S ENTREE S*6 ENTREE F G W W S G
+journal-detail | piece-astrale=150 | aller:tableau F S ENTREE S*3 ENTREE W ENTREE F G D S D S D D W D G
+journal-garde | piece-astrale=150 | aller:tableau F S ENTREE S*3 ENTREE W ENTREE F G S S D G G S G
+journal-garde-rendue | piece-astrale=150 | aller:tableau F S ENTREE S*2 ENTREE S*3 ENTREE F G S D G donner:herbe-soin=5 F S ENTREE F G S G
+journal-garde-autre-rendue | piece-astrale=150 | aller:tableau F S ENTREE S*2 ENTREE S*3 ENTREE F G S S D G donner:herbe-soin=5 F S ENTREE F G S G
+journal-garde-derniere-rendue | piece-astrale=150 | aller:tableau F S ENTREE F G S D G donner:herbe-soin=5 F S ENTREE F G S D G
+journal-garde-nouvelle | piece-astrale=150 | aller:tableau F S*3 ENTREE F G S D G F S ENTREE F G S G
+journal-entree | piece-astrale=150 | aller:tableau F S ENTREE S*3 ENTREE W ENTREE F G S ENTREE ESPACE A G
+journal-echap | piece-astrale=150 | aller:tableau F S ENTREE S*3 ENTREE W ENTREE F G S ECHAP ECHAP G G
+journal-F-au-tableau | piece-astrale=150 | aller:tableau F S ENTREE S*3 ENTREE W ENTREE F G S F F G
+journal-inventaire | piece-astrale=150 | aller:tableau F S ENTREE S*3 ENTREE W ENTREE F G E E G
+journal-fleches | piece-astrale=150 | aller:tableau F S ENTREE S*3 ENTREE W ENTREE F G BAS BAS HAUT G
+journal-partout | piece-astrale=150 | G G aller:Damien G G aller:marchand G G
+# Dernier : prouve le blocage du jeu Java
+blocage | piece-astrale=150 | aller:tableau F S ENTREE S ENTREE S ENTREE S ENTREE S ENTREE S ENTREE S ENTREE BLOCAGE

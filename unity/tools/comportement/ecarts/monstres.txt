@@ -1,0 +1,148 @@
+S goblin-reperage-290-D BUG-04
+R non
+S goblin-reperage-299-D BUG-04
+R non
+S goblin-reperage-301-G BUG-04
+R oui
+S goblin-reperage-310-G BUG-04
+R oui
+S goblin-reperage-239-H BUG-04
+R non
+S goblin-reperage-241-B CHOIX-38
+R oui
+S goblin-reperage-260-B CHOIX-38
+R oui
+S goblin-reperage-diagonale-180 BUG-04
+R non
+S goblin-reperage-diagonale-211 BUG-04
+R non
+S goblin-contact BUG-05
+J 0 10
+J 121 10
+J 242 10
+J 363 10
+S goblin-contact-parade BUG-05
+J 0 10
+J 121 10
+J 242 10
+J 363 10
+S ogre-reperage-290-D BUG-04
+R non
+S ogre-reperage-299-D BUG-04
+R non
+S ogre-reperage-301-G BUG-04
+R oui
+S ogre-reperage-310-G BUG-04
+R oui
+S ogre-reperage-239-H BUG-04
+R non
+S ogre-reperage-241-B CHOIX-38
+R oui
+S ogre-reperage-260-B CHOIX-38
+R oui
+S ogre-reperage-diagonale-180 BUG-04
+R non
+S ogre-reperage-diagonale-211 BUG-04
+R non
+S ogre-contact BUG-05
+J 0 15
+J 121 15
+J 242 15
+J 363 15
+S ogre-contact-parade BUG-05
+J 0 15
+J 121 15
+J 242 15
+J 363 15
+S orc-reperage-290-D BUG-04
+R non
+S orc-reperage-299-D BUG-04
+R non
+S orc-reperage-301-G BUG-04
+R oui
+S orc-reperage-310-G BUG-04
+R oui
+S orc-reperage-239-H BUG-04
+R non
+S orc-reperage-241-B CHOIX-38
+R oui
+S orc-reperage-260-B CHOIX-38
+R oui
+S orc-reperage-diagonale-180 BUG-04
+R non
+S orc-reperage-diagonale-211 BUG-04
+R non
+S orc-contact BUG-05
+J 0 20
+J 121 20
+J 242 20
+J 363 20
+S orc-contact-parade BUG-05
+J 0 20
+J 121 20
+J 242 20
+J 363 20
+S lucas-reperage-290-D BUG-04
+R non
+S lucas-reperage-299-D BUG-04
+R non
+S lucas-reperage-301-G BUG-04
+R oui
+S lucas-reperage-310-G BUG-04
+R oui
+S lucas-reperage-239-H BUG-04
+R non
+S lucas-reperage-241-B CHOIX-38
+R oui
+S lucas-reperage-260-B CHOIX-38
+R oui
+S lucas-reperage-diagonale-180 BUG-04
+R non
+S lucas-reperage-diagonale-211 BUG-04
+R non
+S lucas-contact BUG-05 CHOIX-36
+J 0 45
+J 61 45
+J 122 45
+J 183 45
+J 244 45
+J 305 45
+J 366 45
+S lucas-contact-parade BUG-05 CHOIX-36
+J 0 45
+J 61 45
+J 122 45
+J 183 45
+J 244 45
+J 305 45
+J 366 45
+S rabbit-horned-reperage-250-G BUG-14
+R oui
+S rabbit-horned-reperage-290-G BUG-14
+R oui
+S rabbit-horned-reperage-290-D BUG-04
+R non
+S rabbit-horned-reperage-299-G BUG-14
+R oui
+S rabbit-horned-reperage-299-D BUG-04
+R non
+S rabbit-horned-reperage-301-G BUG-04 BUG-14
+R oui
+S rabbit-horned-reperage-310-G BUG-04 BUG-14
+R oui
+S rabbit-horned-reperage-200-H BUG-14
+R oui
+S rabbit-horned-reperage-200-B BUG-14
+R oui
+S rabbit-horned-reperage-239-H BUG-14
+R oui
+S rabbit-horned-reperage-239-B BUG-14
+R oui
+S rabbit-horned-reperage-241-H BUG-14 CHOIX-38
+R oui
+S rabbit-horned-reperage-241-B BUG-14 CHOIX-38
+R oui
+S rabbit-horned-reperage-260-B BUG-14 CHOIX-38
+R oui
+S rabbit-horned-reperage-diagonale-180 BUG-04
+R non

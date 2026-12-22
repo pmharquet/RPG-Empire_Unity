@@ -1,0 +1,63 @@
+# nom | sac de départ | gestes. X*3 répète. Où F agit, à 0,1 px près : N, S, O, E de la zone, d'abord juste dehors.
+@ | lance-ferite | Lance en ferite
+@ | lance-acier | Lance en acier
+@ | lance-carbone | Lance en carbone
+@ | epee-fer | Épée en fer
+@ | epee-acier | Épée en acier
+@ | epee-carbone | Épée en carbone
+@ | arc-bois | Arc en bois
+@ | arc-fer | Arc en fer
+@ | arc-carbone | Arc en carbone
+@ | bouclier-bois | Bouclier en bois
+@ | bouclier-fer | Bouclier en fer
+@ | bouclier-carbone | Bouclier en carbone
+@ | fleche-bois | flèche en bois
+@ | fleche-fer | flèche en fer
+@ | fleche-carbone | flèche en carbone
+# PNJ et tableau : moins de 70 px. Le Java mesure depuis le coin du PNJ, nous depuis ses pieds, à (+64, +32) de ce coin.
+# Dehors, on arrive de loin : la cible quittée garde une marge (CHOIX-76), essayée à part.
+# Damien, coin en (750, 2550) : bords du Java, puis les nôtres, puis nos diagonales
+zone-damien-java | - | aller:750,2620.1 F ENTREE*3 aller:750,2479.9 F ENTREE*3 aller:679.9,2550 F ENTREE*3 aller:820.1,2550 F ENTREE*3 aller:750,2480.1 F ENTREE*3 aller:750,2619.9 F ENTREE*3 aller:680.1,2550 F ENTREE*3 aller:819.9,2550 F ENTREE*3
+zone-damien | - | aller:814,2652.1 F ENTREE*3 aller:814,2511.9 F ENTREE*3 aller:743.9,2582 F ENTREE*3 aller:884.1,2582 F ENTREE*3 aller:814,2651.9 F ENTREE*3 aller:814,2512.1 F ENTREE*3 aller:744.1,2582 F ENTREE*3 aller:883.9,2582 F ENTREE*3
+zone-damien-diagonales | - | aller:764.4,2532.4 F ENTREE*3 aller:764.4,2631.6 F ENTREE*3 aller:863.6,2532.4 F ENTREE*3 aller:863.6,2631.6 F ENTREE*3 aller:764.6,2532.6 F ENTREE*3 aller:764.6,2631.4 F ENTREE*3 aller:863.4,2532.6 F ENTREE*3 aller:863.4,2631.4 F ENTREE*3
+# Les autres PNJ
+zone-duc-michel | - | aller:8584,3342.1 F ENTREE*7 aller:8584,3201.9 F ENTREE*7 aller:8513.9,3272 F ENTREE*7 aller:8654.1,3272 F ENTREE*7 aller:8584,3341.9 F ENTREE*7 aller:8584,3202.1 F ENTREE*7 aller:8514.1,3272 F ENTREE*7 aller:8653.9,3272 F ENTREE*7
+zone-morgane | - | aller:1264,3247.1 F ENTREE*3 aller:1264,3106.9 F ENTREE*3 aller:1193.9,3177 F ENTREE*3 aller:1334.1,3177 F ENTREE*3 aller:1264,3246.9 F ENTREE*3 aller:1264,3107.1 F ENTREE*3 aller:1194.1,3177 F ENTREE*3 aller:1333.9,3177 F ENTREE*3
+zone-fostine | - | aller:964,682.1 F ENTREE*3 aller:964,541.9 F ENTREE*3 aller:893.9,612 F ENTREE*3 aller:1034.1,612 F ENTREE*3 aller:964,681.9 F ENTREE*3 aller:964,542.1 F ENTREE*3 aller:894.1,612 F ENTREE*3 aller:1033.9,612 F ENTREE*3
+zone-pierre | - | aller:5364,4702.1 F ENTREE*3 aller:5364,4561.9 F ENTREE*3 aller:5293.9,4632 F ENTREE*3 aller:5434.1,4632 F ENTREE*3 aller:5364,4701.9 F ENTREE*3 aller:5364,4562.1 F ENTREE*3 aller:5294.1,4632 F ENTREE*3 aller:5433.9,4632 F ENTREE*3
+zone-marie | - | aller:5764,4352.1 F ENTREE*3 aller:5764,4211.9 F ENTREE*3 aller:5693.9,4282 F ENTREE*3 aller:5834.1,4282 F ENTREE*3 aller:5764,4351.9 F ENTREE*3 aller:5764,4212.1 F ENTREE*3 aller:5694.1,4282 F ENTREE*3 aller:5833.9,4282 F ENTREE*3
+zone-jean | - | aller:8314,2902.1 F ENTREE*3 aller:8314,2761.9 F ENTREE*3 aller:8243.9,2832 F ENTREE*3 aller:8384.1,2832 F ENTREE*3 aller:8314,2901.9 F ENTREE*3 aller:8314,2762.1 F ENTREE*3 aller:8244.1,2832 F ENTREE*3 aller:8383.9,2832 F ENTREE*3
+zone-luc | - | aller:8464,2452.1 F ENTREE*3 aller:8464,2311.9 F ENTREE*3 aller:8393.9,2382 F ENTREE*3 aller:8534.1,2382 F ENTREE*3 aller:8464,2451.9 F ENTREE*3 aller:8464,2312.1 F ENTREE*3 aller:8394.1,2382 F ENTREE*3 aller:8533.9,2382 F ENTREE*3
+zone-paul | - | aller:8014,2702.1 F ENTREE*3 aller:8014,2561.9 F ENTREE*3 aller:7943.9,2632 F ENTREE*3 aller:8084.1,2632 F ENTREE*3 aller:8014,2701.9 F ENTREE*3 aller:8014,2562.1 F ENTREE*3 aller:7944.1,2632 F ENTREE*3 aller:8083.9,2632 F ENTREE*3
+zone-claude | - | aller:5414,2502.1 F ENTREE*3 aller:5414,2361.9 F ENTREE*3 aller:5343.9,2432 F ENTREE*3 aller:5484.1,2432 F ENTREE*3 aller:5414,2501.9 F ENTREE*3 aller:5414,2362.1 F ENTREE*3 aller:5344.1,2432 F ENTREE*3 aller:5483.9,2432 F ENTREE*3
+zone-gaspard | - | aller:6414,3102.1 F ENTREE*3 aller:6414,2961.9 F ENTREE*3 aller:6343.9,3032 F ENTREE*3 aller:6484.1,3032 F ENTREE*3 aller:6414,3101.9 F ENTREE*3 aller:6414,2962.1 F ENTREE*3 aller:6344.1,3032 F ENTREE*3 aller:6483.9,3032 F ENTREE*3
+# Marchand : carré de (1306, 1831) à (1354, 1879) dans le Java, bords compris ; chez nous comme un PNJ, coin en (1265, 1831)
+zone-marchand-java | - | aller:1330,1879.1 F F aller:1330,1830.9 F F aller:1305.9,1855 F F aller:1354.1,1855 F F aller:1306,1831 F F aller:1306,1879 F F aller:1354,1831 F F aller:1354,1879 F F
+zone-marchand | - | aller:1329,1933.1 F F aller:1329,1792.9 F F aller:1258.9,1863 F F aller:1399.1,1863 F F aller:1329,1932.9 F F aller:1329,1793.1 F F aller:1259.1,1863 F F aller:1398.9,1863 F F
+# Tableau, en (2496, 2205)
+zone-tableau | - | aller:2496,2275.1 F F aller:2496,2134.9 F F aller:2425.9,2205 F F aller:2566.1,2205 F F aller:2496,2274.9 F F aller:2496,2135.1 F F aller:2426.1,2205 F F aller:2565.9,2205 F F
+# Diaporama : carré de (8300, 2530) à (8348, 2578), bords compris
+zone-diaporama | - | aller:8324,2578.1 F F aller:8324,2529.9 F F aller:8299.9,2554 F F aller:8348.1,2554 F F aller:8300,2530 F F aller:8300,2578 F F aller:8348,2530 F F aller:8348,2578 F F
+# Herbes : juste dehors puis juste dedans, d'un côté différent à chaque herbe
+zone-herbes | - | aller:4056,5062.1 F aller:4056,5061.9 F aller:7656,5881.9 F aller:7656,5882.1 F aller:1345.9,4128 F aller:1346.1,4128 F aller:5614.1,6192 F aller:5613.9,6192 F aller:6696,4390.1 F aller:6696,4389.9 F aller:2424,5257.9 F aller:2424,5258.1 F aller:6817.9,3216 F aller:6818.1,3216 F aller:7150.1,4416 F aller:7149.9,4416 F aller:6120,4006.1 F aller:6120,4005.9 F aller:7656,2521.9 F aller:7656,2522.1 F aller:7681.9,3600 F aller:7682.1,3600 F aller:6382.1,2880 F aller:6381.9,2880 F
+# Marge de la cible quittée, jusqu'à 74,8 px : dedans, dehors dans la marge, dedans, au-delà ; puis dans la marge en venant de loin
+marge-damien | - | aller:814,2582 aller:888.7,2582 F ENTREE*3 aller:814,2582 aller:888.9,2582 F ENTREE*3 aller:888.7,2582 F ENTREE*3
+marge-marchand | - | aller:1329,1863 aller:1403.7,1863 F F aller:1329,1863 aller:1403.9,1863 F F aller:1403.7,1863 F F
+marge-tableau | - | aller:2496,2205 aller:2570.7,2205 F F aller:2496,2205 aller:2570.9,2205 F F aller:2570.7,2205 F F
+# Le diaporama n'en a pas
+marge-diaporama | - | aller:8324,2554 aller:8348.1,2554 F F
+# Côté regardé par le joueur, dans la zone des deux jeux : sans effet
+regard-damien | - | aller:780,2570 tourner:G F ENTREE*3 tourner:D F ENTREE*3 tourner:H F ENTREE*3 tourner:B F ENTREE*3
+regard-marchand | - | aller:1350,1860 tourner:G F F tourner:D F F tourner:H F F tourner:B F F
+regard-tableau | - | aller:2540,2205 tourner:G F F tourner:D F F tourner:H F F tourner:B F F
+# Deux cibles à la fois : jamais dans le jeu, où deux zones sont toujours séparées. Le banc déplace donc un PNJ (coin).
+# Deux PNJ, pieds en (814, 2582) et (914, 2582) : plus près du premier, du second, puis du premier vers le second, dans la marge et au-delà
+deux-pnj-java | - | deplacer:Morgane,850,2550 aller:790,2550 F ENTREE*3
+deux-pnj | - | deplacer:Morgane,850,2550 aller:863.9,2582 F ENTREE*3 aller:700,2400 aller:864.1,2582 F ENTREE*3
+deux-pnj-marge | - | deplacer:Morgane,850,2550 aller:814,2582 aller:868.7,2582 F ENTREE*3 aller:814,2582 aller:868.9,2582 F ENTREE*3
+# PNJ et tableau, pieds en (2604, 2237) : plus près du tableau, plus près du PNJ, puis trop loin du tableau
+pnj-et-tableau | - | deplacer:Damien,2540,2205 aller:2545,2219 F F ENTREE*3 aller:2560,2225 F F ENTREE*3 aller:2580,2230 F ENTREE*3
+# PNJ et marchand, pieds en (1404, 1863) : plus près du marchand, puis du PNJ
+pnj-et-marchand | - | deplacer:Damien,1340,1831 aller:1340,1850 F F ENTREE*3 aller:1375,1863 F ENTREE*3
+# PNJ et diaporama, pieds en (8364, 2572) : plus près du diaporama, qui cède
+diaporama-et-pnj | - | deplacer:Luc,8300,2540 aller:8310,2540 F F ENTREE*3

@@ -1,0 +1,15 @@
+{
+ "nom": "DIA-03",
+ "elements": [
+  {"id": "image-1", "type": "image", "x": 657.99, "y": 147.0, "largeur": 35.97, "hauteur": 36.0, "source": "Images/F_Key.png"},
+  {"id": "image-2", "type": "image", "x": 132.0, "y": 48.0, "largeur": 180.0, "hauteur": 20.0, "source": "UI/player_health_bar.png"},
+  {"id": "image-3", "type": "image", "x": 0.0, "y": 0.0, "largeur": 332.0, "hauteur": 140.0, "source": "UI/player_status.png"},
+  {"id": "image-4", "type": "image", "x": 46.0, "y": 36.0, "largeur": 48.0, "hauteur": 48.0, "source": "UI/icon/weapon/SW01-icon.png"},
+  {"id": "cadre-1", "type": "cadre", "x": 302.76, "y": 472.5, "largeur": 674.47, "hauteur": 187.5, "couleur": "#000000", "bordure": "#FFFFFF"},
+  {"id": "texte-1", "type": "texte", "x": 316.25, "y": 487.5, "largeur": 125.9, "hauteur": 16.5, "texte": "Duc_Michel :", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-2", "type": "texte", "x": 316.25, "y": 532.5, "largeur": 638.5, "hauteur": 16.5, "texte": "Je ne vous demande pas de les anéantir tous, bien sûr, mais d'en", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-3", "type": "texte", "x": 316.25, "y": 562.5, "largeur": 514.1, "hauteur": 16.5, "texte": "éliminer suffisamment pour faire passer le message.", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-4", "type": "texte", "x": 316.25, "y": 592.5, "largeur": 641.5, "hauteur": 16.5, "texte": "Rapportez-moi dix de leurs peaux... Oui, leurs peaux ! Cela suffira", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-5", "type": "texte", "x": 316.25, "y": 622.5, "largeur": 416.67, "hauteur": 16.5, "texte": "à prouver que vous avez fait le nécessaire.", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5}
+ ]
+}

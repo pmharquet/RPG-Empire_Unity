@@ -1,0 +1,125 @@
+D Duc_Michel 7
+D Damien 3
+D Morgane 3
+D Fostine 3
+D Pierre 3
+D Marie 3
+D Jean 3
+D Luc 3
+D Paul 3
+D Claude 3
+D Gaspard 3
+Q depart 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0
+Q duc-O 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0
+Q tableau-2 1:1 2:1 3:0 4:0 5:0 6:0 7:0 8:0
+Q tableau-3 1:1 2:1 3:1 4:0 5:0 6:0 7:0 8:0
+Q tableau-4 1:1 2:1 3:1 4:1 5:0 6:0 7:0 8:0
+Q tableau-5 1:1 2:1 3:1 4:1 5:1 6:0 7:0 8:0
+Q tableau-6 1:1 2:1 3:1 4:1 5:1 6:1 7:0 8:0
+Q tableau-7 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:0
+Q tableau-8 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:1
+R 1 180 unique La Menace Gobeline
+R 2 100 tableau La Cueillette des Herbes de Soin
+R 3 150 tableau Chasse aux lapins
+R 4 250 tableau Chasse aux lapins licorne
+R 5 380 tableau Une ouïe Gobeline
+R 6 850 tableau Une odeur d'orc
+R 7 50 tableau Invasion de nuisibles
+R 8 50 tableau Des pioches pour les mineurs
+ACHAT 29 29 0 Lance en ferite
+ACHAT 30 0 1 Lance en ferite
+VENTE 30 0 Lance en ferite
+ACHAT 29 29 0 Lance en acier
+ACHAT 30 0 1 Lance en acier
+VENTE 30 0 Lance en acier
+ACHAT 29 29 0 Lance en carbone
+ACHAT 30 0 1 Lance en carbone
+VENTE 30 0 Lance en carbone
+ACHAT 29 29 0 Épée en fer
+ACHAT 30 0 1 Épée en fer
+VENTE 30 0 Épée en fer
+ACHAT 29 29 0 Épée en acier
+ACHAT 30 0 1 Épée en acier
+VENTE 30 0 Épée en acier
+ACHAT 29 29 0 Épée en carbone
+ACHAT 30 0 1 Épée en carbone
+VENTE 30 0 Épée en carbone
+ACHAT 29 29 0 Arc en bois
+ACHAT 30 0 1 Arc en bois
+VENTE 30 0 Arc en bois
+ACHAT 29 29 0 Arc en fer
+ACHAT 30 0 1 Arc en fer
+VENTE 30 0 Arc en fer
+ACHAT 29 29 0 Arc en carbone
+ACHAT 30 0 1 Arc en carbone
+VENTE 30 0 Arc en carbone
+ACHAT 29 29 0 Bouclier en bois
+ACHAT 30 0 1 Bouclier en bois
+VENTE 30 0 Bouclier en bois
+ACHAT 29 29 0 Bouclier en fer
+ACHAT 30 0 1 Bouclier en fer
+VENTE 30 0 Bouclier en fer
+ACHAT 29 29 0 Bouclier en carbone
+ACHAT 30 0 1 Bouclier en carbone
+VENTE 30 0 Bouclier en carbone
+ACHAT 29 29 0 flèche en bois
+ACHAT 30 0 1 flèche en bois
+VENTE 30 0 flèche en bois
+ACHAT 29 29 0 flèche en fer
+ACHAT 30 0 1 flèche en fer
+VENTE 30 0 flèche en fer
+ACHAT 29 29 0 flèche en carbone
+ACHAT 30 0 1 flèche en carbone
+VENTE 30 0 flèche en carbone
+ACHAT 29 29 0 Armure de fer
+ACHAT 30 0 1 Armure de fer
+VENTE 30 0 Armure de fer
+ACHAT 29 29 0 Armure en acier
+ACHAT 30 0 1 Armure en acier
+VENTE 30 0 Armure en acier
+ACHAT 29 29 0 Armure en carbone
+ACHAT 30 0 1 Armure en carbone
+VENTE 30 0 Armure en carbone
+ACHAT 29 29 0 Hache
+ACHAT 30 0 1 Hache
+VENTE 30 0 Hache
+ACHAT 29 29 0 Pioche
+ACHAT 30 0 1 Pioche
+VENTE 30 0 Pioche
+ACHAT 24 24 0 Potion
+ACHAT 25 0 1 Potion
+VENTE 25 0 Potion
+ACHAT 9 9 0 boeuf
+ACHAT 10 0 1 boeuf
+VENTE 10 0 boeuf
+ACHAT 9 9 0 Porc
+ACHAT 10 0 1 Porc
+VENTE 10 0 Porc
+ACHAT 9 9 0 poulet
+ACHAT 10 0 1 poulet
+VENTE 10 0 poulet
+ACHAT 9 9 0 Divers 1
+ACHAT 10 0 1 Divers 1
+VENTE 10 0 Divers 1
+ACHAT 19 19 0 Divers 2
+ACHAT 20 0 1 Divers 2
+VENTE 20 0 Divers 2
+RENDU 1 1 0 10 Peau de Gobelin
+RENDU 2 1 0 5 Herbe de soin
+RENDU 3 1 0 5 Peau de Lapin
+RENDU 4 1 0 5 Peau de Lapin Horned
+RENDU 5 1 0 5 Oreille de gobelin
+RENDU 6 1 0 5 Peau d'Orc
+RENDU 7 1 0 10 Peau de Lapin
+RENDU 8 1 0 5 Pioche
+BUTIN goblin mort retire 0
+BUTIN ogre mort retire 0
+BUTIN orc mort retire 0
+BUTIN lucas mort retire 0
+BUTIN rabbit mort retire 0
+BUTIN rabbit-horned mort retire 0
+PARTIE avant 8276 960 37 100 R D 3 - 123 0 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:1 -
+PARTIE sauvee 8276 960 37 100 R D 3 - 123 0 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:1 -
+PARTIE modifiee 5280 5088 80 80 R H 2 - 456 0 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:1 -
+PARTIE chargee 8276 960 37 100 R B 1 - 456 0 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:1 Essai
+PARTIE mort 8300 2530 100 100 R B 1 - 456 143 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:1 Essai

@@ -1,0 +1,30 @@
+{
+ "nom": "SHP-02-achat-tenue",
+ "elements": [
+  {"id": "image-1", "type": "image", "x": 132.0, "y": 48.0, "largeur": 180.0, "hauteur": 20.0, "source": "UI/player_health_bar.png"},
+  {"id": "image-2", "type": "image", "x": 0.0, "y": 0.0, "largeur": 332.0, "hauteur": 140.0, "source": "UI/player_status.png"},
+  {"id": "image-3", "type": "image", "x": 46.0, "y": 36.0, "largeur": 48.0, "hauteur": 48.0, "source": "UI/icon/weapon/SW01-icon.png"},
+  {"id": "cadre-1", "type": "cadre", "x": 115.41, "y": 60.0, "largeur": 1049.18, "hauteur": 600.0, "couleur": "#000000"},
+  {"id": "trait-1", "type": "trait", "x": 115.41, "y": 60.0, "largeur": 1049.18, "hauteur": 3.0, "couleur": "#FFFFFF"},
+  {"id": "trait-2", "type": "trait", "x": 115.41, "y": 657.0, "largeur": 1049.18, "hauteur": 3.0, "couleur": "#FFFFFF"},
+  {"id": "trait-3", "type": "trait", "x": 115.41, "y": 60.0, "largeur": 3.0, "hauteur": 600.0, "couleur": "#FFFFFF"},
+  {"id": "trait-4", "type": "trait", "x": 1161.59, "y": 60.0, "largeur": 3.0, "hauteur": 600.0, "couleur": "#FFFFFF"},
+  {"id": "texte-1", "type": "texte", "x": 578.55, "y": 81.75, "largeur": 122.9, "hauteur": 25.5, "texte": "Magasin", "couleur": "#FFFFFF", "police": "lsans", "taille": 33.75},
+  {"id": "texte-2", "type": "texte", "x": 328.24, "y": 145.5, "largeur": 100.42, "hauteur": 16.5, "texte": "->Achat<-", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-3", "type": "texte", "x": 873.82, "y": 145.5, "largeur": 56.96, "hauteur": 16.5, "texte": "Vente", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "trait-5", "type": "trait", "x": 115.41, "y": 174.0, "largeur": 1049.18, "hauteur": 3.0, "couleur": "#FFFFFF"},
+  {"id": "trait-6", "type": "trait", "x": 115.41, "y": 129.0, "largeur": 1049.18, "hauteur": 3.0, "couleur": "#FFFFFF"},
+  {"id": "trait-7", "type": "trait", "x": 343.73, "y": 177.0, "largeur": 3.0, "hauteur": 483.0, "couleur": "#FFFFFF"},
+  {"id": "trait-8", "type": "trait", "x": 693.46, "y": 177.0, "largeur": 3.0, "hauteur": 483.0, "couleur": "#FFFFFF"},
+  {"id": "trait-9", "type": "trait", "x": 638.5, "y": 130.5, "largeur": 3.0, "hauteur": 45.0, "couleur": "#FFFFFF"},
+  {"id": "texte-4", "type": "texte", "x": 143.89, "y": 195.0, "largeur": 67.45, "hauteur": 16.5, "texte": "Armes", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-5", "type": "texte", "x": 143.89, "y": 240.0, "largeur": 88.43, "hauteur": 16.5, "texte": "-> Tenue", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-6", "type": "texte", "x": 143.89, "y": 285.0, "largeur": 146.89, "hauteur": 16.5, "texte": "Consommable", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-7", "type": "texte", "x": 143.89, "y": 330.0, "largeur": 47.96, "hauteur": 16.5, "texte": "Outil", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-8", "type": "texte", "x": 143.89, "y": 375.0, "largeur": 145.39, "hauteur": 16.5, "texte": "Objet de quête", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-9", "type": "texte", "x": 143.89, "y": 420.0, "largeur": 64.45, "hauteur": 16.5, "texte": "Divers", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-10", "type": "texte", "x": 376.21, "y": 195.0, "largeur": 179.86, "hauteur": 16.5, "texte": "Armure de fer (x1)", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-11", "type": "texte", "x": 376.21, "y": 240.0, "largeur": 202.34, "hauteur": 16.5, "texte": "Armure en acier (x1)", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-12", "type": "texte", "x": 376.21, "y": 285.0, "largeur": 233.82, "hauteur": 16.5, "texte": "Armure en carbone (x1)", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5}
+ ]
+}

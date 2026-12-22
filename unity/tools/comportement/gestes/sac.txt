@@ -1,0 +1,230 @@
+# nom | sac de départ | gestes. X*3 répète ; objet=quantité, * s'il est équipé.
+@ | lance-ferite | Lance en ferite
+@ | lance-acier | Lance en acier
+@ | lance-carbone | Lance en carbone
+@ | epee-fer | Épée en fer
+@ | epee-acier | Épée en acier
+@ | epee-carbone | Épée en carbone
+@ | arc-bois | Arc en bois
+@ | arc-fer | Arc en fer
+@ | arc-carbone | Arc en carbone
+@ | bouclier-bois | Bouclier en bois
+@ | bouclier-fer | Bouclier en fer
+@ | bouclier-carbone | Bouclier en carbone
+@ | fleche-bois | flèche en bois
+@ | fleche-fer | flèche en fer
+@ | fleche-carbone | flèche en carbone
+@ | armure-fer | Armure de fer
+@ | armure-acier | Armure en acier
+@ | armure-carbone | Armure en carbone
+@ | hache | Hache
+@ | pioche | Pioche
+@ | potion | Potion
+@ | boeuf | boeuf
+@ | porc | Porc
+@ | poulet | poulet
+@ | divers-1 | Divers 1
+@ | divers-2 | Divers 2
+@ | piece-astrale | Pièce Astrale | Divers | 0
+@ | peau-gobelin | Peau de Gobelin | Divers | 0
+@ | peau-ogre | Peau d'Ogre | Divers | 0
+@ | peau-orc | Peau d'Orc | Divers | 0
+@ | peau-lucas | Peau de Lucas | Divers | 0
+@ | peau-lapin | Peau de Lapin | Divers | 0
+@ | peau-lapin-cornu | Peau de Lapin Horned | Divers | 0
+@ | oreille-gobelin | Oreille de gobelin | Objet de quête | 0
+@ | herbe-soin | Herbe de soin | Objet de quête | 0
+# Chaque article : une pièce de moins que le prix, puis le prix, celui du Java et le nôtre ; revendu, puis revente à vide
+achat-lance-ferite-29 | piece-astrale=29 | aller:marchand F D ESPACE F
+achat-lance-ferite-30 | piece-astrale=30 | aller:marchand F D ESPACE ESPACE A E D ESPACE ESPACE F
+achat-lance-acier-29 | piece-astrale=29 | aller:marchand F D S*1 ESPACE F
+achat-lance-acier-30 | piece-astrale=30 | aller:marchand F D S*1 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-lance-acier-59 | piece-astrale=59 | aller:marchand F D S*1 ESPACE F
+achat-lance-acier-60 | piece-astrale=60 | aller:marchand F D S*1 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-lance-carbone-29 | piece-astrale=29 | aller:marchand F D S*2 ESPACE F
+achat-lance-carbone-30 | piece-astrale=30 | aller:marchand F D S*2 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-lance-carbone-119 | piece-astrale=119 | aller:marchand F D S*2 ESPACE F
+achat-lance-carbone-120 | piece-astrale=120 | aller:marchand F D S*2 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-epee-fer-29 | piece-astrale=29 | aller:marchand F D S*3 ESPACE F
+achat-epee-fer-30 | piece-astrale=30 | aller:marchand F D S*3 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-epee-acier-29 | piece-astrale=29 | aller:marchand F D S*4 ESPACE F
+achat-epee-acier-30 | piece-astrale=30 | aller:marchand F D S*4 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-epee-acier-59 | piece-astrale=59 | aller:marchand F D S*4 ESPACE F
+achat-epee-acier-60 | piece-astrale=60 | aller:marchand F D S*4 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-epee-carbone-29 | piece-astrale=29 | aller:marchand F D S*5 ESPACE F
+achat-epee-carbone-30 | piece-astrale=30 | aller:marchand F D S*5 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-epee-carbone-119 | piece-astrale=119 | aller:marchand F D S*5 ESPACE F
+achat-epee-carbone-120 | piece-astrale=120 | aller:marchand F D S*5 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-arc-bois-29 | piece-astrale=29 | aller:marchand F D S*6 ESPACE F
+achat-arc-bois-30 | piece-astrale=30 | aller:marchand F D S*6 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-arc-fer-29 | piece-astrale=29 | aller:marchand F D S*7 ESPACE F
+achat-arc-fer-30 | piece-astrale=30 | aller:marchand F D S*7 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-arc-fer-59 | piece-astrale=59 | aller:marchand F D S*7 ESPACE F
+achat-arc-fer-60 | piece-astrale=60 | aller:marchand F D S*7 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-arc-carbone-29 | piece-astrale=29 | aller:marchand F D S*8 ESPACE F
+achat-arc-carbone-30 | piece-astrale=30 | aller:marchand F D S*8 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-arc-carbone-119 | piece-astrale=119 | aller:marchand F D S*8 ESPACE F
+achat-arc-carbone-120 | piece-astrale=120 | aller:marchand F D S*8 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-bouclier-bois-29 | piece-astrale=29 | aller:marchand F D S*9 ESPACE F
+achat-bouclier-bois-30 | piece-astrale=30 | aller:marchand F D S*9 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-bouclier-fer-29 | piece-astrale=29 | aller:marchand F D S*10 ESPACE F
+achat-bouclier-fer-30 | piece-astrale=30 | aller:marchand F D S*10 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-bouclier-fer-59 | piece-astrale=59 | aller:marchand F D S*10 ESPACE F
+achat-bouclier-fer-60 | piece-astrale=60 | aller:marchand F D S*10 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-bouclier-carbone-29 | piece-astrale=29 | aller:marchand F D S*11 ESPACE F
+achat-bouclier-carbone-30 | piece-astrale=30 | aller:marchand F D S*11 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-bouclier-carbone-119 | piece-astrale=119 | aller:marchand F D S*11 ESPACE F
+achat-bouclier-carbone-120 | piece-astrale=120 | aller:marchand F D S*11 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-fleche-bois-29 | piece-astrale=29 | aller:marchand F D S*12 ESPACE F
+achat-fleche-bois-30 | piece-astrale=30 | aller:marchand F D S*12 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-fleche-fer-29 | piece-astrale=29 | aller:marchand F D S*13 ESPACE F
+achat-fleche-fer-30 | piece-astrale=30 | aller:marchand F D S*13 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-fleche-fer-59 | piece-astrale=59 | aller:marchand F D S*13 ESPACE F
+achat-fleche-fer-60 | piece-astrale=60 | aller:marchand F D S*13 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-fleche-carbone-29 | piece-astrale=29 | aller:marchand F D S*14 ESPACE F
+achat-fleche-carbone-30 | piece-astrale=30 | aller:marchand F D S*14 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-fleche-carbone-119 | piece-astrale=119 | aller:marchand F D S*14 ESPACE F
+achat-fleche-carbone-120 | piece-astrale=120 | aller:marchand F D S*14 ESPACE ESPACE A E D ESPACE ESPACE F
+achat-armure-fer-29 | piece-astrale=29 | aller:marchand F S*1 D ESPACE F
+achat-armure-fer-30 | piece-astrale=30 | aller:marchand F S*1 D ESPACE ESPACE A E S*1 D ESPACE ESPACE F
+achat-armure-acier-29 | piece-astrale=29 | aller:marchand F S*1 D S*1 ESPACE F
+achat-armure-acier-30 | piece-astrale=30 | aller:marchand F S*1 D S*1 ESPACE ESPACE A E S*1 D ESPACE ESPACE F
+achat-armure-acier-59 | piece-astrale=59 | aller:marchand F S*1 D S*1 ESPACE F
+achat-armure-acier-60 | piece-astrale=60 | aller:marchand F S*1 D S*1 ESPACE ESPACE A E S*1 D ESPACE ESPACE F
+achat-armure-carbone-29 | piece-astrale=29 | aller:marchand F S*1 D S*2 ESPACE F
+achat-armure-carbone-30 | piece-astrale=30 | aller:marchand F S*1 D S*2 ESPACE ESPACE A E S*1 D ESPACE ESPACE F
+achat-armure-carbone-119 | piece-astrale=119 | aller:marchand F S*1 D S*2 ESPACE F
+achat-armure-carbone-120 | piece-astrale=120 | aller:marchand F S*1 D S*2 ESPACE ESPACE A E S*1 D ESPACE ESPACE F
+achat-hache-29 | piece-astrale=29 | aller:marchand F S*3 D ESPACE F
+achat-hache-30 | piece-astrale=30 | aller:marchand F S*3 D ESPACE ESPACE A E S*3 D ESPACE ESPACE F
+achat-pioche-29 | piece-astrale=29 | aller:marchand F S*3 D S*1 ESPACE F
+achat-pioche-30 | piece-astrale=30 | aller:marchand F S*3 D S*1 ESPACE ESPACE A E S*3 D ESPACE ESPACE F
+achat-potion-24 | piece-astrale=24 | aller:marchand F S*2 D ESPACE F
+achat-potion-25 | piece-astrale=25 | aller:marchand F S*2 D ESPACE ESPACE A E S*2 D ESPACE ESPACE F
+achat-boeuf-9 | piece-astrale=9 | aller:marchand F S*2 D S*1 ESPACE F
+achat-boeuf-10 | piece-astrale=10 | aller:marchand F S*2 D S*1 ESPACE ESPACE A E S*2 D ESPACE ESPACE F
+achat-porc-9 | piece-astrale=9 | aller:marchand F S*2 D S*2 ESPACE F
+achat-porc-10 | piece-astrale=10 | aller:marchand F S*2 D S*2 ESPACE ESPACE A E S*2 D ESPACE ESPACE F
+achat-poulet-9 | piece-astrale=9 | aller:marchand F S*2 D S*3 ESPACE F
+achat-poulet-10 | piece-astrale=10 | aller:marchand F S*2 D S*3 ESPACE ESPACE A E S*2 D ESPACE ESPACE F
+achat-divers-1-9 | piece-astrale=9 | aller:marchand F S*5 D ESPACE F
+achat-divers-1-10 | piece-astrale=10 | aller:marchand F S*5 D ESPACE ESPACE A E S*5 D ESPACE ESPACE F
+achat-divers-2-19 | piece-astrale=19 | aller:marchand F S*5 D S*1 ESPACE F
+achat-divers-2-20 | piece-astrale=20 | aller:marchand F S*5 D S*1 ESPACE ESPACE A E S*5 D ESPACE ESPACE F
+# Boutique
+achat-serie | piece-astrale=100 | aller:marchand F S S D ESPACE*6 E S S D ESPACE*5 F
+achat-sans-argent | - | aller:marchand F D ESPACE F
+achat-pile-equipee | piece-astrale=100 epee-fer=1* | aller:marchand F D S*3 ESPACE F E D F E
+vente-pile | potion=3 boeuf=2 | aller:marchand F E S S D ESPACE*4 F
+vente-dernier | piece-astrale=10 epee-fer=1 arc-bois=1 bouclier-bois=1 | aller:marchand F E D S S ESPACE ESPACE ESPACE ESPACE F
+vente-premier | piece-astrale=10 epee-fer=1 arc-bois=1 bouclier-bois=1 | aller:marchand F E D ESPACE ESPACE ESPACE ESPACE F
+vente-equipe | piece-astrale=10 epee-fer=2* arc-bois=1* | aller:marchand F E D ESPACE ESPACE F E D E
+vente-equipe-puis-rachat | piece-astrale=200 epee-fer=1* | aller:marchand F E D ESPACE Q D S*3 ESPACE F E D ESPACE E
+vente-sans-prix | piece-astrale=10 peau-gobelin=2 herbe-soin=2 oreille-gobelin=1 peau-lucas=1 | aller:marchand F E S*4 D ESPACE S ESPACE A S D ESPACE S ESPACE S ESPACE F
+vente-puis-achat | piece-astrale=100 potion=2 | aller:marchand F E S S D ESPACE Q S S D ESPACE F E E
+vente-puis-achat-refuse | piece-astrale=10 potion=1 | aller:marchand F E S S D ESPACE Q S S D ESPACE F
+vente-puis-inventaire | piece-astrale=100 potion=2 | aller:marchand F E S S D ESPACE F E S S D E
+vente-puis-achat-apres-E | piece-astrale=100 potion=2 | aller:marchand F E S S D ESPACE F E E F D ESPACE F
+boutique-categories | piece-astrale=150 | aller:marchand F W W S*7 A D A F
+boutique-liste | piece-astrale=150 | aller:marchand F D S*16 W*16 A F
+boutique-liste-A-D | piece-astrale=150 | aller:marchand F D S*12 A D S A S D F
+boutique-garde-place | piece-astrale=150 | aller:marchand F S S D S F F S A F F
+boutique-onglets | piece-astrale=150 potion=1 | aller:marchand F E E Q Q E F F F
+vente-garde-place | piece-astrale=150 potion=1 boeuf=2 | aller:marchand F E S S D Q E F F E F
+boutique-garde-defile | piece-astrale=150 | aller:marchand F D S*12 F F W*11 E Q F F W F
+vente-garde-defile | piece-astrale=150 lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 | aller:marchand F E D S*11 Q E W*10 F F E W F
+vente-garde-objet-achete | piece-astrale=500 potion=1 boeuf=2 | aller:marchand F E S S D S Q S S D ESPACE S S ESPACE E ESPACE F
+vente-garde-vide | piece-astrale=150 potion=1 | aller:marchand F E S S D ESPACE F F E D Q S S D ESPACE E ESPACE F
+vente-garde-objet | piece-astrale=150 potion=1 boeuf=2 | pv:20 aller:marchand F E S S D S F E S S D ESPACE E F E W ESPACE F
+vente-garde-voisin | piece-astrale=150 potion=1 boeuf=1 porc=1 | pv:20 aller:marchand F E S S D S F E S S D S ESPACE E F E ESPACE F
+vente-garde-dernier | piece-astrale=150 potion=1 boeuf=1 porc=1 | pv:20 aller:marchand F E S S D S S F E S S D S S ESPACE E F E W ESPACE F
+vente-garde-consomme | piece-astrale=150 potion=1 | pv:20 aller:marchand F E S S D F E S S D ESPACE E F E D ESPACE F
+vente-garde-quete-rendue | piece-astrale=150 peau-gobelin=10 peau-orc=2 | aller:marchand F E S*5 D S S F aller:Duc_Michel F ENTREE*6 O F ENTREE*7 aller:marchand F E W ESPACE F
+vente-vide | piece-astrale=150 | aller:marchand F E D S D ESPACE A S F
+boutique-entree | piece-astrale=150 | aller:marchand F D ENTREE F
+boutique-fleches | piece-astrale=150 | aller:marchand F BAS HAUT D BAS HAUT F
+vente-entree | piece-astrale=150 potion=2 boeuf=1 | aller:marchand F E ENTREE S S D ENTREE S ENTREE ENTREE F
+vente-fleches | piece-astrale=150 potion=2 boeuf=1 | aller:marchand F E BAS BAS HAUT BAS DROITE BAS HAUT BAS ESPACE GAUCHE HAUT F
+boutique-fleches-cotes | piece-astrale=150 | aller:marchand F BAS BAS DROITE BAS GAUCHE F
+boutique-echap | piece-astrale=150 | aller:marchand F S D ECHAP ECHAP F ECHAP ECHAP
+boutique-journal | piece-astrale=150 | aller:marchand F G S G F
+boutique-O-N | piece-astrale=150 | aller:marchand F O N F
+boutique-E-au-loin | piece-astrale=150 | F E E
+boutique-inventaire-ouvert | piece-astrale=150 | aller:marchand E F S F E F
+sac-plein | piece-astrale=100000 peau-gobelin=999 peau-ogre=999 peau-orc=999 peau-lucas=999 peau-lapin=999 peau-lapin-cornu=999 oreille-gobelin=999 herbe-soin=999 potion=999 boeuf=999 porc=999 poulet=999 hache=999 pioche=999 lance-ferite=999 lance-acier=999 lance-carbone=999 epee-fer=999 epee-acier=999 epee-carbone=999 arc-bois=999 arc-fer=999 arc-carbone=999 bouclier-bois=999 bouclier-fer=999 bouclier-carbone=999 fleche-bois=999 fleche-fer=999 fleche-carbone=999 armure-fer=999 armure-acier=999 armure-carbone=999 divers-1=999 divers-2=999 | aller:marchand F S S D ESPACE E D S*14 ESPACE F E D S*14 W*14 ESPACE E
+sac-tres-plein | piece-astrale=1000 potion=2000000000 | aller:marchand F S S D ESPACE*3 F E S S D E
+or-au-maximum | piece-astrale=2147483640 potion=1 | aller:marchand F E S S D ESPACE F
+# Inventaire
+inventaire-depart | boeuf=86 piece-astrale=1760 lance-ferite=7 lance-acier=5 | E S*6 E
+equiper-lance | piece-astrale=150 lance-ferite=1 lance-acier=1 lance-carbone=1 | E D ESPACE ESPACE ESPACE S ESPACE S ESPACE W ESPACE ESPACE E E
+equiper-epee | piece-astrale=150 epee-fer=1 epee-acier=1 epee-carbone=1 | E D ESPACE ESPACE ESPACE S ESPACE S ESPACE W ESPACE ESPACE E E
+equiper-arc | piece-astrale=150 arc-bois=1 arc-fer=1 arc-carbone=1 | E D ESPACE ESPACE ESPACE S ESPACE S ESPACE W ESPACE ESPACE E E
+equiper-bouclier | piece-astrale=150 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 | E D ESPACE ESPACE ESPACE S ESPACE S ESPACE W ESPACE ESPACE E E
+equiper-carquois | piece-astrale=150 fleche-bois=1 fleche-fer=1 fleche-carbone=1 | E D ESPACE ESPACE ESPACE S ESPACE S ESPACE W ESPACE ESPACE E E
+equiper-tenue | piece-astrale=150 armure-fer=1 armure-acier=1 armure-carbone=1 | E S D ESPACE ESPACE ESPACE S ESPACE S ESPACE W ESPACE ESPACE E E
+equiper-tout | piece-astrale=150 lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1 armure-fer=1 armure-acier=1 armure-carbone=1 | E D ESPACE S*3 ESPACE S*3 ESPACE S*3 ESPACE S*3 ESPACE A S D S ESPACE E
+equiper-ordre-du-sac | piece-astrale=150 bouclier-fer=1 epee-fer=1 lance-acier=1 | E D ESPACE S ESPACE S ESPACE E
+equiper-pile | piece-astrale=150 epee-fer=5 | E D ESPACE ESPACE E
+consommer | piece-astrale=150 potion=1 boeuf=2 | pv:40 E S S D ESPACE ESPACE ESPACE E E
+consommer-pv-pleins | piece-astrale=150 potion=1 boeuf=2 | E S S D ESPACE S ESPACE E
+consommer-potion | piece-astrale=150 potion=8 | pv:30 E S S D ESPACE*8 E
+consommer-boeuf | piece-astrale=150 boeuf=8 | pv:30 E S S D ESPACE*8 E
+consommer-porc | piece-astrale=150 porc=8 | pv:30 E S S D ESPACE*8 E
+consommer-poulet | piece-astrale=150 poulet=8 | pv:30 E S S D ESPACE*8 E
+espace-sans-effet | piece-astrale=150 pioche=1 herbe-soin=1 peau-orc=1 | E ESPACE S*3 D ESPACE A S D ESPACE A S D ESPACE E
+inventaire-garde-place | piece-astrale=150 epee-fer=1 arc-bois=1 bouclier-bois=1 | E D S E E S E
+inventaire-garde-categorie | piece-astrale=150 potion=1 | E S S E E S E
+inventaire-garde-defile | piece-astrale=150 lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 | E D S*12 E E W*11 E E W E
+inventaire-garde-objet | piece-astrale=150 epee-fer=1 arc-bois=1 bouclier-bois=1 | E D S S E aller:marchand F E D ESPACE F E W E
+inventaire-garde-voisin | piece-astrale=150 epee-fer=1 arc-bois=1 bouclier-bois=1 | E D S E aller:marchand F E D S ESPACE F E S E
+inventaire-garde-dernier | piece-astrale=150 epee-fer=1 arc-bois=1 bouclier-bois=1 | E D S S E aller:marchand F E D S S ESPACE F E S W E
+inventaire-garde-vide | piece-astrale=150 potion=1 | E S S D E aller:marchand F E S S D ESPACE F E S D A E
+inventaire-garde-consomme | piece-astrale=150 potion=1 boeuf=1 | pv:20 E S S D S E E ESPACE E E ESPACE E E D E
+inventaire-categories | piece-astrale=150 | E W W S*7 A A E
+inventaire-liste | piece-astrale=150 lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1 armure-fer=1 armure-acier=1 armure-carbone=1 | E D S*16 W*16 E
+inventaire-liste-A-D | piece-astrale=150 lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1 armure-fer=1 armure-acier=1 armure-carbone=1 | E D S*13 A D S A S D E
+inventaire-vide | piece-astrale=150 | E D S D ESPACE A S W E
+inventaire-entree | piece-astrale=150 epee-fer=1 | E D ENTREE ENTREE E
+inventaire-fleches | piece-astrale=150 epee-fer=1 arc-bois=1 | E BAS HAUT D BAS HAUT E
+inventaire-fleches-cotes | piece-astrale=150 epee-fer=1 arc-bois=1 | E DROITE BAS GAUCHE BAS E
+inventaire-echap | piece-astrale=150 | E S ECHAP ECHAP E E ECHAP ECHAP
+inventaire-journal | piece-astrale=150 | E G S G E
+inventaire-Q-O-N | piece-astrale=150 | E Q O N E
+inventaire-F-pnj | piece-astrale=150 | aller:Damien E F ENTREE E
+inventaire-F-tableau | piece-astrale=150 | aller:tableau E F F E
+dialogue-inventaire | piece-astrale=150 | aller:Damien F E E ENTREE
+inventaire-sans-rien | - | E S D E
+# Sauvegarde : pause, Sauvegarder, partie modifiée, chargement, mort
+sauver-tout | piece-astrale=123 epee-fer=1* potion=2 | aller:tableau F S ENTREE S*2 ENTREE F donner:herbe-soin=2 pv:37 set:3 aller:Damien ECHAP BAS ENTREE ECHAP pv:80 set:2 donner:potion=4 aller:tableau F S ENTREE F charger G G E E mourir E E
+sauver-equipement | piece-astrale=150 epee-fer=1 arc-bois=1* | E D ESPACE E ECHAP BAS ENTREE ECHAP E D ESPACE E charger E D E
+sauver-quete-en-cours | piece-astrale=150 | aller:tableau F S*2 ENTREE F tuer:rabbit*3 ECHAP BAS ENTREE ECHAP tuer:rabbit charger tuer:rabbit*2 aller:tableau F S*2 ENTREE F
+sauver-quete-rendue | piece-astrale=150 peau-gobelin=10 | aller:Duc_Michel F ENTREE*6 O F ENTREE*2 ECHAP BAS ENTREE ECHAP charger aller:Duc_Michel F ENTREE
+sauver-deux-fois | piece-astrale=150 | pv:50 ECHAP BAS ENTREE ECHAP pv:60 donner:potion=1 ECHAP BAS ENTREE ECHAP pv:70 charger
+charger-sans-sauvegarde | piece-astrale=150 | pv:50 donner:potion=1 charger nouvelle
+sauver-puis-nouvelle | piece-astrale=150 | pv:50 ECHAP BAS ENTREE ECHAP donner:potion=1 nouvelle charger
+nouvelle-apres-progres | piece-astrale=150 | aller:tableau F S ENTREE F donner:potion=3 pv:20 nouvelle G G E E
+mourir-sans-sauver | piece-astrale=99 epee-fer=1* | aller:tableau F S ENTREE F donner:potion=3 set:2 pv:20 mourir G G E E
+mourir-puis-charger | piece-astrale=150 | pv:20 aller:Damien ECHAP BAS ENTREE ECHAP mourir charger
+charger-deux-fois | piece-astrale=150 | pv:33 ECHAP BAS ENTREE ECHAP charger pv:90 charger
+pause-navigation | piece-astrale=150 | ECHAP BAS*6 HAUT*6 ECHAP ECHAP BAS ECHAP ECHAP ENTREE
+pause-reprendre | piece-astrale=150 | ECHAP ENTREE ECHAP ECHAP
+pause-lettres | piece-astrale=150 | ECHAP S W S ESPACE ECHAP
+pause-E-G-F | piece-astrale=150 | aller:Damien ECHAP E G F ECHAP
+cueillir | piece-astrale=150 | aller:4056,4992 F F aller:tableau F S ENTREE F
+# Menu principal : « menu » quitte et relance le jeu, « nom: » clique dans le champ et tape
+menu-navigation | piece-astrale=150 | menu BAS*5 HAUT*5
+menu-lettres | piece-astrale=150 | menu S*5 W*5 D A
+menu-cotes | piece-astrale=150 | menu BAS GAUCHE DROITE
+menu-nouvelle | piece-astrale=150 epee-fer=1 | menu ENTREE nom:Essai ENTREE E E G G
+menu-nouvelle-espace | piece-astrale=150 | menu ESPACE ESPACE nom:Essai ENTREE
+menu-nom-propose | piece-astrale=150 | menu ENTREE ENTREE menu
+menu-nom-vide | piece-astrale=150 | menu ENTREE nom: ENTREE nom:Essai ENTREE
+menu-nom-fleches | piece-astrale=150 | menu ENTREE BAS HAUT
+menu-nom-echap | piece-astrale=150 | menu ENTREE ECHAP ECHAP
+menu-charger | piece-astrale=150 potion=1 | pv:50 ECHAP BAS ENTREE ECHAP donner:potion=1 pv:90 menu BAS ENTREE E E
+menu-charger-lettres | piece-astrale=150 potion=1 | pv:50 ECHAP BAS ENTREE ECHAP donner:potion=1 pv:90 menu S ESPACE E E
+menu-sans-sauvegarde | piece-astrale=150 | menu BAS ENTREE HAUT ENTREE
+menu-sans-sauvegarde-lettres | piece-astrale=150 | menu S ESPACE W ESPACE
+menu-quitter | piece-astrale=150 | menu BAS BAS ENTREE
+menu-quitter-lettres | piece-astrale=150 | menu S S ESPACE
+menu-touches-du-jeu | piece-astrale=150 epee-fer=1 | menu E D E G G F O N Q

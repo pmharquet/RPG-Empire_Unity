@@ -1,0 +1,1744 @@
+S duc-accepter | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 4 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 5 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G G | journal 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G S | journal 1* | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G D | journal 1* detail | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G G | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+S duc-refuser | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 4 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 5 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G N | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G G | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+S duc-finir-sans-repondre | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 4 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 5 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+S duc-O-trop-tot | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 4 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+S duc-N-trop-tot | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G N | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 4 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G N | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+S duc-refuser-puis-accepter | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 4 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 5 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G N | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 4 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 5 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+S duc-F-pendant | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+S duc-echap | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ECHAP | dialogue Duc_Michel 3 + pause Reprendre | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ECHAP | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+S duc-espace | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ESPACE | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ESPACE | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+S duc-journal-pendant | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G G | dialogue Duc_Michel 1 + journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G G | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+S duc-complet | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 4 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 5 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G donner:peau-gobelin=1 | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=1 | 100 8568 3250 B 1 | -
+G donner:peau-gobelin=1 | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=2 | 100 8568 3250 B 1 | -
+G donner:peau-gobelin=1 | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=3 | 100 8568 3250 B 1 | -
+G donner:peau-gobelin=1 | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=4 | 100 8568 3250 B 1 | -
+G donner:peau-gobelin=1 | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=5 | 100 8568 3250 B 1 | -
+G donner:peau-gobelin=1 | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=6 | 100 8568 3250 B 1 | -
+G donner:peau-gobelin=1 | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=7 | 100 8568 3250 B 1 | -
+G donner:peau-gobelin=1 | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=8 | 100 8568 3250 B 1 | -
+G donner:peau-gobelin=1 | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=9 | 100 8568 3250 B 1 | -
+G donner:peau-gobelin=1 | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G G | journal 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G S | journal 1* | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G G | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G G | dialogue Duc_Michel 3 + journal 1* | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G G | dialogue Duc_Michel 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 4 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 5 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 6 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 7 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+S duc-9-peaux | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 4 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 5 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G donner:peau-gobelin=9 | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=9 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=9 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=9 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=9 | 100 8568 3250 B 1 | -
+G donner:peau-gobelin=1 | dialogue Duc_Michel 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+S duc-peaux-avant | piece-astrale=150 peau-gobelin=12
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=12 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=12 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=12 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=12 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=12 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 4 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=12 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 5 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=12 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=12 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=12 | 100 8568 3250 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=12 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=12 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=12 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=12 | 100 8568 3250 B 1 | -
+S duc-rendre-echap | piece-astrale=150 peau-gobelin=10
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 4 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 5 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ECHAP | dialogue Duc_Michel 2 + pause Reprendre | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ECHAP | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+S duc-gobelins | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 4 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 5 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 B 1 | -
+G tuer:goblin | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 D 1 | -
+G tuer:goblin | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 D 1 | -
+G tuer:goblin | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 D 1 | -
+G tuer:goblin | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 D 1 | -
+G tuer:goblin | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 D 1 | -
+G tuer:goblin | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 D 1 | -
+G tuer:goblin | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 D 1 | -
+G tuer:goblin | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 D 1 | -
+G tuer:goblin | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 D 1 | -
+G tuer:goblin | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 D 1 | -
+G F | dialogue Duc_Michel 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 D 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 D 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8568 3250 D 1 | -
+S damien-O | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Damien | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G F | dialogue Damien 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G F | dialogue Damien 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G ENTREE | dialogue Damien 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G ENTREE | dialogue Damien 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G ENTREE | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G F | dialogue Damien 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G ENTREE | dialogue Damien 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G N | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+S morgane-O | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Morgane | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 1248 3155 B 1 | -
+G F | dialogue Morgane 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 1248 3155 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 1248 3155 B 1 | -
+G F | dialogue Morgane 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 1248 3155 B 1 | -
+G ENTREE | dialogue Morgane 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 1248 3155 B 1 | -
+G ENTREE | dialogue Morgane 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 1248 3155 B 1 | -
+G ENTREE | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 1248 3155 B 1 | -
+G F | dialogue Morgane 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 1248 3155 B 1 | -
+G ENTREE | dialogue Morgane 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 1248 3155 B 1 | -
+G N | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 1248 3155 B 1 | -
+S fostine-O | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Fostine | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 948 590 B 1 | -
+G F | dialogue Fostine 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 948 590 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 948 590 B 1 | -
+G F | dialogue Fostine 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 948 590 B 1 | -
+G ENTREE | dialogue Fostine 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 948 590 B 1 | -
+G ENTREE | dialogue Fostine 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 948 590 B 1 | -
+G ENTREE | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 948 590 B 1 | -
+G F | dialogue Fostine 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 948 590 B 1 | -
+G ENTREE | dialogue Fostine 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 948 590 B 1 | -
+G N | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 948 590 B 1 | -
+S pierre-O | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Pierre | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5348 4610 B 1 | -
+G F | dialogue Pierre 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5348 4610 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5348 4610 B 1 | -
+G F | dialogue Pierre 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5348 4610 B 1 | -
+G ENTREE | dialogue Pierre 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5348 4610 B 1 | -
+G ENTREE | dialogue Pierre 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5348 4610 B 1 | -
+G ENTREE | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5348 4610 B 1 | -
+G F | dialogue Pierre 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5348 4610 B 1 | -
+G ENTREE | dialogue Pierre 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5348 4610 B 1 | -
+G N | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5348 4610 B 1 | -
+S marie-O | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Marie | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5748 4260 B 1 | -
+G F | dialogue Marie 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5748 4260 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5748 4260 B 1 | -
+G F | dialogue Marie 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5748 4260 B 1 | -
+G ENTREE | dialogue Marie 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5748 4260 B 1 | -
+G ENTREE | dialogue Marie 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5748 4260 B 1 | -
+G ENTREE | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5748 4260 B 1 | -
+G F | dialogue Marie 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5748 4260 B 1 | -
+G ENTREE | dialogue Marie 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5748 4260 B 1 | -
+G N | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5748 4260 B 1 | -
+S jean-O | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Jean | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8298 2810 B 1 | -
+G F | dialogue Jean 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8298 2810 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8298 2810 B 1 | -
+G F | dialogue Jean 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8298 2810 B 1 | -
+G ENTREE | dialogue Jean 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8298 2810 B 1 | -
+G ENTREE | dialogue Jean 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8298 2810 B 1 | -
+G ENTREE | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8298 2810 B 1 | -
+G F | dialogue Jean 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8298 2810 B 1 | -
+G ENTREE | dialogue Jean 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8298 2810 B 1 | -
+G N | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8298 2810 B 1 | -
+S luc-O | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Luc | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8448 2360 B 1 | -
+G F | dialogue Luc 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8448 2360 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8448 2360 B 1 | -
+G F | dialogue Luc 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8448 2360 B 1 | -
+G ENTREE | dialogue Luc 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8448 2360 B 1 | -
+G ENTREE | dialogue Luc 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8448 2360 B 1 | -
+G ENTREE | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8448 2360 B 1 | -
+G F | dialogue Luc 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8448 2360 B 1 | -
+G ENTREE | dialogue Luc 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8448 2360 B 1 | -
+G N | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8448 2360 B 1 | -
+S paul-O | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Paul | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 7998 2610 B 1 | -
+G F | dialogue Paul 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 7998 2610 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 7998 2610 B 1 | -
+G F | dialogue Paul 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 7998 2610 B 1 | -
+G ENTREE | dialogue Paul 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 7998 2610 B 1 | -
+G ENTREE | dialogue Paul 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 7998 2610 B 1 | -
+G ENTREE | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 7998 2610 B 1 | -
+G F | dialogue Paul 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 7998 2610 B 1 | -
+G ENTREE | dialogue Paul 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 7998 2610 B 1 | -
+G N | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 7998 2610 B 1 | -
+S claude-O | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Claude | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5398 2410 B 1 | -
+G F | dialogue Claude 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5398 2410 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5398 2410 B 1 | -
+G F | dialogue Claude 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5398 2410 B 1 | -
+G ENTREE | dialogue Claude 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5398 2410 B 1 | -
+G ENTREE | dialogue Claude 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5398 2410 B 1 | -
+G ENTREE | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5398 2410 B 1 | -
+G F | dialogue Claude 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5398 2410 B 1 | -
+G ENTREE | dialogue Claude 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5398 2410 B 1 | -
+G N | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 5398 2410 B 1 | -
+S gaspard-O | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Gaspard | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 6398 3010 B 1 | -
+G F | dialogue Gaspard 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 6398 3010 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 6398 3010 B 1 | -
+G F | dialogue Gaspard 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 6398 3010 B 1 | -
+G ENTREE | dialogue Gaspard 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 6398 3010 B 1 | -
+G ENTREE | dialogue Gaspard 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 6398 3010 B 1 | -
+G ENTREE | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 6398 3010 B 1 | -
+G F | dialogue Gaspard 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 6398 3010 B 1 | -
+G ENTREE | dialogue Gaspard 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 6398 3010 B 1 | -
+G N | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 6398 3010 B 1 | -
+S damien-duc-a-rendre | piece-astrale=150 peau-gobelin=10
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8276 960 B 1 | -
+G aller:Duc_Michel | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G F | dialogue Duc_Michel 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 4 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 5 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G ENTREE | dialogue Duc_Michel 7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 8568 3250 B 1 | -
+G aller:Damien | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 798 2560 B 1 | -
+G F | dialogue Damien 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 798 2560 B 1 | -
+G ENTREE | dialogue Damien 2 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 798 2560 B 1 | -
+G ENTREE | dialogue Damien 3 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 798 2560 B 1 | -
+G ENTREE | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 798 2560 B 1 | -
+G F | dialogue Damien 1 | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 798 2560 B 1 | -
+G O | - | 1:1 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-gobelin=10 | 100 798 2560 B 1 | -
+S loin-de-tout | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G O | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G N | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G ENTREE | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G G | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+S quete-2 | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2* | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 2* detail | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 2* | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G donner:herbe-soin=1 | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=1 | 100 2496 2205 B 1 | -
+G donner:herbe-soin=1 | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=2 | 100 2496 2205 B 1 | -
+G donner:herbe-soin=1 | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=3 | 100 2496 2205 B 1 | -
+G donner:herbe-soin=1 | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=4 | 100 2496 2205 B 1 | -
+G donner:herbe-soin=1 | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G F | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 detail | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 4,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G G | journal 2*,3 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G S | journal 2,3* | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G F | tableau 4,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G S | tableau 4*,5,6,7,8 detail | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 5,6,7,8 | 1:0 2:1 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G G | journal 2,3*,4 | 1:0 2:1 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G S | journal 2,3,4* | 1:0 2:1 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+S quete-2-trop-tot | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G donner:herbe-soin=1 | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=1 | 100 2496 2205 B 1 | -
+G donner:herbe-soin=1 | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=2 | 100 2496 2205 B 1 | -
+G donner:herbe-soin=1 | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=3 | 100 2496 2205 B 1 | -
+G donner:herbe-soin=1 | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=4 | 100 2496 2205 B 1 | -
+G F | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=4 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=4 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 4,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=4 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=4 | 100 2496 2205 B 1 | -
+G G | journal 2,3 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=4 | 100 2496 2205 B 1 | -
+G S | journal 2*,3 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=4 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=4 | 100 2496 2205 B 1 | -
+G donner:herbe-soin=1 | - | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G F | tableau 4,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G S | tableau 4*,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+S quete-3 | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,4,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 3 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 3* | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 3* detail | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 3* | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,4,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,4,5,6,7,8 detail | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,4*,5,6,7,8 detail | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G ENTREE | tableau 2,5,6,7,8 | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | journal 3*,4 | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | journal 3,4* | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | - | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,5,6,7,8 | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,5,6,7,8 detail | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,5*,6,7,8 detail | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G ENTREE | tableau 2,6,7,8 | 1:0 2:0 3:1 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:1 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | journal 3,4*,5 | 1:0 2:0 3:1 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | journal 3,4,5* | 1:0 2:0 3:1 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | - | 1:0 2:0 3:1 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+S quete-3-trop-tot | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,4,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,4,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,4,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,4*,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G ENTREE | tableau 2,5,6,7,8 | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | journal 3,4 | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | journal 3*,4 | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | - | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,5,6,7,8 | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,5,6,7,8 | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,5*,6,7,8 | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+S quete-4 | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2,3,4*,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,5,6,7,8 | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 4 | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 4* | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 4* detail | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 4* | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G tuer:rabbit-horned | - | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit-horned | - | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit-horned | - | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit-horned | - | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit-horned | - | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,3,5,6,7,8 | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,3,5,6,7,8 detail | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3*,5,6,7,8 detail | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,5*,6,7,8 detail | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G ENTREE | tableau 2,3,6,7,8 | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | journal 4*,5 | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | journal 4,5* | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | - | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,3,6,7,8 | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,3,6,7,8 detail | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3*,6,7,8 detail | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,6*,7,8 detail | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G ENTREE | tableau 2,3,7,8 | 1:0 2:0 3:0 4:1 5:1 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:0 4:1 5:1 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | journal 4,5*,6 | 1:0 2:0 3:0 4:1 5:1 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | journal 4,5,6* | 1:0 2:0 3:0 4:1 5:1 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | - | 1:0 2:0 3:0 4:1 5:1 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+S quete-4-trop-tot | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,5,6,7,8 | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G tuer:rabbit-horned | - | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit-horned | - | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit-horned | - | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit-horned | - | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,3,5,6,7,8 | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,3,5,6,7,8 | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3*,5,6,7,8 | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,5*,6,7,8 | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G ENTREE | tableau 2,3,6,7,8 | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | journal 4,5 | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | journal 4*,5 | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | - | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit-horned | - | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,3,6,7,8 | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,3,6,7,8 | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3*,6,7,8 | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,6*,7,8 | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:0 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+S quete-5 | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2,3,4,5*,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 5 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 5* | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 5* detail | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 5* | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G donner:oreille-gobelin=1 | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=1 | 100 2496 2205 B 1 | -
+G donner:oreille-gobelin=1 | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=2 | 100 2496 2205 B 1 | -
+G donner:oreille-gobelin=1 | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=3 | 100 2496 2205 B 1 | -
+G donner:oreille-gobelin=1 | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=4 | 100 2496 2205 B 1 | -
+G donner:oreille-gobelin=1 | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,6,7,8 detail | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,6,7,8 detail | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,6,7,8 detail | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,6*,7,8 detail | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,7,8 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G G | journal 5*,6 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G S | journal 5,6* | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,7,8 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,7,8 detail | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,7,8 detail | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,7,8 detail | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,7*,8 detail | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,8 | 1:0 2:0 3:0 4:0 5:1 6:1 7:1 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:1 6:1 7:1 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G G | journal 5,6*,7 | 1:0 2:0 3:0 4:0 5:1 6:1 7:1 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G S | journal 5,6,7* | 1:0 2:0 3:0 4:0 5:1 6:1 7:1 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:1 6:1 7:1 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+S quete-5-trop-tot | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G donner:oreille-gobelin=1 | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=1 | 100 2496 2205 B 1 | -
+G donner:oreille-gobelin=1 | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=2 | 100 2496 2205 B 1 | -
+G donner:oreille-gobelin=1 | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=3 | 100 2496 2205 B 1 | -
+G donner:oreille-gobelin=1 | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=4 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=4 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,6*,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=4 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,7,8 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=4 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=4 | 100 2496 2205 B 1 | -
+G G | journal 5,6 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=4 | 100 2496 2205 B 1 | -
+G S | journal 5*,6 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=4 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=4 | 100 2496 2205 B 1 | -
+G donner:oreille-gobelin=1 | - | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,7,8 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,7,8 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,7,8 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,7,8 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,7*,8 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=5 | 100 2496 2205 B 1 | -
+S quete-6 | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2,3,4,5,6*,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 6 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 6* | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 6* detail | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 6* | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G donner:peau-orc=1 | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=1 | 100 2496 2205 B 1 | -
+G donner:peau-orc=1 | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=2 | 100 2496 2205 B 1 | -
+G donner:peau-orc=1 | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=3 | 100 2496 2205 B 1 | -
+G donner:peau-orc=1 | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=4 | 100 2496 2205 B 1 | -
+G donner:peau-orc=1 | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,7*,8 detail | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,5,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G G | journal 6*,7 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | journal 6,7* | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,8 detail | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,8 detail | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,8 detail | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,8 detail | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,8* detail | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,5 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:1 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:1 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G G | journal 6,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:1 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | journal 6,7,8* | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:1 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:1 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+S quete-6-trop-tot | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G donner:peau-orc=1 | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=1 | 100 2496 2205 B 1 | -
+G donner:peau-orc=1 | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=2 | 100 2496 2205 B 1 | -
+G donner:peau-orc=1 | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=3 | 100 2496 2205 B 1 | -
+G donner:peau-orc=1 | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=4 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=4 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=4 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,5,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=4 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=4 | 100 2496 2205 B 1 | -
+G G | journal 6,7 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=4 | 100 2496 2205 B 1 | -
+G S | journal 6*,7 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=4 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=4 | 100 2496 2205 B 1 | -
+G donner:peau-orc=1 | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,8* | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=5 | 100 2496 2205 B 1 | -
+S quete-7 | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2,3,4,5,6,7*,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,5,6,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 7* | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 7* detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 7* | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,3,4,5,6,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,3,4,5,6,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3*,4,5,6,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4*,5,6,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4,5*,6,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4,5,6*,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4,5,6,8* detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G ENTREE | tableau 2,3,4,5,6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | journal 7*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | journal 7,8* | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,3,4,5,6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,3,4,5,6 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3*,4,5,6 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4*,5,6 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4,5*,6 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4,5,6* detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,3,4,5,6 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G ENTREE | tableau 3,4,5,6 | 1:0 2:1 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | journal 2,7,8* | 1:0 2:1 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | journal 2*,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+S quete-7-trop-tot | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,5,6,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,3,4,5,6,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,3,4,5,6,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3*,4,5,6,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4*,5,6,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4,5*,6,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4,5,6*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4,5,6,8* | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G ENTREE | tableau 2,3,4,5,6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | journal 7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | journal 7*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,3,4,5,6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,3,4,5,6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3*,4,5,6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4*,5,6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4,5*,6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4,5,6* | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,3,4,5,6 | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:1 8:1 | piece-astrale=150 | 100 2496 2205 D 1 | -
+S quete-8 | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7,8* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2,3,4,5,6,7,8* detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 8* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 8* detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 8* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G donner:pioche=1 | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=1 | 100 2496 2205 B 1 | -
+G donner:pioche=1 | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=2 | 100 2496 2205 B 1 | -
+G donner:pioche=1 | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=3 | 100 2496 2205 B 1 | -
+G donner:pioche=1 | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=4 | 100 2496 2205 B 1 | -
+G donner:pioche=1 | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6*,7 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7* detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G G | journal 2,8* | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | journal 2*,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G F | tableau 3,4,5,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7 detail | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7 detail | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5*,6,7 detail | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5,6*,7 detail | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5,6,7* detail | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7 detail | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7 detail | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,5,6,7 | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G G | journal 2*,4,8 | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | journal 2,4*,8 | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+S quete-8-trop-tot | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7,8* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G donner:pioche=1 | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=1 | 100 2496 2205 B 1 | -
+G donner:pioche=1 | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=2 | 100 2496 2205 B 1 | -
+G donner:pioche=1 | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=3 | 100 2496 2205 B 1 | -
+G donner:pioche=1 | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=4 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=4 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6*,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=4 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=4 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=4 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=4 | 100 2496 2205 B 1 | -
+G G | journal 2,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=4 | 100 2496 2205 B 1 | -
+G S | journal 2*,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=4 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=4 | 100 2496 2205 B 1 | -
+G donner:pioche=1 | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G F | tableau 3,4,5,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5*,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5,6*,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5,6,7* | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+S quete-2-objets-avant | piece-astrale=150 herbe-soin=11
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=11 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=11 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=11 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=11 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=11 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=11 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 4,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=11 | 100 2496 2205 B 1 | -
+G S | tableau 4*,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=11 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=11 | 100 2496 2205 B 1 | -
+G G | journal 2,3 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=11 | 100 2496 2205 B 1 | -
+G S | journal 2*,3 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=11 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=11 | 100 2496 2205 B 1 | -
+S quete-5-objets-avant | piece-astrale=150 oreille-gobelin=11
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,6*,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,7,8 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,7,8 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,7,8 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,7,8 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,7*,8 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G G | journal 5,6 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G S | journal 5*,6 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 oreille-gobelin=11 | 100 2496 2205 B 1 | -
+S quete-6-objets-avant | piece-astrale=150 peau-orc=11
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-orc=11 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,5,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,8* | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G G | journal 6,7 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G S | journal 6*,7 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 peau-orc=11 | 100 2496 2205 B 1 | -
+S quete-8-objets-avant | piece-astrale=150 pioche=11
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 pioche=11 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7,8* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6*,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5*,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5,6*,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5,6,7* | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G G | journal 2,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G S | journal 2*,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=11 | 100 2496 2205 B 1 | -
+S quete-5-gobelins | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G tuer:goblin | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:goblin | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:goblin | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:goblin | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:goblin | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,3,4,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,3,4,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3*,4,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4*,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4,6*,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G ENTREE | tableau 2,3,4,7,8 | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:1 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+S quete-6-orcs | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G tuer:orc | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:orc | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:orc | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:orc | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:orc | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,3,4,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,3,4,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3*,4,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4*,5,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4,5*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3,4,5,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G ENTREE | tableau 2,3,4,5,8 | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:1 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+S quete-3-kills-avant | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 D 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G ENTREE | tableau 2,4,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,4,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,4,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,4*,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+S quete-3-autre-espece | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,4,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G tuer:rabbit-horned | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit-horned | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:goblin | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:ogre | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:orc | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:lucas | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | journal 3 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | journal 3* | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G G | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+S quetes-3-et-7 | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,4,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,4,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,4*,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,4,5*,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,4,5,6*,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,4,5,6,7*,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,4,5,6,7,8* | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2,4,5,6,7*,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,4,5,6,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,4,5,6,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,4,5,6,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,4*,5,6,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G ENTREE | tableau 2,5,6,8 | 1:0 2:0 3:1 4:1 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:1 4:1 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:1 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:1 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:1 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:1 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G tuer:rabbit | - | 1:0 2:0 3:1 4:1 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | tableau 2,5,6,8 | 1:0 2:0 3:1 4:1 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,5,6,8 | 1:0 2:0 3:1 4:1 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,5*,6,8 | 1:0 2:0 3:1 4:1 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,5,6*,8 | 1:0 2:0 3:1 4:1 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,5,6,8* | 1:0 2:0 3:1 4:1 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2*,5,6,8 | 1:0 2:0 3:1 4:1 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G S | tableau 2,5*,6,8 | 1:0 2:0 3:1 4:1 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+G F | - | 1:0 2:0 3:1 4:1 5:0 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 D 1 | -
+S quete-2-deux-fois | piece-astrale=150 herbe-soin=10
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=10 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=10 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=10 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=10 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=10 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=10 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 4,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=10 | 100 2496 2205 B 1 | -
+G S | tableau 4*,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=10 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 5,6,7,8 | 1:0 2:1 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=10 | 100 2496 2205 B 1 | -
+G S | tableau 5*,6,7,8 | 1:0 2:1 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=10 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 6,7,8 | 1:0 2:1 3:1 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=10 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:1 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=10 | 100 2496 2205 B 1 | -
+S quete-8-objets-vendus | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7,8* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G donner:pioche=5 | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 2496 2205 B 1 | -
+G aller:marchand | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 1330 1850 B 1 | -
+G F | achat 0 c 0 0 [lance-ferite=1 lance-acier=1 lance-carbone=1 epee-fer=1 epee-acier=1 epee-carbone=1 arc-bois=1 arc-fer=1 arc-carbone=1 bouclier-bois=1 bouclier-fer=1 bouclier-carbone=1 fleche-bois=1 fleche-fer=1 fleche-carbone=1] | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 1330 1850 B 1 | -
+G E | vente 0 c 0 0 [] | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 1330 1850 B 1 | -
+G S | vente 1 c 0 0 [] | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 1330 1850 B 1 | -
+G S | vente 2 c 0 0 [] | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 1330 1850 B 1 | -
+G S | vente 3 c 0 0 [pioche=5] | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 1330 1850 B 1 | -
+G D | vente 3 o 0 0 [pioche=5] | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 pioche=5 | 100 1330 1850 B 1 | -
+G ESPACE | vente 3 o 0 0 [pioche=4] | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=180 pioche=4 | 100 1330 1850 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=180 pioche=4 | 100 1330 1850 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=180 pioche=4 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=180 pioche=4 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=180 pioche=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=180 pioche=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=180 pioche=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=180 pioche=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6*,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=180 pioche=4 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=180 pioche=4 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=180 pioche=4 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=180 pioche=4 | 100 2496 2205 B 1 | -
+G G | journal 8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=180 pioche=4 | 100 2496 2205 B 1 | -
+G S | journal 8* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=180 pioche=4 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=180 pioche=4 | 100 2496 2205 B 1 | -
+S tableau-S | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7,8* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-W | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2,3,4,5,6,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2,3,4,5,6,7,8* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2,3,4,5,6,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2,3,4,5,6*,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-W-S | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2,3,4,5,6,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5,6,7,8* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2,3,4,5,6,7,8* | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2,3,4,5,6,7*,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-detail | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-entree-sans-choix | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-entree-deux-fois | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-detail-puis-accepter | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,4,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,4,5,6,7,8 detail | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2*,4,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-choix-garde | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4,5*,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,4,6,7,8 | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-detail-garde | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-garde-ailleurs | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G aller:Damien | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G F | dialogue Damien 1 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G ENTREE | dialogue Damien 2 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G ENTREE | dialogue Damien 3 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G ENTREE | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3*,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2*,3,4,5,6,7,8 detail | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-espace | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ESPACE | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-A-Q-E-O-N | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G A | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G Q | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G O | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G N | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-fleches | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G BAS | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G BAS | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G HAUT | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-echap | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ECHAP | tableau 2*,3,4,5,6,7,8 + pause Reprendre | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ECHAP | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ECHAP | tableau 2*,3,4,5,6,7,8 + pause Reprendre | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ECHAP | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-journal | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | tableau 2*,3,4,5,6,7,8 + journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 + journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-inventaire | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G E | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G E | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-S-ferme | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-tout-prendre | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 4,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 4*,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 5,6,7,8 | 1:0 2:1 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 5*,6,7,8 | 1:0 2:1 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 6,7,8 | 1:0 2:1 3:1 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 6*,7,8 | 1:0 2:1 3:1 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 7,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 7*,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 8* | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau vide | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | tableau vide | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau vide | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau vide | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2,3,4,5,6,7,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2*,3,4,5,6,7,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2,3*,4,5,6,7,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2,3,4*,5,6,7,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2,3,4,5*,6,7,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2,3,4,5,6*,7,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2,3,4,5,6,7*,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2,3,4,5,6,7,8* | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2*,3,4,5,6,7,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S tableau-vide-S | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 4,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 4*,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 5,6,7,8 | 1:0 2:1 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 5*,6,7,8 | 1:0 2:1 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 6,7,8 | 1:0 2:1 3:1 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 6*,7,8 | 1:0 2:1 3:1 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 7,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 7*,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 8* | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau vide | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | BLOQUE
+S tableau-vide-W | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 4,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 4*,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 5,6,7,8 | 1:0 2:1 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 5*,6,7,8 | 1:0 2:1 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 6,7,8 | 1:0 2:1 3:1 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 6*,7,8 | 1:0 2:1 3:1 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 7,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 7*,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 8* | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau vide | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | BLOQUE
+S tableau-trous | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,4,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,4,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,4*,5,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,4,5*,6,7,8 | 1:0 2:0 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,4,6,7,8 | 1:0 2:0 3:1 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,4,6,7,8 | 1:0 2:0 3:1 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,4*,6,7,8 | 1:0 2:0 3:1 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2*,4,6,7,8 | 1:0 2:0 3:1 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2,4,6,7,8* | 1:0 2:0 3:1 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 2,4,6,7*,8 | 1:0 2:0 3:1 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:1 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S journal-vide | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G G | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G S | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G W | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G D | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G ENTREE | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G ESPACE | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+S journal-S | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5*,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,7,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 3,4,6,7*,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2,5*,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2,5,7* | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S journal-W | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5*,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,7,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 3,4,6,7*,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | journal 2,5,7* | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | journal 2,5*,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | journal 2,5,7* | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S journal-W-avec-8 | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5*,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5,6*,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5,6,7*,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5,6,7,8* | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | journal 2*,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | journal 2,8* | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2*,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S journal-detail | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5*,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,7,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 3,4,6,7*,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 2,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 2*,5,7 detail | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2,5*,7 detail | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 2,5*,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 2,5*,7 detail | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | journal 2*,5,7 detail | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S journal-garde | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5*,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,7,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 3,4,6,7*,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2,5*,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 2,5*,7 detail | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2,5*,7 detail | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2,5,7* detail | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S journal-garde-rendue | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,5,6,7,8 | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,5,6,7,8 | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,5*,6,7,8 | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,5,6*,7,8 | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,5,7,8 | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2,4,6 | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2*,4,6 | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 2*,4,6 detail | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G donner:herbe-soin=5 | - | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G F | tableau 3,5,7,8 | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G S | tableau 3*,5,7,8 | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 5,7,8 | 1:0 2:1 3:1 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:1 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G G | journal 2*,3,4,6 detail | 1:0 2:1 3:1 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G S | journal 2,3*,4,6 detail | 1:0 2:1 3:1 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:1 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+S journal-garde-autre-rendue | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,5,6,7,8 | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,5,6,7,8 | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,5*,6,7,8 | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,5,6*,7,8 | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,5,7,8 | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2,4,6 | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2*,4,6 | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2,4*,6 | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 2,4*,6 detail | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G donner:herbe-soin=5 | - | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G F | tableau 3,5,7,8 | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G S | tableau 3*,5,7,8 | 1:0 2:1 3:0 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 5,7,8 | 1:0 2:1 3:1 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:1 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G G | journal 2,3,4*,6 detail | 1:0 2:1 3:1 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G S | journal 2,3,4,6* detail | 1:0 2:1 3:1 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:1 4:1 5:0 6:1 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+S journal-garde-derniere-rendue | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2* | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 2* detail | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G donner:herbe-soin=5 | - | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G F | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 4,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G G | journal 2*,3 detail | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G S | journal 2,3* detail | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G D | journal 2,3* | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 herbe-soin=5 | 100 2496 2205 B 1 | -
+S journal-garde-nouvelle | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3*,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2,3,4*,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 2,3,5,6,7,8 | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 4 | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 4* | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G D | journal 4* detail | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,5,6,7,8 | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,5,6,7,8 | 1:0 2:0 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,5,6,7,8 | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2,4* detail | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2*,4 detail | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S journal-entree | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5*,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,7,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 3,4,6,7*,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ESPACE | journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G A | journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S journal-echap | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5*,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,7,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 3,4,6,7*,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ECHAP | journal 2*,5,7 + pause Reprendre | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ECHAP | journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S journal-F-au-tableau | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5*,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,7,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 3,4,6,7*,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 3,4,6,8 + journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | journal 2*,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S journal-inventaire | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5*,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,7,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 3,4,6,7*,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G E | journal 2,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G E | journal 2,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S journal-fleches | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4*,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3,4,5*,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,7,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G W | tableau 3,4,6,7*,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,6,8 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | journal 2,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G BAS | journal 2,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G BAS | journal 2,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G HAUT | journal 2,5,7 | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G G | - | 1:0 2:1 3:0 4:0 5:1 6:0 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+S journal-partout | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G G | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:Damien | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G G | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 798 2560 B 1 | -
+G aller:marchand | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 1330 1850 B 1 | -
+G G | journal vide | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 1330 1850 B 1 | -
+G G | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 1330 1850 B 1 | -
+S blocage | piece-astrale=150
+G debut | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 8276 960 B 1 | -
+G aller:tableau | - | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G F | tableau 2,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 2*,3,4,5,6,7,8 | 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 3,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 3*,4,5,6,7,8 | 1:0 2:1 3:0 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 4,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 4*,5,6,7,8 | 1:0 2:1 3:1 4:0 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 5,6,7,8 | 1:0 2:1 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 5*,6,7,8 | 1:0 2:1 3:1 4:1 5:0 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 6,7,8 | 1:0 2:1 3:1 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 6*,7,8 | 1:0 2:1 3:1 4:1 5:1 6:0 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 7,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 7*,8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:0 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau 8 | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | tableau 8* | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:0 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G ENTREE | tableau vide | 1:0 2:1 3:1 4:1 5:1 6:1 7:1 8:1 | piece-astrale=150 | 100 2496 2205 B 1 | -
+G S | BLOQUE par com.empire.rpg.quest.Quest.getNextQuestByIndex

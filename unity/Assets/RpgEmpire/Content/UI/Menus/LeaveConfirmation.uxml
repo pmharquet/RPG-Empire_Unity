@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="Menus.uss" />
+    <ui:VisualElement class="rpg-menu rpg-menu--opaque">
+        <ui:Label name="leave-question" class="rpg-leave__question" />
+        <ui:VisualElement name="leave-choices" class="rpg-list rpg-list--menu rpg-menu__rows" />
+        <ui:Label name="leave-message" class="rpg-menu__message" />
+    </ui:VisualElement>
+</ui:UXML>

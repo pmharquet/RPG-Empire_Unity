@@ -1,0 +1,9 @@
+{
+  "comment": "Retouches manuelles du masque émissif. rect : [x0, y0, x1, y1] en pixels depuis le coin haut gauche de la tuile, x1 et y1 exclus. keep-only : rien n'émet hors du rectangle. clear : rien n'émet dedans.",
+  "rules": [
+    {"tileset": "Decoration", "ids": [12, 13, 14], "action": "keep-only", "rect": [9, 0, 42, 28], "reason": "la pierre de la vasque, éclairée par le feu, a la couleur des flammes"},
+    {"tileset": "Smith", "ids": [18, 21, 24], "action": "clear", "rect": [0, 0, 48, 48], "reason": "pierre et charpente éclairées à gauche du foyer"},
+    {"tileset": "Fantasy_Outside_B", "ids": [18, 20, 50, 51, 119], "action": "clear", "rect": [0, 16, 48, 48], "reason": "reflet clair sur l'appui de la fenêtre"},
+    {"tileset": "Roof_Windows", "ids": [54, 55], "action": "clear", "rect": [0, 16, 48, 48], "reason": "reflet clair sur l'appui de la lucarne"}
+  ]
+}

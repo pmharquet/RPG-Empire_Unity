@@ -1,0 +1,17 @@
+{
+  "tileset": "Big_Decoration",
+  "tiles": {
+    "169": {"kind": "wall", "surface": "pierre", "note": "tour de la cathédrale, verrières"},
+    "170": {"kind": "wall", "surface": "pierre", "note": "tour de la cathédrale, verrières"},
+    "171": {"kind": "wall", "surface": "pierre", "note": "tour de la cathédrale, verrières"},
+    "181": {"kind": "wall", "surface": "pierre", "note": "tour de la cathédrale, verrières"},
+    "182": {"kind": "wall", "surface": "pierre", "note": "tour de la cathédrale, verrières"},
+    "183": {"kind": "wall", "surface": "pierre", "note": "tour de la cathédrale, verrières"},
+    "193": {"kind": "wall", "surface": "pierre", "note": "tour de la cathédrale, verrières"},
+    "194": {"kind": "wall", "surface": "pierre", "note": "tour de la cathédrale, verrières"},
+    "195": {"kind": "wall", "surface": "pierre", "note": "tour de la cathédrale, verrières"},
+    "205": {"kind": "wall", "surface": "pierre", "note": "tour de la cathédrale, verrières"},
+    "206": {"kind": "wall", "surface": "pierre", "note": "tour de la cathédrale, verrières"},
+    "207": {"kind": "wall", "surface": "pierre", "note": "tour de la cathédrale, verrières"}
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "tileset": "Fantasy_Chimney",
+  "tiles": {
+    "0": {"kind": "prop", "surface": "autre", "note": "fumée animée, translucide, sans ombre portée"},
+    "2": {"kind": "prop", "surface": "autre", "note": "fumée animée, translucide, sans ombre portée"},
+    "4": {"kind": "prop", "surface": "autre", "note": "fumée animée, translucide, sans ombre portée"},
+    "6": {"kind": "prop", "surface": "autre", "note": "fumée animée, translucide, sans ombre portée"},
+    "12": {"kind": "prop", "surface": "autre", "note": "fumée animée, translucide, sans ombre portée"},
+    "14": {"kind": "prop", "surface": "autre", "note": "fumée animée, translucide, sans ombre portée"},
+    "16": {"kind": "prop", "surface": "autre", "note": "fumée animée, translucide, sans ombre portée"},
+    "18": {"kind": "prop", "surface": "autre", "note": "fumée animée, translucide, sans ombre portée"},
+    "24": {"kind": "prop", "surface": "pierre", "note": "cheminée, dressée sur le toit"},
+    "26": {"kind": "prop", "surface": "pierre", "note": "cheminée, dressée sur le toit"},
+    "28": {"kind": "prop", "surface": "pierre", "note": "cheminée, dressée sur le toit"},
+    "30": {"kind": "prop", "surface": "pierre", "note": "cheminée, dressée sur le toit"}
+  }
+}

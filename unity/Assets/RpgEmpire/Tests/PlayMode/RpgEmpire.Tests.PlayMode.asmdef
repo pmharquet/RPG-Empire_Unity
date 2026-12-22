@@ -1,0 +1,14 @@
+{
+    "name": "RpgEmpire.Tests.PlayMode",
+    "rootNamespace": "RpgEmpire.Tests.PlayMode",
+    "references": ["UnityEngine.TestRunner", "UnityEditor.TestRunner", "RpgEmpire.Domain", "RpgEmpire.Tiled", "RpgEmpire.Runtime", "Unity.InputSystem", "Unity.InputSystem.TestFramework", "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll", "Newtonsoft.Json.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

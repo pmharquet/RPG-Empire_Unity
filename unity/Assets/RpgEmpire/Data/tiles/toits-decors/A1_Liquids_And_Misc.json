@@ -1,0 +1,11 @@
+{
+  "tileset": "A1_Liquids_And_Misc",
+  "tiles": {
+    "220": {"kind": "top", "surface": "bois", "note": "chemin de ronde"},
+    "221": {"kind": "top", "surface": "bois", "note": "chemin de ronde"},
+    "222": {"kind": "top", "surface": "bois", "note": "chemin de ronde"},
+    "256": {"kind": "top", "surface": "bois", "note": "chemin de ronde"},
+    "257": {"kind": "top", "surface": "bois", "note": "chemin de ronde"},
+    "258": {"kind": "top", "surface": "bois", "note": "chemin de ronde"}
+  }
+}

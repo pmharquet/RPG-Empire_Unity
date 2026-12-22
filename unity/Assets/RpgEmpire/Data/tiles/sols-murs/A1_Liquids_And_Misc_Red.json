@@ -1,0 +1,15 @@
+{
+  "tileset": "A1_Liquids_And_Misc_Red",
+  "tiles": {
+    "8": {"kind": "water", "surface": "eau", "note": "rivière, berge d'herbe rouge dessinée dans les tuiles de bord ; animée"},
+    "10": {"kind": "water", "surface": "eau", "note": "rivière, berge d'herbe rouge dessinée dans les tuiles de bord ; animée"},
+    "11": {"kind": "water", "surface": "eau", "note": "rivière, berge d'herbe rouge dessinée dans les tuiles de bord ; animée"},
+    "41": {"kind": "water", "surface": "eau", "note": "rivière, berge d'herbe rouge dessinée dans les tuiles de bord ; animée"},
+    "42": {"kind": "water", "surface": "eau", "note": "rivière, berge d'herbe rouge dessinée dans les tuiles de bord ; animée"},
+    "44": {"kind": "water", "surface": "eau", "note": "rivière, berge d'herbe rouge dessinée dans les tuiles de bord ; animée"},
+    "78": {"kind": "water", "surface": "eau", "note": "rivière, berge d'herbe rouge dessinée dans les tuiles de bord ; animée"},
+    "83": {"kind": "water", "surface": "eau", "note": "rivière, berge d'herbe rouge dessinée dans les tuiles de bord ; animée"},
+    "117": {"kind": "water", "surface": "eau", "note": "rivière, berge d'herbe rouge dessinée dans les tuiles de bord ; animée"},
+    "119": {"kind": "water", "surface": "eau", "note": "rivière, berge d'herbe rouge dessinée dans les tuiles de bord ; animée"}
+  }
+}

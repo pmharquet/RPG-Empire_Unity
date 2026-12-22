@@ -1,0 +1,10 @@
+{
+  "tileset": "Fantasy_Outside_A3",
+  "tiles": {
+    "14": {"kind": "roof", "surface": "tuile", "note": ""},
+    "74": {"kind": "roof", "surface": "tuile", "note": ""},
+    "75": {"kind": "roof", "surface": "tuile", "note": ""},
+    "90": {"kind": "roof", "surface": "tuile", "note": ""},
+    "91": {"kind": "roof", "surface": "tuile", "note": ""}
+  }
+}

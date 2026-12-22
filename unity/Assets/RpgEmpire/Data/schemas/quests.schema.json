@@ -1,0 +1,139 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Quêtes",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "quests"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "description": "Version du format de fichier.",
+      "const": 1
+    },
+    "quests": {
+      "description": "Quêtes, dans l'ordre d'affichage.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/quest"
+      }
+    }
+  },
+  "definitions": {
+    "place": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "npc",
+            "board"
+          ]
+        },
+        "npcId": {
+          "description": "PNJ, présent seulement si type vaut npc.",
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        }
+      }
+    },
+    "quest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "description",
+        "giver",
+        "offer",
+        "turnIn",
+        "repeatable",
+        "objective",
+        "reward"
+      ],
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "giver": {
+          "description": "Donneur affiché ; n'a pas toujours de PNJ.",
+          "type": "string",
+          "minLength": 1
+        },
+        "offer": {
+          "$ref": "#/definitions/place"
+        },
+        "turnIn": {
+          "$ref": "#/definitions/place"
+        },
+        "repeatable": {
+          "description": "Vrai si la quête redevient disponible une fois rendue.",
+          "type": "boolean"
+        },
+        "objective": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "targetId",
+            "quantity",
+            "summary"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "collect",
+                "kill"
+              ]
+            },
+            "targetId": {
+              "description": "Objet pour collect, monstre pour kill.",
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "quantity": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "summary": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "reward": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "itemId",
+            "quantity"
+          ],
+          "properties": {
+            "itemId": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "quantity": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        }
+      }
+    }
+  }
+}

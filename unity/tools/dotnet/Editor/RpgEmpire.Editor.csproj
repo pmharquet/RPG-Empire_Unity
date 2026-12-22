@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../Unity.props" />
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(AssetsRoot)Editor/**/*.cs" LinkBase="Editor" />
+    <Reference Include="$(UnityPackages)/Unity.RenderPipelines.Universal.Editor.dll;$(UnityPackages)/UnityEngine.TestRunner.dll;$(UnityPackages)/UnityEditor.TestRunner.dll" />
+    <ProjectReference Include="../Runtime/RpgEmpire.Runtime.csproj" />
+    <ProjectReference Include="../Tiled/RpgEmpire.Tiled.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+{
+  "tileset": "Fantasy_Outside_A5_Red",
+  "tiles": {
+    "76": {"kind": "top", "surface": "herbe", "note": "plateau de falaise"},
+    "84": {"kind": "top", "surface": "herbe", "note": "plateau de falaise"},
+    "88": {"kind": "top", "surface": "herbe", "note": "bord de plateau de falaise"},
+    "89": {"kind": "top", "surface": "herbe", "note": "bord de plateau de falaise"},
+    "90": {"kind": "top", "surface": "herbe", "note": "bord de plateau de falaise"},
+    "91": {"kind": "cliff", "surface": "pierre", "note": "coin mixte : falaise et herbe du plateau"},
+    "97": {"kind": "top", "surface": "herbe", "note": "plateau de falaise"},
+    "105": {"kind": "top", "surface": "herbe", "note": "bord de plateau de falaise"},
+    "113": {"kind": "cliff", "surface": "pierre", "note": ""},
+    "115": {"kind": "cliff", "surface": "pierre", "note": "coin mixte : falaise et herbe du plateau"}
+  }
+}

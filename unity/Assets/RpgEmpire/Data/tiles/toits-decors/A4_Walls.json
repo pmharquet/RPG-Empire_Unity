@@ -1,0 +1,25 @@
+{
+  "tileset": "A4_Walls",
+  "tiles": {
+    "104": {"kind": "wall", "surface": "pierre", "note": "rempart"},
+    "105": {"kind": "wall", "surface": "pierre", "note": "rempart"},
+    "106": {"kind": "wall", "surface": "pierre", "note": "rempart"},
+    "146": {"kind": "wall", "surface": "pierre", "note": "rempart"},
+    "147": {"kind": "wall", "surface": "pierre", "note": "rempart"},
+    "148": {"kind": "wall", "surface": "pierre", "note": "rempart"},
+    "150": {"kind": "wall", "surface": "pierre", "note": "rempart"},
+    "151": {"kind": "wall", "surface": "pierre", "note": "rempart"},
+    "152": {"kind": "wall", "surface": "pierre", "note": "rempart"},
+    "293": {"kind": "wall", "surface": "pierre", "note": "façade de la tour noire"},
+    "316": {"kind": "wall", "surface": "pierre", "note": "façade de la tour noire"},
+    "319": {"kind": "wall", "surface": "pierre", "note": "façade de la tour noire"},
+    "321": {"kind": "wall", "surface": "pierre", "note": "façade de la tour noire"},
+    "339": {"kind": "wall", "surface": "pierre", "note": "façade de la tour noire"},
+    "591": {"kind": "canopy", "surface": "feuillage", "note": "dessus de la masse forestière"},
+    "592": {"kind": "canopy", "surface": "feuillage", "note": "dessus de la masse forestière"},
+    "593": {"kind": "canopy", "surface": "feuillage", "note": "dessus de la masse forestière"},
+    "614": {"kind": "canopy", "surface": "feuillage", "note": "bord avant de la masse forestière"},
+    "615": {"kind": "canopy", "surface": "feuillage", "note": "bord avant de la masse forestière"},
+    "616": {"kind": "canopy", "surface": "feuillage", "note": "bord avant de la masse forestière"}
+  }
+}

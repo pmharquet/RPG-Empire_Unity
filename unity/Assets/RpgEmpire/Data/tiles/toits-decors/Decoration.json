@@ -1,0 +1,16 @@
+{
+  "tileset": "Decoration",
+  "tiles": {
+    "0": {"kind": "prop", "surface": "autre", "note": "feu de brasero, animé"},
+    "3": {"kind": "waterfall", "surface": "eau", "note": "déversoir, animé"},
+    "12": {"kind": "prop", "surface": "autre", "note": "feu de brasero, animé ; ombre peinte incluse à détourer"},
+    "15": {"kind": "water", "surface": "eau", "note": "remous du déversoir, animé"},
+    "30": {"kind": "prop", "surface": "autre", "note": "feu de camp, animé"},
+    "39": {"kind": "prop", "surface": "pierre", "note": "feu de camp éteint ; ombre peinte incluse à détourer"},
+    "42": {"kind": "prop", "surface": "autre", "note": "feu de camp, animé ; ombre peinte incluse à détourer"},
+    "54": {"kind": "prop", "surface": "autre", "note": "feu de camp, animé"},
+    "66": {"kind": "prop", "surface": "autre", "note": "feu de camp, animé ; ombre peinte incluse à détourer"},
+    "129": {"kind": "prop", "surface": "autre", "note": "lanterne suspendue"},
+    "141": {"kind": "prop", "surface": "autre", "note": "lanterne suspendue"}
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "tileset": "Gate_Stone1",
+  "tiles": {
+    "9": {"kind": "wall", "surface": "pierre", "note": "porte du fort ; ombre peinte incluse à détourer"},
+    "10": {"kind": "wall", "surface": "pierre", "note": "porte du fort ; ombre peinte incluse à détourer"},
+    "11": {"kind": "wall", "surface": "pierre", "note": "porte du fort ; ombre peinte incluse à détourer"},
+    "18": {"kind": "wall", "surface": "pierre", "note": "porte du fort ; ombre peinte incluse à détourer"},
+    "19": {"kind": "wall", "surface": "autre", "note": "herse"},
+    "20": {"kind": "wall", "surface": "pierre", "note": "porte du fort ; ombre peinte incluse à détourer"},
+    "27": {"kind": "wall", "surface": "pierre", "note": "porte du fort ; ombre peinte incluse à détourer"},
+    "28": {"kind": "wall", "surface": "autre", "note": "herse"},
+    "29": {"kind": "wall", "surface": "pierre", "note": "porte du fort ; ombre peinte incluse à détourer"}
+  }
+}

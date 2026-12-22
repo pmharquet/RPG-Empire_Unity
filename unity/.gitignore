@@ -1,0 +1,35 @@
+# Dossiers générés par Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Résultats de tools/verify.ps1
+/TestResults/
+
+# Sorties de tools/dotnet
+/tools/**/bin/
+/tools/**/obj/
+/tools/**/artifacts/
+__pycache__/
+
+# Projets générés par les IDE
+/*.csproj
+/*.sln
+/*.slnx
+*.user
+.vs/
+.vscode/
+
+# Le .gitignore racine cible le jeu Java : ces motifs ne doivent rien masquer ici
+!/Assets/**/*.launch
+!/Assets/**/*.tmp
+!/Assets/**/*.bak
+
+# Scène temporaire du lanceur de tests, laissée par une session interrompue
+/Assets/InitTestScene*.unity*

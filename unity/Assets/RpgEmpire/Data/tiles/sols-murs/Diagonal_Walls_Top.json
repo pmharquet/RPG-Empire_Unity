@@ -1,0 +1,15 @@
+{
+  "tileset": "Diagonal_Walls_Top",
+  "tiles": {
+    "76": {"kind": "wall", "surface": "pierre", "note": "tour d'angle du château ; façade oblique, dessinée en perspective"},
+    "77": {"kind": "wall", "surface": "pierre", "note": "tour d'angle du château ; façade oblique, dessinée en perspective"},
+    "103": {"kind": "wall", "surface": "pierre", "note": "tour d'angle du château ; façade oblique, dessinée en perspective"},
+    "110": {"kind": "wall", "surface": "pierre", "note": "tour d'angle du château ; façade oblique, dessinée en perspective"},
+    "111": {"kind": "wall", "surface": "pierre", "note": "tour d'angle du château ; façade oblique, dessinée en perspective"},
+    "115": {"kind": "wall", "surface": "pierre", "note": "tour d'angle du château ; façade oblique, dessinée en perspective"},
+    "122": {"kind": "wall", "surface": "pierre", "note": "tour d'angle du château ; façade oblique, dessinée en perspective"},
+    "123": {"kind": "wall", "surface": "pierre", "note": "tour d'angle du château ; façade oblique, dessinée en perspective"},
+    "134": {"kind": "wall", "surface": "pierre", "note": "tour d'angle du château ; façade oblique, dessinée en perspective"},
+    "135": {"kind": "wall", "surface": "pierre", "note": "tour d'angle du château ; façade oblique, dessinée en perspective"}
+  }
+}

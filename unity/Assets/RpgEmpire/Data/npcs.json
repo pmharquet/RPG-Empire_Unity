@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "npcs": [
+    {
+      "id": "duc-michel",
+      "displayName": "Duc Michel",
+      "x": 178.8333,
+      "y": 67.6667,
+      "image": "PNJ/michel.png",
+      "role": "questGiver"
+    },
+    {
+      "id": "jean-benoit",
+      "displayName": "Jean-Benoit",
+      "x": 27.6875,
+      "y": 38.3125,
+      "image": "PNJ/jean-benoit.png",
+      "role": "merchant"
+    },
+    {
+      "id": "damien",
+      "displayName": "Damien",
+      "x": 16.9583,
+      "y": 53.2917,
+      "image": "PNJ/damien.png",
+      "role": "villager"
+    },
+    {
+      "id": "morgane",
+      "displayName": "Morgane",
+      "x": 26.3333,
+      "y": 65.6875,
+      "image": "PNJ/morgane.png",
+      "role": "villager"
+    },
+    {
+      "id": "fostine",
+      "displayName": "Fostine",
+      "x": 20.0833,
+      "y": 12.25,
+      "image": "PNJ/fostine.png",
+      "role": "villager"
+    },
+    {
+      "id": "pierre",
+      "displayName": "Pierre",
+      "x": 111.75,
+      "y": 96.0,
+      "image": "PNJ/PNJ01.png",
+      "role": "villager"
+    },
+    {
+      "id": "marie",
+      "displayName": "Marie",
+      "x": 120.0833,
+      "y": 88.7083,
+      "image": "PNJ/PNJ06.png",
+      "role": "villager"
+    },
+    {
+      "id": "jean",
+      "displayName": "Jean",
+      "x": 173.2083,
+      "y": 58.5,
+      "image": "PNJ/PNJ15.png",
+      "role": "villager"
+    },
+    {
+      "id": "luc",
+      "displayName": "Luc",
+      "x": 176.3333,
+      "y": 49.125,
+      "image": "PNJ/PNJ10.png",
+      "role": "villager"
+    },
+    {
+      "id": "paul",
+      "displayName": "Paul",
+      "x": 166.9583,
+      "y": 54.3333,
+      "image": "PNJ/PNJ04.png",
+      "role": "villager"
+    },
+    {
+      "id": "claude",
+      "displayName": "Claude",
+      "x": 112.7917,
+      "y": 50.1667,
+      "image": "PNJ/PNJ02.png",
+      "role": "villager"
+    },
+    {
+      "id": "gaspard",
+      "displayName": "Gaspard",
+      "x": 133.625,
+      "y": 62.6667,
+      "image": "PNJ/PNJ13.png",
+      "role": "villager"
+    }
+  ]
+}

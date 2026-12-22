@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "inventory": [
+    {
+      "itemId": "piece-astrale",
+      "quantity": 150
+    },
+    {
+      "itemId": "boeuf",
+      "quantity": 3
+    },
+    {
+      "itemId": "potion",
+      "quantity": 1
+    }
+  ]
+}

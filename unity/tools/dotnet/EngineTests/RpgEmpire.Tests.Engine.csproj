@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Tests EditMode écartés de RpgEmpire.Tests.Pure : ceux qui citent Unity, Runtime ou Editor. -->
+  <Import Project="../Unity.props" />
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(AssetsRoot)Tests/EditMode/**/*.cs" LinkBase="EditMode" />
+    <!-- Réglage de l'éditeur pour toute la suite : joué sans le moteur, il ferait échouer tous les tests. -->
+    <Compile Remove="$(AssetsRoot)Tests/EditMode/ShaderCompilationSetUp.cs" Condition="'$(UnityNUnit)' == ''" />
+    <!-- Le seul [UnityTest] du mode édition : il entre en mode Play et ne se construit pas avec le NUnit public. -->
+    <Compile Remove="$(AssetsRoot)Tests/EditMode/Capture/GameScreenArrangerTests.cs" Condition="'$(UnityNUnit)' == ''" />
+    <Reference Include="$(UnityPackages)/UnityEngine.TestRunner.dll;$(UnityPackages)/UnityEditor.TestRunner.dll" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="NUnit" Version="3.14.0" Condition="'$(UnityNUnit)' == ''" />
+    <Reference Include="$(UnityNUnit)" Condition="'$(UnityNUnit)' != ''" />
+    <PackageReference Include="NUnit3TestAdapter" Version="4.6.0" Condition="'$(UnityNUnit)' == ''" />
+    <ProjectReference Include="../Editor/RpgEmpire.Editor.csproj" />
+    <ProjectReference Include="../Runtime/RpgEmpire.Runtime.csproj" />
+    <ProjectReference Include="../Smoke/RpgEmpire.Smoke.csproj" />
+    <ProjectReference Include="../Domain/RpgEmpire.Domain.csproj" />
+    <ProjectReference Include="../Tiled/RpgEmpire.Tiled.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
+    <PackageReference Include="NUnit" Version="3.14.0" />
+    <PackageReference Include="NUnit3TestAdapter" Version="4.6.0" />
+    <ProjectReference Include="../Domain/RpgEmpire.Domain.csproj" />
+    <ProjectReference Include="../Tiled/RpgEmpire.Tiled.csproj" />
+    <ProjectReference Include="../MapPlanning/RpgEmpire.MapPlanning.csproj" />
+  </ItemGroup>
+
+  <!--
+    Un test est pur si son fichier ne cite ni Unity, ni Runtime, ni Editor, ni Smoke. Les autres sont listés, pas masqués.
+    Exception : Editor.Map.Planning, les calculs de l'import, qui ne citent pas Unity.
+    UiDevices, MonstersRuntime et Reference partagent un banc qui cite Runtime : ces dossiers sont réservés à RpgEmpire.Tests.Engine.
+  -->
+  <Target Name="SelectPureTests" BeforeTargets="CoreCompile">
+    <ItemGroup>
+      <_Candidate Include="$(AssetsRoot)Tests/EditMode/**/*.cs" />
+      <_Candidate>
+        <NeedsUnity>$([System.Text.RegularExpressions.Regex]::IsMatch($([System.IO.File]::ReadAllText('%(FullPath)')), 'using (static )?Unity|RpgEmpire\.(Runtime|Smoke|Editor(?!\.Map\.Planning))|namespace RpgEmpire\.Tests\.EditMode\.(UiDevices|MonstersRuntime|Reference)'))</NeedsUnity>
+      </_Candidate>
+      <Compile Include="@(_Candidate)" Condition="'%(_Candidate.NeedsUnity)' == 'False'" />
+      <_Skipped Include="@(_Candidate)" Condition="'%(_Candidate.NeedsUnity)' != 'False'" />
+    </ItemGroup>
+    <Message Importance="high" Text="Tests réservés à l'éditeur : @(_Skipped->'%(Filename)', ', ')" />
+  </Target>
+</Project>

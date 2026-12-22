@@ -1,0 +1,18 @@
+{
+  "tileset": "Fantasy_Door2",
+  "tiles": {
+    "0": {"kind": "overlay", "surface": "autre", "note": "grille plaquée sur la façade du mausolée"},
+    "3": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "6": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "8": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "12": {"kind": "overlay", "surface": "autre", "note": "grille plaquée sur la façade du mausolée"},
+    "15": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "18": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "20": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "99": {"kind": "prop", "surface": "bois", "note": "DOUTEUX : meuble à deux portes adossé au mur, posé dans la rue"},
+    "102": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "108": {"kind": "prop", "surface": "bois", "note": "DOUTEUX : meuble à deux portes adossé au mur, posé dans la rue"},
+    "111": {"kind": "prop", "surface": "bois", "note": "DOUTEUX : meuble à deux portes adossé au mur, posé dans la rue"},
+    "114": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"}
+  }
+}

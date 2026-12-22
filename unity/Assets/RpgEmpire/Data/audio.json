@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "events": [
+    {"id": "intro", "clips": ["introScreen"], "bus": "effects", "loudnessLufs": -13.7, "volume": 0.97, "pitchMin": 1.0, "pitchMax": 1.0, "maxVoices": 1},
+    {"id": "ONE_SLASH1", "clips": ["ONE_SLASH1"], "bus": "effects", "loudnessLufs": -20.0, "volume": 1.0, "pitchMin": 0.96, "pitchMax": 1.04, "maxVoices": 2},
+    {"id": "ONE_SLASH2", "clips": ["ONE_SLASH2"], "bus": "effects", "loudnessLufs": -20.0, "volume": 1.0, "pitchMin": 0.96, "pitchMax": 1.04, "maxVoices": 2},
+    {"id": "ONE_DODGE", "clips": ["ONE_DODGE"], "bus": "effects", "loudnessLufs": -20.0, "volume": 1.0, "pitchMin": 1.0, "pitchMax": 1.0, "maxVoices": 2},
+    {"id": "POL_SLASH1", "clips": ["POL_SLASH1"], "bus": "effects", "loudnessLufs": -11.0, "volume": 0.4, "pitchMin": 0.96, "pitchMax": 1.04, "maxVoices": 2},
+    {"id": "BOW_SHOOT1", "clips": ["BOW_SHOOT1"], "bus": "effects", "loudnessLufs": -21.7, "volume": 1.0, "pitchMin": 1.0, "pitchMax": 1.0, "maxVoices": 2},
+    {"id": "hit", "clips": ["HIT"], "bus": "effects", "loudnessLufs": -17.6, "volume": 0.95, "pitchMin": 0.92, "pitchMax": 1.08, "maxVoices": 3, "startOffset": 0.045, "minInterval": 0.04, "near": 3.0, "far": 14.0},
+    {"id": "parry", "clips": ["ONE_PARRY"], "bus": "effects", "loudnessLufs": -11.4, "volume": 0.47, "pitchMin": 0.92, "pitchMax": 1.08, "maxVoices": 2, "startOffset": 0.045, "minInterval": 0.04},
+    {"id": "death", "clips": ["HIT"], "bus": "effects", "loudnessLufs": -17.6, "volume": 0.95, "pitchMin": 0.62, "pitchMax": 0.7, "maxVoices": 3, "startOffset": 0.045, "minInterval": 0.04, "near": 3.0, "far": 14.0},
+    {"id": "hurt", "clips": ["HIT"], "bus": "effects", "loudnessLufs": -17.6, "volume": 0.95, "pitchMin": 0.92, "pitchMax": 1.08, "maxVoices": 3, "startOffset": 0.045, "minInterval": 0.04},
+    {"id": "playerDeath", "clips": ["HIT"], "bus": "effects", "loudnessLufs": -17.6, "volume": 0.95, "pitchMin": 0.62, "pitchMax": 0.7, "maxVoices": 1, "startOffset": 0.045, "minInterval": 0.04},
+    {"id": "fire", "clips": ["feu"], "bus": "ambience", "loudnessLufs": -19.7, "volume": 0.43, "pitchMin": 1.0, "pitchMax": 1.0, "maxVoices": 4, "near": 1.5, "far": 8.0},
+    {"id": "forge", "clips": ["forgeron"], "bus": "ambience", "loudnessLufs": -14.3, "volume": 0.33, "pitchMin": 0.97, "pitchMax": 1.03, "maxVoices": 1, "near": 2.0, "far": 12.0, "pauseMin": 0.0, "pauseMax": 1.2}
+  ],
+  "ambiences": [
+    {
+      "event": "fire",
+      "emitters": [
+        {"x": 14.5, "l": 173.5},
+        {"x": 15.5, "l": 115.5},
+        {"x": 20.5, "l": 96.5},
+        {"x": 27.5, "l": 39.5},
+        {"x": 35.5, "l": 103.5},
+        {"x": 36.5, "l": 65.5},
+        {"x": 37.5, "l": 118.5},
+        {"x": 38.5, "l": 61.5},
+        {"x": 41.5, "l": 140.5},
+        {"x": 41.5, "l": 171.5},
+        {"x": 55.5, "l": 17.5},
+        {"x": 58.5, "l": 139.5},
+        {"x": 68.5, "l": 167.5},
+        {"x": 75.5, "l": 106.5},
+        {"x": 77.5, "l": 121.5},
+        {"x": 79.5, "l": 130.5},
+        {"x": 106.5, "l": 120.5},
+        {"x": 130.5, "l": 122.5},
+        {"x": 143.5, "l": 52.5},
+        {"x": 148.5, "l": 107.5},
+        {"x": 155.5, "l": 128.5},
+        {"x": 157.5, "l": 45.5},
+        {"x": 161.5, "l": 55.5},
+        {"x": 170.5, "l": 106.5},
+        {"x": 175.5, "l": 126.5},
+        {"x": 181.5, "l": 80.5},
+        {"x": 181.5, "l": 187.5},
+        {"x": 184.5, "l": 144.5},
+        {"x": 187.5, "l": 182.5}
+      ]
+    },
+    {
+      "event": "forge",
+      "emitters": [
+        {"x": 26.5, "l": 38.5}
+      ]
+    }
+  ]
+}

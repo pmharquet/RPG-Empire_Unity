@@ -1,0 +1,21 @@
+{
+  "tileset": "Waterfall_Animation",
+  "tiles": {
+    "0": {"kind": "overlay", "surface": "eau", "note": "écume du bas de la chute, dans le plan vertical de la cascade ; animée"},
+    "3": {"kind": "overlay", "surface": "eau", "note": "écume du bas de la chute, dans le plan vertical de la cascade ; animée"},
+    "12": {"kind": "overlay", "surface": "eau", "note": "écume sur l'eau plate, au pied de la chute ; animée"},
+    "15": {"kind": "overlay", "surface": "eau", "note": "écume sur l'eau plate, au pied de la chute ; animée"},
+    "24": {"kind": "overlay", "surface": "eau", "note": "écume du bas de la chute, dans le plan vertical de la cascade ; animée"},
+    "27": {"kind": "overlay", "surface": "eau", "note": "écume du bas de la chute, dans le plan vertical de la cascade ; animée"},
+    "36": {"kind": "overlay", "surface": "eau", "note": "écume sur l'eau plate, au pied de la chute ; animée"},
+    "39": {"kind": "overlay", "surface": "eau", "note": "écume sur l'eau plate, au pied de la chute ; animée"},
+    "96": {"kind": "overlay", "surface": "eau", "note": "brume sur l'eau plate, juste en amont de la chute ; animée"},
+    "99": {"kind": "overlay", "surface": "eau", "note": "brume sur l'eau plate, juste en amont de la chute ; animée"},
+    "108": {"kind": "overlay", "surface": "eau", "note": "brume du haut de la chute, dans le plan vertical de la cascade ; animée"},
+    "111": {"kind": "overlay", "surface": "eau", "note": "brume du haut de la chute, dans le plan vertical de la cascade ; animée"},
+    "120": {"kind": "overlay", "surface": "eau", "note": "brume sur l'eau plate, juste en amont de la chute ; animée"},
+    "123": {"kind": "overlay", "surface": "eau", "note": "brume sur l'eau plate, juste en amont de la chute ; animée"},
+    "132": {"kind": "overlay", "surface": "eau", "note": "brume du haut de la chute, dans le plan vertical de la cascade ; animée"},
+    "135": {"kind": "overlay", "surface": "eau", "note": "brume du haut de la chute, dans le plan vertical de la cascade ; animée"}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "tileset": "Fantasy_Door2",
+  "tiles": {
+    "21": {"kind": "overlay", "surface": "bois", "note": "trappe posée au sol sous l'arbre lumineux ; ombre peinte incluse à détourer"},
+    "96": {"kind": "prop", "surface": "bois", "note": "armoire"},
+    "101": {"kind": "prop", "surface": "bois", "note": "armoire"},
+    "113": {"kind": "prop", "surface": "bois", "note": "armoire"}
+  }
+}

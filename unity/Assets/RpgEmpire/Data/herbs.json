@@ -1,0 +1,16 @@
+{
+  "herbs": [
+    { "id": "herbe-foret-1", "itemId": "herbe-soin", "zone": "Forêt", "x": 84.5, "l": 103.5 },
+    { "id": "herbe-foret-2", "itemId": "herbe-soin", "zone": "Forêt", "x": 159.5, "l": 123.5 },
+    { "id": "herbe-foret-3", "itemId": "herbe-soin", "zone": "Forêt", "x": 29.5, "l": 85.5 },
+    { "id": "herbe-foret-4", "itemId": "herbe-soin", "zone": "Forêt", "x": 115.5, "l": 128.5 },
+    { "id": "herbe-foret-5", "itemId": "herbe-soin", "zone": "Forêt", "x": 139.5, "l": 89.5 },
+    { "id": "herbe-foret-6", "itemId": "herbe-soin", "zone": "Forêt", "x": 50.5, "l": 110.5 },
+    { "id": "herbe-plaine-1", "itemId": "herbe-soin", "zone": "Plaine", "x": 143.5, "l": 66.5 },
+    { "id": "herbe-plaine-2", "itemId": "herbe-soin", "zone": "Plaine", "x": 147.5, "l": 91.5 },
+    { "id": "herbe-plaine-3", "itemId": "herbe-soin", "zone": "Plaine", "x": 127.5, "l": 81.5 },
+    { "id": "herbe-plaine-4", "itemId": "herbe-soin", "zone": "Plaine", "x": 159.5, "l": 53.5 },
+    { "id": "herbe-plaine-5", "itemId": "herbe-soin", "zone": "Plaine", "x": 161.5, "l": 74.5 },
+    { "id": "herbe-plaine-6", "itemId": "herbe-soin", "zone": "Plaine", "x": 131.5, "l": 59.5 }
+  ]
+}

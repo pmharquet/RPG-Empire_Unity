@@ -1,0 +1,9 @@
+{
+  "tileset": "Decoration",
+  "tiles": {
+    "33": {"kind": "overlay", "surface": "autre", "note": "torche ou lanterne accrochée au mur, source de lumière ; animée"},
+    "45": {"kind": "overlay", "surface": "autre", "note": "torche ou lanterne accrochée au mur, source de lumière ; animée"},
+    "105": {"kind": "overlay", "surface": "autre", "note": "torche ou lanterne accrochée au mur, source de lumière ; animée"},
+    "117": {"kind": "overlay", "surface": "autre", "note": "torche ou lanterne accrochée au mur, source de lumière ; animée"}
+  }
+}

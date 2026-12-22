@@ -1,0 +1,163 @@
+{
+  "unity/Assets/RpgEmpire/Content/Audio/Clips/BOW_SHOOT1.wav": [
+    "assets/Audio/SFX/Weapon/BOW_SHOOT1.mp3"
+  ],
+  "unity/Assets/RpgEmpire/Content/Audio/Clips/feu.wav": [
+    "assets/Audio/SFX/Deco/feu.mp3"
+  ],
+  "unity/Assets/RpgEmpire/Content/Audio/Clips/forgeron.wav": [
+    "assets/Audio/SFX/Deco/forgeron.mp3"
+  ],
+  "unity/Assets/RpgEmpire/Content/Audio/Clips/HIT.wav": [
+    "assets/Audio/SFX/Weapon/HIT.mp3"
+  ],
+  "unity/Assets/RpgEmpire/Content/Audio/Clips/introScreen.wav": [
+    "assets/Audio/introScreen.mp3"
+  ],
+  "unity/Assets/RpgEmpire/Content/Audio/Clips/ONE_DODGE.wav": [
+    "assets/Audio/SFX/Weapon/ONE_DODGE.mp3"
+  ],
+  "unity/Assets/RpgEmpire/Content/Audio/Clips/ONE_PARRY.wav": [
+    "assets/Audio/SFX/Weapon/ONE_PARRY.mp3"
+  ],
+  "unity/Assets/RpgEmpire/Content/Audio/Clips/ONE_SLASH1.wav": [
+    "assets/Audio/SFX/Weapon/ONE_SLASH1.mp3"
+  ],
+  "unity/Assets/RpgEmpire/Content/Audio/Clips/ONE_SLASH2.wav": [
+    "assets/Audio/SFX/Weapon/ONE_SLASH2.mp3"
+  ],
+  "unity/Assets/RpgEmpire/Content/Audio/Clips/POL_SLASH1.wav": [
+    "assets/Audio/SFX/Weapon/POL_SLASH1.mp3"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/player.png": [
+    "assets/Player/Character_Base/char_a_p1/1out/char_a_p1_1out_pfpn_v05.png",
+    "assets/Player/Character_Base/char_a_p1/4har/char_a_p1_4har_bob1_v11.png",
+    "assets/Player/Character_Base/char_a_p1/char_a_p1_0bas_humn_v00.png",
+    "assets/Player/Combat_Bow/char_a_pBOW3/1out/char_a_pBOW3_1out_pfpn_v05.png",
+    "assets/Player/Combat_Bow/char_a_pBOW3/4har/char_a_pBOW3_4har_bob1_v11.png",
+    "assets/Player/Combat_Bow/char_a_pBOW3/6tla/char_a_pBOW3_6tla_bo02_v01.png",
+    "assets/Player/Combat_Bow/char_a_pBOW3/7tlb/char_a_pBOW3_7tlb_qv01_v01.png",
+    "assets/Player/Combat_Bow/char_a_pBOW3/char_a_pBOW3_0bas_humn_v00.png",
+    "assets/Player/Combat_One/char_a_pONE1/1out/char_a_pONE1_1out_pfpn_v05.png",
+    "assets/Player/Combat_One/char_a_pONE1/4har/char_a_pONE1_4har_bob1_v11.png",
+    "assets/Player/Combat_One/char_a_pONE1/6tla/char_a_pONE1_6tla_sw01_v01.png",
+    "assets/Player/Combat_One/char_a_pONE1/7tlb/char_a_pONE1_7tlb_sh01_v01.png",
+    "assets/Player/Combat_One/char_a_pONE1/char_a_pONE1_0bas_humn_v00.png",
+    "assets/Player/Combat_One/char_a_pONE3/1out/char_a_pONE3_1out_pfpn_v05.png",
+    "assets/Player/Combat_One/char_a_pONE3/4har/char_a_pONE3_4har_bob1_v11.png",
+    "assets/Player/Combat_One/char_a_pONE3/6tla/char_a_pONE3_6tla_sw01_v01.png",
+    "assets/Player/Combat_One/char_a_pONE3/7tlb/char_a_pONE3_7tlb_sh01_v01.png",
+    "assets/Player/Combat_One/char_a_pONE3/char_a_pONE3_0bas_humn_v00.png",
+    "assets/Player/Combat_Pol/char_a_pPOL3/1out/char_a_pPOL3_1out_pfpn_v05.png",
+    "assets/Player/Combat_Pol/char_a_pPOL3/4har/char_a_pPOL3_4har_bob1_v11.png",
+    "assets/Player/Combat_Pol/char_a_pPOL3/6tla/char_a_pPOL3_6tla_hb01_v01.png",
+    "assets/Player/Combat_Pol/char_a_pPOL3/char_a_pPOL3_0bas_humn_v00.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/goblin.png": [
+    "assets/mobs/orc1/orc1_attack_full.png",
+    "assets/mobs/orc1/orc1_death_full.png",
+    "assets/mobs/orc1/orc1_hurt_full.png",
+    "assets/mobs/orc1/orc1_idle_full.png",
+    "assets/mobs/orc1/orc1_run_full.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/ogre.png": [
+    "assets/mobs/orc2/orc2_attack_full.png",
+    "assets/mobs/orc2/orc2_death_full.png",
+    "assets/mobs/orc2/orc2_hurt_full.png",
+    "assets/mobs/orc2/orc2_idle_full.png",
+    "assets/mobs/orc2/orc2_run_full.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/orc.png": [
+    "assets/mobs/orc3/orc3_attack_full.png",
+    "assets/mobs/orc3/orc3_death_full.png",
+    "assets/mobs/orc3/orc3_hurt_full.png",
+    "assets/mobs/orc3/orc3_idle_full.png",
+    "assets/mobs/orc3/orc3_run_full.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/lucas.png": [
+    "assets/mobs/lucas/lucas.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/rabbit.png": [
+    "assets/mobs/rabbit/Rabbit_Brown_Idle.png",
+    "assets/mobs/rabbit/Rabbit_Brown_Move.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/rabbit-horned.png": [
+    "assets/mobs/rabbit-horned/Rabbit_Horned_Idle.png",
+    "assets/mobs/rabbit-horned/Rabbit_Horned_Move.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/duc-michel.png": [
+    "assets/PNJ/michel.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/jean-benoit.png": [
+    "assets/PNJ/jean-benoit.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/damien.png": [
+    "assets/PNJ/damien.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/morgane.png": [
+    "assets/PNJ/morgane.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/fostine.png": [
+    "assets/PNJ/fostine.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/pierre.png": [
+    "assets/PNJ/PNJ01.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/marie.png": [
+    "assets/PNJ/PNJ06.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/jean.png": [
+    "assets/PNJ/PNJ15.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/luc.png": [
+    "assets/PNJ/PNJ10.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/paul.png": [
+    "assets/PNJ/PNJ04.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/claude.png": [
+    "assets/PNJ/PNJ02.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/gaspard.png": [
+    "assets/PNJ/PNJ13.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/arrow.png": [
+    "assets/Player/Combat_Bow/weapon_sprites/aro_comn_v01.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/healing-herb.png": [
+    "assets/Spritesheets/Fantasy_Outside_C.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/exclamation.png": [
+    "assets/exclamation.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/key-f.png": [
+    "assets/Images/F_Key.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/health-bar.png": [
+    "assets/UI/enemy_health.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/Sprites/Characters/Textures/health-bar-fill.png": [
+    "assets/UI/enemy_health_bar.png"
+  ],
+  "unity/Assets/RpgEmpire/Content/UI/Menus/intro.mp4": [
+    "assets/Anim/RPG_Empire_launching_animation/"
+  ],
+  "unity/Assets/RpgEmpire/Data/tiles/emissif/emissif.png": [
+    "assets/Spritesheets/A1_Liquids_And_Misc.png",
+    "assets/Spritesheets/Decoration.png",
+    "assets/Spritesheets/Fantasy_Outside_B.png",
+    "assets/Spritesheets/Fantasy_Roofs.png",
+    "assets/Spritesheets/Glowing_Tree.png",
+    "assets/Spritesheets/Lamp.png",
+    "assets/Spritesheets/Roof_Windows.png",
+    "assets/Spritesheets/Smith.png"
+  ],
+  "docs/images/port-jour.jpg": [
+    "assets/rpg-map.tmx",
+    "assets/Spritesheets/"
+  ],
+  "docs/images/port-nuit.jpg": [
+    "assets/rpg-map.tmx",
+    "assets/Spritesheets/"
+  ]
+}

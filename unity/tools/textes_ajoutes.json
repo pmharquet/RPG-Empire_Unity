@@ -1,0 +1,101 @@
+{
+  "BUG-02": [
+    "Prête à rendre",
+    "{quest.Title} (à rendre)",
+    "APPUYEZ SUR {Confirm} POUR RENDRE"
+  ],
+  "CHOIX-01": [
+    " ({label})",
+    " [{Accept} = Oui / {Refuse|Back} = Non]",
+    "Clic G",
+    "Clic D",
+    "Échap",
+    "Espace",
+    "Entrée",
+    "Maj",
+    "Ret. arr.",
+    "Page préc.",
+    "Page suiv."
+  ],
+  "CHOIX-05": [
+    "Sauvegarder et quitter",
+    "Quitter sans sauvegarder",
+    "Annuler",
+    "Retourner au menu ? Ce qui n'est pas sauvegardé sera perdu.",
+    "Quitter le jeu ? Ce qui n'est pas sauvegardé sera perdu."
+  ],
+  "CHOIX-08": [
+    "Options",
+    "OPTIONS",
+    "Retour au menu",
+    "Volume général",
+    "Effets",
+    "Ambiance",
+    "{get(settings)} %",
+    "Jour permanent",
+    "Texte progressif",
+    "Oui",
+    "Non",
+    "Affichage",
+    "Plein écran",
+    "Fenêtré",
+    "<",
+    ">",
+    "Retour",
+    "Réglages non enregistrés : ils seront perdus en quittant le jeu. Retour pour fermer quand même."
+  ],
+  "CHOIX-09": [
+    "Joueur",
+    "Entrez un nom pour commencer"
+  ],
+  "CHOIX-12": [
+    "SD gauche",
+    "SD haut",
+    "SD droite",
+    "Carré",
+    "Croix",
+    "Rond",
+    "Affichage",
+    "+"
+  ],
+  "CHOIX-13": [
+    "Passer ({Use|Confirm})"
+  ],
+  "CHOIX-15": [
+    "Quête acceptée",
+    "Quête prête à rendre",
+    "Quête rendue",
+    "+{_quantity} {Name}"
+  ],
+  "CHOIX-16": [
+    "{amount} pièce",
+    "{amount} pièces",
+    "Dégâts de base",
+    "+{effect.Amount} dégâts",
+    "Rend {effect.Amount} PV",
+    "Bloque {effect.Amount} % des dégâts de face",
+    "-{effect.Amount} % de dégâts subis",
+    "Pas assez de pièces.",
+    "Pas assez de pièces : il en manque {missing}.",
+    "Cet objet ne se vend pas.",
+    "Cet objet n'est plus dans l'inventaire.",
+    "Cet objet ne s'utilise pas ici.",
+    "Les PV sont déjà au maximum.",
+    "Objet équipé : il faut d'abord le retirer.",
+    "Action impossible."
+  ],
+  "CHOIX-54": [
+    "Sauvegarde abîmée ou absente : une copie plus ancienne a été chargée.",
+    "Continuer",
+    "Réessayer",
+    "Charger la copie de secours",
+    "Annuler",
+    "La sauvegarde ne peut pas être lue : un autre programme l'utilise, ou son accès est refusé.",
+    "La sauvegarde vient d'une version plus récente du jeu.",
+    "La sauvegarde est abîmée, et aucune copie de secours ne peut être lue.",
+    "La copie de secours est plus ancienne. Si vous la chargez, votre deuxième sauvegarde effacera la partie la plus récente.",
+    "La copie de secours est plus ancienne. La partie la plus récente restera gardée à part.",
+    "Toujours impossible",
+    "La copie de secours ne peut pas être lue non plus"
+  ]
+}

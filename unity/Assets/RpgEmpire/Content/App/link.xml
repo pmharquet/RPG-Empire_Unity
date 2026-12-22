@@ -1,0 +1,6 @@
+<!-- Types instanciés ou parcourus par réflexion (Newtonsoft.Json) : le code managé inutilisé
+     est retiré au build, et ces usages lui sont invisibles. -->
+<linker>
+  <assembly fullname="RpgEmpire.Domain" preserve="all" ignoreIfMissing="1" />
+  <assembly fullname="RpgEmpire.Runtime" preserve="all" ignoreIfMissing="1" />
+</linker>

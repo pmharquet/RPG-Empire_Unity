@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../Menus/Menus.uss" />
+    <Style src="Options.uss" />
+    <ui:VisualElement class="rpg-menu rpg-menu--opaque">
+        <ui:Label text="OPTIONS" class="rpg-title rpg-menu__title" />
+        <ui:VisualElement name="options-rows" class="rpg-list--menu rpg-menu__rows rpg-options__rows" />
+        <ui:Label name="options-message" class="rpg-menu__message rpg-options__message" />
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,132 @@
+/* Inventaire et boutique : cadre 700x400 du jeu Java. Places comptées depuis l'intérieur de la bordure. */
+
+.rpg-catalog {
+    border-width: 3px;
+}
+
+/* Deux classes : la taille commune des cadres en a deux aussi. */
+.rpg-catalog .rpg-catalog__title {
+    top: 9.375px;
+    font-size: var(--rpg-size-window-title);
+}
+
+/* Le solde, l'effet et le refus n'existent pas dans le jeu Java : ils occupent des places qu'il laisse vides. */
+.rpg-catalog__coins {
+    position: absolute;
+    top: 15px;
+    right: 28px;
+}
+
+/* Les traits rejoignent la bordure et se confondent avec elle. */
+
+.rpg-catalog__header-line,
+.rpg-catalog__tabs-top {
+    left: -3px;
+    right: -3px;
+    height: 3px;
+}
+
+.rpg-catalog__items-line,
+.rpg-catalog__detail-line {
+    bottom: -3px;
+    width: 3px;
+}
+
+.rpg-catalog__items-line {
+    left: 225.32px;
+}
+
+.rpg-catalog__detail-line {
+    left: 575.05px;
+}
+
+.rpg-catalog__categories,
+.rpg-catalog__items,
+.rpg-catalog__detail {
+    position: absolute;
+}
+
+.rpg-catalog__categories {
+    left: 25.48px;
+    width: 196px;
+}
+
+.rpg-catalog__items {
+    left: 257.8px;
+    width: 314px;
+}
+
+.rpg-catalog__detail {
+    left: 605.52px;
+    right: 0;
+}
+
+/* Une ligne par objet : un nom trop long est coupé, sinon il passerait sur le détail. */
+.rpg-catalog__items .rpg-list__label {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.rpg-catalog__line {
+    margin-bottom: 15px;
+}
+
+.rpg-catalog--inventory .rpg-catalog__header-line {
+    top: 66px;
+}
+
+.rpg-catalog--inventory .rpg-catalog__items-line,
+.rpg-catalog--inventory .rpg-catalog__detail-line {
+    top: 69px;
+}
+
+.rpg-catalog--inventory .rpg-catalog__categories,
+.rpg-catalog--inventory .rpg-catalog__items,
+.rpg-catalog--inventory .rpg-catalog__detail {
+    top: 80.25px;
+}
+
+/* Boutique : une bande d'onglets de plus. */
+
+.rpg-catalog--shop .rpg-catalog__header-line {
+    top: 111px;
+}
+
+.rpg-catalog--shop .rpg-catalog__items-line,
+.rpg-catalog--shop .rpg-catalog__detail-line {
+    top: 114px;
+}
+
+.rpg-catalog--shop .rpg-catalog__categories,
+.rpg-catalog--shop .rpg-catalog__items,
+.rpg-catalog--shop .rpg-catalog__detail {
+    top: 125.25px;
+}
+
+.rpg-catalog__tabs-top {
+    top: 66px;
+}
+
+.rpg-catalog__tabs-middle {
+    left: 520.09px;
+    top: 67.5px;
+    width: 3px;
+    height: 45px;
+}
+
+.rpg-catalog__tab {
+    position: absolute;
+    top: 75.75px;
+    -unity-text-align: upper-center;
+}
+
+.rpg-catalog__tab--buy {
+    left: -3px;
+    width: 526.09px;
+}
+
+.rpg-catalog__tab--sell {
+    left: 521.59px;
+    right: -3px;
+}

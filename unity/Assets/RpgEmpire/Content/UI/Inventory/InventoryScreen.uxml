@@ -1,0 +1,22 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="RpgCatalog.uss" />
+    <ui:VisualElement class="rpg-screen">
+        <ui:VisualElement class="rpg-window rpg-catalog rpg-catalog--inventory">
+            <ui:Label text="Inventaire" class="rpg-window__title rpg-catalog__title" />
+            <ui:Label name="coins" class="rpg-catalog__coins" />
+            <ui:VisualElement picking-mode="Ignore" class="rpg-window__line rpg-catalog__header-line" />
+            <ui:VisualElement picking-mode="Ignore" class="rpg-window__line rpg-catalog__items-line" />
+            <ui:VisualElement picking-mode="Ignore" class="rpg-window__line rpg-catalog__detail-line" />
+            <ui:VisualElement name="categories" class="rpg-list rpg-catalog__categories" />
+            <ui:VisualElement name="items" class="rpg-list rpg-catalog__items" />
+            <ui:VisualElement name="detail" class="rpg-catalog__detail">
+                <ui:Label name="detail-name" enable-rich-text="false" class="rpg-catalog__line" />
+                <ui:Label text="Description :" class="rpg-catalog__line" />
+                <ui:Label name="detail-description" enable-rich-text="false" class="rpg-catalog__line" />
+                <ui:Label name="detail-value" class="rpg-catalog__line" />
+                <ui:Label name="effect" class="rpg-catalog__line" />
+                <ui:Label name="refusal" enable-rich-text="false" class="rpg-catalog__line" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

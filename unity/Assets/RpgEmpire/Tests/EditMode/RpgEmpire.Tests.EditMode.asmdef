@@ -1,0 +1,14 @@
+{
+    "name": "RpgEmpire.Tests.EditMode",
+    "rootNamespace": "RpgEmpire.Tests.EditMode",
+    "references": ["UnityEngine.TestRunner", "UnityEditor.TestRunner", "RpgEmpire.Domain", "RpgEmpire.Tiled", "RpgEmpire.Runtime", "Unity.InputSystem", "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime", "RpgEmpire.Editor", "RpgEmpire.Smoke"],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll", "Newtonsoft.Json.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

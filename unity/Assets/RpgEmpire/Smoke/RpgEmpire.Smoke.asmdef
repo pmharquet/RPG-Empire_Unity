@@ -1,0 +1,14 @@
+{
+    "name": "RpgEmpire.Smoke",
+    "rootNamespace": "RpgEmpire.Smoke",
+    "references": ["RpgEmpire.Domain", "RpgEmpire.Runtime", "Unity.InputSystem", "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

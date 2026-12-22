@@ -1,0 +1,14 @@
+{
+  "tileset": "Diagonal_Walls_Top",
+  "tiles": {
+    "48": {"kind": "wall", "surface": "pierre", "note": "parapet en diagonale"},
+    "50": {"kind": "wall", "surface": "pierre", "note": "parapet en diagonale"},
+    "51": {"kind": "wall", "surface": "pierre", "note": "parapet en diagonale"},
+    "60": {"kind": "top", "surface": "pierre", "note": "dallage bordé d'un parapet en diagonale"},
+    "62": {"kind": "top", "surface": "bois", "note": "chemin de ronde bordé d'un parapet en diagonale"},
+    "63": {"kind": "top", "surface": "bois", "note": "chemin de ronde bordé d'un parapet en diagonale"},
+    "71": {"kind": "top", "surface": "bois", "note": "chemin de ronde bordé d'un parapet en diagonale"},
+    "86": {"kind": "wall", "surface": "pierre", "note": "parapet en diagonale"},
+    "87": {"kind": "wall", "surface": "pierre", "note": "parapet en diagonale"}
+  }
+}

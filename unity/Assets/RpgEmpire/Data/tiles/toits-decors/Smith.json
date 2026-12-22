@@ -1,0 +1,11 @@
+{
+  "tileset": "Smith",
+  "tiles": {
+    "0": {"kind": "roof", "surface": "tuile", "note": "auvent de la forge, cadre en bois"},
+    "1": {"kind": "roof", "surface": "tuile", "note": "auvent de la forge, cadre en bois"},
+    "2": {"kind": "roof", "surface": "tuile", "note": "auvent de la forge, cadre en bois"},
+    "9": {"kind": "roof", "surface": "tuile", "note": "auvent de la forge, cadre en bois"},
+    "10": {"kind": "roof", "surface": "tuile", "note": "auvent de la forge, cadre en bois"},
+    "11": {"kind": "roof", "surface": "tuile", "note": "auvent de la forge, cadre en bois"}
+  }
+}

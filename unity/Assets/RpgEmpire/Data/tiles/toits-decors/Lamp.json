@@ -1,0 +1,11 @@
+{
+  "tileset": "Lamp",
+  "tiles": {
+    "0": {"kind": "prop", "surface": "autre", "note": "lampadaire"},
+    "1": {"kind": "prop", "surface": "autre", "note": "lampadaire"},
+    "12": {"kind": "prop", "surface": "autre", "note": "lampadaire"},
+    "13": {"kind": "prop", "surface": "autre", "note": "lampadaire"},
+    "24": {"kind": "prop", "surface": "autre", "note": "lampadaire"},
+    "25": {"kind": "prop", "surface": "autre", "note": "lampadaire"}
+  }
+}

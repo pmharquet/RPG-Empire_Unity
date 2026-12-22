@@ -1,0 +1,13760 @@
+{
+ "conventions": {
+  "x": "colonne de gauche du motif",
+  "y": "rangée du haut, comptée depuis le haut (TMX)",
+  "ligne": "L de la rangée des pieds, comptée depuis le bas de la carte ; z = ligne - hauteur du sol porteur (terrasse, falaise, rempart), donc z = ligne au niveau 0",
+  "lignePieds": "dy de la rangée des pieds",
+  "piedsPx": "pixels vides sous les pieds dans cette rangée",
+  "miroir": "motif retourné : dx devient largeur - 1 - dx",
+  "batiments": "yToitHaut, yToitBas, yPieds sont des rangs TMX ; accord = colonnes de mur d'accord sur yPieds ; colonnesCachees = pieds sous le toit de devant ; xFaite = abscisse du faîte ; pente = faîte au rang yToitHaut, égout en yToitBas",
+  "tuilesHorsMotif": "tuiles posées seules, moitié d'objet masquée ou lisière de forêt : voir leur kind",
+  "absentes": "cellules du motif non posées ici : cachées par un toit, hors carte ou jamais dessinées ; x ou y peut être négatif, les pieds restent justes"
+ },
+ "poses": {
+  "debout": "tout le motif dans un seul plan vertical, au z de la ligne des pieds",
+  "couche": "allongé dans l'axe z : reste à plat, hauteur faible ; seule la rangée du bas a une face avant",
+  "toit": "vertical, posé sur la pente du toit au point des pieds ; le z vient de la hauteur du toit",
+  "falaise": "le tronc sort de la paroi : au z de la paroi, pas du sol en dessous",
+  "suspendu": "accroché à un mur : au z du mur, les pieds ne touchent pas le sol"
+ },
+ "objets": [
+  {
+   "id": "arbre-geant",
+   "pose": "debout",
+   "largeur": 11,
+   "hauteur": 10,
+   "lignePieds": 9,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 3,
+     "dy": 0,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:978"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 0,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:979"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 0,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:980"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 0,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:981"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 0,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:982"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1016"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 1,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1017"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 1,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1018"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 1,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1019"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 1,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1020"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 1,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1021"
+     ]
+    },
+    {
+     "dx": 8,
+     "dy": 1,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1022"
+     ]
+    },
+    {
+     "dx": 9,
+     "dy": 1,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1023"
+     ]
+    },
+    {
+     "dx": 10,
+     "dy": 1,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1024"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1054"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 2,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1055"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 2,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1056"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 2,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1057"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 2,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1058"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 2,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1059"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 2,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1060"
+     ]
+    },
+    {
+     "dx": 8,
+     "dy": 2,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1061"
+     ]
+    },
+    {
+     "dx": 9,
+     "dy": 2,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1062"
+     ]
+    },
+    {
+     "dx": 10,
+     "dy": 2,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1063"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 3,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1092"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 3,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1093"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 3,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1094"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 3,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1095"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 3,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1096"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 3,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1097"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 3,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1098"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 3,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1099"
+     ]
+    },
+    {
+     "dx": 8,
+     "dy": 3,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1100"
+     ]
+    },
+    {
+     "dx": 9,
+     "dy": 3,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1101"
+     ]
+    },
+    {
+     "dx": 10,
+     "dy": 3,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1102"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 4,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1131"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 4,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1132"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 4,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1133"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 4,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1134"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 4,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1135"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 4,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1136"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 4,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1137"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 4,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1138"
+     ]
+    },
+    {
+     "dx": 8,
+     "dy": 4,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1139"
+     ]
+    },
+    {
+     "dx": 9,
+     "dy": 4,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1140"
+     ]
+    },
+    {
+     "dx": 10,
+     "dy": 4,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1141"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 5,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1171"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 5,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1172"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 5,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1173"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 5,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1174"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 5,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1175"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 5,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1176"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 5,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1177"
+     ]
+    },
+    {
+     "dx": 8,
+     "dy": 5,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1178"
+     ]
+    },
+    {
+     "dx": 9,
+     "dy": 5,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1179"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 6,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1213"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 6,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1214"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 6,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1215"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 6,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1216"
+     ]
+    },
+    {
+     "dx": 8,
+     "dy": 6,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1217"
+     ]
+    },
+    {
+     "dx": 9,
+     "dy": 6,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1218"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 7,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1252"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 7,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1253"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 7,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1254"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 7,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1255"
+     ]
+    },
+    {
+     "dx": 8,
+     "dy": 7,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1256"
+     ]
+    },
+    {
+     "dx": 9,
+     "dy": 7,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1257"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 8,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1293"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 9,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1331"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 9,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1332"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 9,
+     "tuiles": [
+      "Giant_Tree_No_Glowing:1333"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 174,
+     "y": 49,
+     "ligne": 141
+    }
+   ]
+  },
+  {
+   "id": "arbre-lumineux",
+   "pose": "debout",
+   "largeur": 11,
+   "hauteur": 11,
+   "lignePieds": 10,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 4,
+     "dy": 0,
+     "tuiles": [
+      "Glowing_Tree:17"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 0,
+     "tuiles": [
+      "Glowing_Tree:18"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 0,
+     "tuiles": [
+      "Glowing_Tree:19"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 0,
+     "tuiles": [
+      "Glowing_Tree:20"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 1,
+     "tuiles": [
+      "Glowing_Tree:55"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 1,
+     "tuiles": [
+      "Glowing_Tree:56"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 1,
+     "tuiles": [
+      "Glowing_Tree:57"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 1,
+     "tuiles": [
+      "Glowing_Tree:58"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 1,
+     "tuiles": [
+      "Glowing_Tree:59"
+     ]
+    },
+    {
+     "dx": 8,
+     "dy": 1,
+     "tuiles": [
+      "Glowing_Tree:60"
+     ]
+    },
+    {
+     "dx": 9,
+     "dy": 1,
+     "tuiles": [
+      "Glowing_Tree:61"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Glowing_Tree:92"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 2,
+     "tuiles": [
+      "Glowing_Tree:93"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 2,
+     "tuiles": [
+      "Glowing_Tree:94"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 2,
+     "tuiles": [
+      "Glowing_Tree:95"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 2,
+     "tuiles": [
+      "Glowing_Tree:96"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 2,
+     "tuiles": [
+      "Glowing_Tree:97"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 2,
+     "tuiles": [
+      "Glowing_Tree:98"
+     ]
+    },
+    {
+     "dx": 8,
+     "dy": 2,
+     "tuiles": [
+      "Glowing_Tree:99"
+     ]
+    },
+    {
+     "dx": 9,
+     "dy": 2,
+     "tuiles": [
+      "Glowing_Tree:100"
+     ]
+    },
+    {
+     "dx": 10,
+     "dy": 2,
+     "tuiles": [
+      "Glowing_Tree:101"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 3,
+     "tuiles": [
+      "Glowing_Tree:130"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 3,
+     "tuiles": [
+      "Glowing_Tree:131"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 3,
+     "tuiles": [
+      "Glowing_Tree:132"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 3,
+     "tuiles": [
+      "Glowing_Tree:133"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 3,
+     "tuiles": [
+      "Glowing_Tree:134"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 3,
+     "tuiles": [
+      "Glowing_Tree:135"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 3,
+     "tuiles": [
+      "Glowing_Tree:136"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 3,
+     "tuiles": [
+      "Glowing_Tree:137"
+     ]
+    },
+    {
+     "dx": 8,
+     "dy": 3,
+     "tuiles": [
+      "Glowing_Tree:138"
+     ]
+    },
+    {
+     "dx": 9,
+     "dy": 3,
+     "tuiles": [
+      "Glowing_Tree:139"
+     ]
+    },
+    {
+     "dx": 10,
+     "dy": 3,
+     "tuiles": [
+      "Glowing_Tree:140"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 4,
+     "tuiles": [
+      "Glowing_Tree:169"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 4,
+     "tuiles": [
+      "Glowing_Tree:170"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 4,
+     "tuiles": [
+      "Glowing_Tree:171"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 4,
+     "tuiles": [
+      "Glowing_Tree:172"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 4,
+     "tuiles": [
+      "Glowing_Tree:173"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 4,
+     "tuiles": [
+      "Glowing_Tree:174"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 4,
+     "tuiles": [
+      "Glowing_Tree:175"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 4,
+     "tuiles": [
+      "Glowing_Tree:176"
+     ]
+    },
+    {
+     "dx": 8,
+     "dy": 4,
+     "tuiles": [
+      "Glowing_Tree:177"
+     ]
+    },
+    {
+     "dx": 9,
+     "dy": 4,
+     "tuiles": [
+      "Glowing_Tree:178"
+     ]
+    },
+    {
+     "dx": 10,
+     "dy": 4,
+     "tuiles": [
+      "Glowing_Tree:179"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 5,
+     "tuiles": [
+      "Glowing_Tree:208"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 5,
+     "tuiles": [
+      "Glowing_Tree:209"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 5,
+     "tuiles": [
+      "Glowing_Tree:210"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 5,
+     "tuiles": [
+      "Glowing_Tree:211"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 5,
+     "tuiles": [
+      "Glowing_Tree:212"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 5,
+     "tuiles": [
+      "Glowing_Tree:213"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 5,
+     "tuiles": [
+      "Glowing_Tree:214"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 5,
+     "tuiles": [
+      "Glowing_Tree:215"
+     ]
+    },
+    {
+     "dx": 8,
+     "dy": 5,
+     "tuiles": [
+      "Glowing_Tree:216"
+     ]
+    },
+    {
+     "dx": 9,
+     "dy": 5,
+     "tuiles": [
+      "Glowing_Tree:217"
+     ]
+    },
+    {
+     "dx": 10,
+     "dy": 5,
+     "tuiles": [
+      "Glowing_Tree:218"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 6,
+     "tuiles": [
+      "Glowing_Tree:247"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 6,
+     "tuiles": [
+      "Glowing_Tree:248"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 6,
+     "tuiles": [
+      "Glowing_Tree:249"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 6,
+     "tuiles": [
+      "Glowing_Tree:250"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 6,
+     "tuiles": [
+      "Glowing_Tree:251"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 6,
+     "tuiles": [
+      "Glowing_Tree:252"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 6,
+     "tuiles": [
+      "Glowing_Tree:253"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 6,
+     "tuiles": [
+      "Glowing_Tree:254"
+     ]
+    },
+    {
+     "dx": 8,
+     "dy": 6,
+     "tuiles": [
+      "Glowing_Tree:255"
+     ]
+    },
+    {
+     "dx": 9,
+     "dy": 6,
+     "tuiles": [
+      "Glowing_Tree:256"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 7,
+     "tuiles": [
+      "Glowing_Tree:290"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 7,
+     "tuiles": [
+      "Glowing_Tree:291"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 7,
+     "tuiles": [
+      "Glowing_Tree:292"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 7,
+     "tuiles": [
+      "Glowing_Tree:293"
+     ]
+    },
+    {
+     "dx": 8,
+     "dy": 7,
+     "tuiles": [
+      "Glowing_Tree:294"
+     ]
+    },
+    {
+     "dx": 9,
+     "dy": 7,
+     "tuiles": [
+      "Glowing_Tree:295"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 8,
+     "tuiles": [
+      "Glowing_Tree:329"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 8,
+     "tuiles": [
+      "Glowing_Tree:330"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 8,
+     "tuiles": [
+      "Glowing_Tree:331"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 8,
+     "tuiles": [
+      "Glowing_Tree:332"
+     ]
+    },
+    {
+     "dx": 8,
+     "dy": 8,
+     "tuiles": [
+      "Glowing_Tree:333"
+     ]
+    },
+    {
+     "dx": 9,
+     "dy": 8,
+     "tuiles": [
+      "Glowing_Tree:334"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 9,
+     "tuiles": [
+      "Glowing_Tree:370"
+     ]
+    },
+    {
+     "dx": 5,
+     "dy": 10,
+     "tuiles": [
+      "Glowing_Tree:408"
+     ]
+    },
+    {
+     "dx": 6,
+     "dy": 10,
+     "tuiles": [
+      "Glowing_Tree:409"
+     ]
+    },
+    {
+     "dx": 7,
+     "dy": 10,
+     "tuiles": [
+      "Glowing_Tree:410"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 181,
+     "y": 2,
+     "ligne": 187
+    }
+   ]
+  },
+  {
+   "id": "arbre-falaise-bas",
+   "pose": "falaise",
+   "largeur": 4,
+   "hauteur": 4,
+   "lignePieds": 3,
+   "piedsPx": 1,
+   "tuiles": [
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Big_Trees:1"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Big_Trees:2"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Big_Trees:13"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Big_Trees:14"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 1,
+     "tuiles": [
+      "Big_Trees:15"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Big_Trees:25"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 2,
+     "tuiles": [
+      "Big_Trees:26"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 2,
+     "tuiles": [
+      "Big_Trees:27"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 3,
+     "tuiles": [
+      "Big_Trees:36"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 3,
+     "tuiles": [
+      "Big_Trees:37"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 3,
+     "tuiles": [
+      "Big_Trees:38"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 3,
+     "tuiles": [
+      "Big_Trees:39"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 32,
+     "y": 69,
+     "ligne": 127
+    },
+    {
+     "x": 82,
+     "y": 81,
+     "ligne": 115
+    }
+   ]
+  },
+  {
+   "id": "arbre-falaise-haut",
+   "pose": "falaise",
+   "largeur": 4,
+   "hauteur": 3,
+   "lignePieds": 2,
+   "piedsPx": 1,
+   "tuiles": [
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Big_Trees:5"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Big_Trees:6"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 0,
+     "tuiles": [
+      "Big_Trees:7"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Big_Trees:17"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Big_Trees:18"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 1,
+     "tuiles": [
+      "Big_Trees:19"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Big_Trees:28"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Big_Trees:29"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 2,
+     "tuiles": [
+      "Big_Trees:30"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 51,
+     "y": 58,
+     "ligne": 139
+    },
+    {
+     "x": 59,
+     "y": 78,
+     "ligne": 119
+    }
+   ]
+  },
+  {
+   "id": "chene-rond",
+   "pose": "debout",
+   "largeur": 5,
+   "hauteur": 7,
+   "lignePieds": 6,
+   "piedsPx": 11,
+   "tuiles": [
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:130"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:131"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:144"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:145"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:146"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:147"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:148"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:160"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:161"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:162"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:163"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:164"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D:176"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D:177"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D:178"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D:179"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D:180"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D:67"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D:68"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D:69"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D:70"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D:71"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 5,
+     "tuiles": [
+      "Fantasy_Outside_D:85"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 6,
+     "tuiles": [
+      "Fantasy_Outside_D:101",
+      "Fantasy_Roofs:114",
+      "Fantasy_Roofs:130"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 88,
+     "y": 65,
+     "ligne": 128
+    },
+    {
+     "x": 127,
+     "y": 67,
+     "ligne": 126
+    },
+    {
+     "x": 149,
+     "y": 71,
+     "ligne": 122
+    },
+    {
+     "x": 99,
+     "y": 72,
+     "ligne": 121
+    },
+    {
+     "x": 145,
+     "y": 78,
+     "ligne": 115
+    },
+    {
+     "x": 122,
+     "y": 79,
+     "ligne": 114
+    },
+    {
+     "x": 77,
+     "y": 82,
+     "ligne": 111
+    },
+    {
+     "x": 39,
+     "y": 86,
+     "ligne": 107
+    },
+    {
+     "x": 97,
+     "y": 93,
+     "ligne": 100
+    },
+    {
+     "x": 130,
+     "y": 95,
+     "ligne": 98
+    },
+    {
+     "x": 150,
+     "y": 100,
+     "ligne": 93
+    },
+    {
+     "x": 80,
+     "y": 101,
+     "ligne": 92
+    },
+    {
+     "x": 40,
+     "y": 105,
+     "ligne": 88
+    }
+   ]
+  },
+  {
+   "id": "chene-large",
+   "pose": "debout",
+   "largeur": 5,
+   "hauteur": 5,
+   "lignePieds": 4,
+   "piedsPx": 11,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:35"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:36"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:37"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:38"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:39"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:51"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:52"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:53"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:54"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:55"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:67"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:68"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:69"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:70"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:71"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D:85"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D:101",
+      "Fantasy_Roofs:114",
+      "Fantasy_Roofs:130"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 76,
+     "y": 61,
+     "ligne": 134
+    },
+    {
+     "x": 126,
+     "y": 61,
+     "ligne": 134
+    },
+    {
+     "x": 92,
+     "y": 62,
+     "ligne": 133
+    },
+    {
+     "x": 146,
+     "y": 63,
+     "ligne": 132
+    },
+    {
+     "x": 115,
+     "y": 64,
+     "ligne": 131
+    },
+    {
+     "x": 105,
+     "y": 65,
+     "ligne": 130
+    },
+    {
+     "x": 159,
+     "y": 65,
+     "ligne": 130
+    },
+    {
+     "x": 137,
+     "y": 66,
+     "ligne": 129
+    },
+    {
+     "x": 117,
+     "y": 70,
+     "ligne": 125
+    },
+    {
+     "x": 137,
+     "y": 76,
+     "ligne": 119
+    },
+    {
+     "x": 111,
+     "y": 81,
+     "ligne": 114
+    },
+    {
+     "x": 102,
+     "y": 83,
+     "ligne": 112
+    },
+    {
+     "x": 155,
+     "y": 85,
+     "ligne": 110
+    },
+    {
+     "x": 134,
+     "y": 86,
+     "ligne": 109
+    },
+    {
+     "x": 65,
+     "y": 88,
+     "ligne": 107
+    },
+    {
+     "x": 52,
+     "y": 90,
+     "ligne": 105
+    },
+    {
+     "x": 104,
+     "y": 91,
+     "ligne": 104
+    },
+    {
+     "x": 78,
+     "y": 93,
+     "ligne": 102
+    },
+    {
+     "x": 119,
+     "y": 93,
+     "ligne": 102
+    },
+    {
+     "x": 137,
+     "y": 96,
+     "ligne": 99
+    },
+    {
+     "x": 66,
+     "y": 99,
+     "ligne": 96
+    },
+    {
+     "x": 31,
+     "y": 100,
+     "ligne": 95
+    },
+    {
+     "x": 129,
+     "y": 105,
+     "ligne": 90
+    },
+    {
+     "x": 49,
+     "y": 108,
+     "ligne": 87
+    },
+    {
+     "x": 24,
+     "y": 129,
+     "ligne": 66
+    }
+   ]
+  },
+  {
+   "id": "petit-chene",
+   "pose": "debout",
+   "largeur": 4,
+   "hauteur": 5,
+   "lignePieds": 4,
+   "piedsPx": 27,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:0"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:1"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:2"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:3"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:16"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:17"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:18"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:19"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:32"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:33"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:34"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D:49"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D:65"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 75,
+     "y": 105,
+     "ligne": 90
+    }
+   ]
+  },
+  {
+   "id": "sapin",
+   "pose": "debout",
+   "largeur": 3,
+   "hauteur": 6,
+   "lignePieds": 5,
+   "piedsPx": 27,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:165"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:166"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:167"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:181"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:182"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:183"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:197"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:198"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D:199"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D:213"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D:214"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D:215"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D:229"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D:230"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D:231"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 5,
+     "tuiles": [
+      "Fantasy_Outside_D:246"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 131,
+     "y": 61,
+     "ligne": 133
+    },
+    {
+     "x": 83,
+     "y": 62,
+     "ligne": 132
+    },
+    {
+     "x": 154,
+     "y": 63,
+     "ligne": 131
+    },
+    {
+     "x": 71,
+     "y": 64,
+     "ligne": 130
+    },
+    {
+     "x": 113,
+     "y": 64,
+     "ligne": 130
+    },
+    {
+     "x": 96,
+     "y": 65,
+     "ligne": 129
+    },
+    {
+     "x": 124,
+     "y": 65,
+     "ligne": 129
+    },
+    {
+     "x": 142,
+     "y": 68,
+     "ligne": 126
+    },
+    {
+     "x": 103,
+     "y": 69,
+     "ligne": 125
+    },
+    {
+     "x": 83,
+     "y": 71,
+     "ligne": 123
+    },
+    {
+     "x": 134,
+     "y": 73,
+     "ligne": 121
+    },
+    {
+     "x": 110,
+     "y": 74,
+     "ligne": 120
+    },
+    {
+     "x": 92,
+     "y": 77,
+     "ligne": 117
+    },
+    {
+     "x": 154,
+     "y": 77,
+     "ligne": 117
+    },
+    {
+     "x": 126,
+     "y": 78,
+     "ligne": 116
+    },
+    {
+     "x": 98,
+     "y": 79,
+     "ligne": 115
+    },
+    {
+     "x": 116,
+     "y": 81,
+     "ligne": 113
+    },
+    {
+     "x": 142,
+     "y": 83,
+     "ligne": 111
+    },
+    {
+     "x": 72,
+     "y": 84,
+     "ligne": 110
+    },
+    {
+     "x": 108,
+     "y": 85,
+     "ligne": 109
+    },
+    {
+     "x": 46,
+     "y": 86,
+     "ligne": 108
+    },
+    {
+     "x": 32,
+     "y": 87,
+     "ligne": 107
+    },
+    {
+     "x": 61,
+     "y": 88,
+     "ligne": 106
+    },
+    {
+     "x": 84,
+     "y": 89,
+     "ligne": 105
+    },
+    {
+     "x": 128,
+     "y": 90,
+     "ligne": 104
+    },
+    {
+     "x": 95,
+     "y": 91,
+     "ligne": 103
+    },
+    {
+     "x": 153,
+     "y": 91,
+     "ligne": 103
+    },
+    {
+     "x": 102,
+     "y": 94,
+     "ligne": 100
+    },
+    {
+     "x": 140,
+     "y": 94,
+     "ligne": 100
+    },
+    {
+     "x": 39,
+     "y": 95,
+     "ligne": 99
+    },
+    {
+     "x": 74,
+     "y": 98,
+     "ligne": 96
+    },
+    {
+     "x": 154,
+     "y": 99,
+     "ligne": 95
+    },
+    {
+     "x": 60,
+     "y": 100,
+     "ligne": 94
+    },
+    {
+     "x": 48,
+     "y": 101,
+     "ligne": 93
+    },
+    {
+     "x": 133,
+     "y": 101,
+     "ligne": 93
+    },
+    {
+     "x": 144,
+     "y": 104,
+     "ligne": 90
+    },
+    {
+     "x": 29,
+     "y": 106,
+     "ligne": 88
+    },
+    {
+     "x": 46,
+     "y": 112,
+     "ligne": 82
+    }
+   ]
+  },
+  {
+   "id": "gros-buisson",
+   "pose": "debout",
+   "largeur": 3,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 7,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:5"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:6"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:7"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:21"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:22"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:23"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 68,
+     "y": 133,
+     "ligne": 65
+    },
+    {
+     "x": 86,
+     "y": 137,
+     "ligne": 61
+    },
+    {
+     "x": 60,
+     "y": 142,
+     "ligne": 56
+    },
+    {
+     "x": 117,
+     "y": 148,
+     "ligne": 50
+    },
+    {
+     "x": 71,
+     "y": 158,
+     "ligne": 40
+    },
+    {
+     "x": 85,
+     "y": 167,
+     "ligne": 31
+    },
+    {
+     "x": 56,
+     "y": 181,
+     "ligne": 17
+    },
+    {
+     "x": 81,
+     "y": 185,
+     "ligne": 13
+    },
+    {
+     "x": 91,
+     "y": 185,
+     "ligne": 13
+    }
+   ]
+  },
+  {
+   "id": "arbuste",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 14,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:87"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:103"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 143,
+     "y": 106,
+     "ligne": 92
+    },
+    {
+     "x": 79,
+     "y": 107,
+     "ligne": 91
+    },
+    {
+     "x": 133,
+     "y": 108,
+     "ligne": 90
+    },
+    {
+     "x": 83,
+     "y": 109,
+     "ligne": 89
+    },
+    {
+     "x": 153,
+     "y": 110,
+     "ligne": 88
+    },
+    {
+     "x": 158,
+     "y": 110,
+     "ligne": 88
+    },
+    {
+     "x": 72,
+     "y": 111,
+     "ligne": 87
+    },
+    {
+     "x": 77,
+     "y": 112,
+     "ligne": 86
+    },
+    {
+     "x": 81,
+     "y": 112,
+     "ligne": 86
+    },
+    {
+     "x": 136,
+     "y": 112,
+     "ligne": 86
+    },
+    {
+     "x": 142,
+     "y": 112,
+     "ligne": 86
+    },
+    {
+     "x": 86,
+     "y": 113,
+     "ligne": 85
+    },
+    {
+     "x": 150,
+     "y": 114,
+     "ligne": 84
+    },
+    {
+     "x": 62,
+     "y": 115,
+     "ligne": 83
+    },
+    {
+     "x": 68,
+     "y": 115,
+     "ligne": 83
+    },
+    {
+     "x": 89,
+     "y": 115,
+     "ligne": 83
+    },
+    {
+     "x": 128,
+     "y": 115,
+     "ligne": 83
+    },
+    {
+     "x": 156,
+     "y": 115,
+     "ligne": 83
+    },
+    {
+     "x": 74,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 82,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 138,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 54,
+     "y": 117,
+     "ligne": 81
+    },
+    {
+     "x": 145,
+     "y": 117,
+     "ligne": 81
+    },
+    {
+     "x": 91,
+     "y": 118,
+     "ligne": 80
+    },
+    {
+     "x": 124,
+     "y": 118,
+     "ligne": 80
+    },
+    {
+     "x": 97,
+     "y": 119,
+     "ligne": 79
+    },
+    {
+     "x": 133,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 141,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 58,
+     "y": 121,
+     "ligne": 77
+    },
+    {
+     "x": 151,
+     "y": 121,
+     "ligne": 77
+    },
+    {
+     "x": 164,
+     "y": 121,
+     "ligne": 77
+    },
+    {
+     "x": 49,
+     "y": 123,
+     "ligne": 75
+    },
+    {
+     "x": 52,
+     "y": 123,
+     "ligne": 75
+    },
+    {
+     "x": 141,
+     "y": 124,
+     "ligne": 74
+    },
+    {
+     "x": 130,
+     "y": 125,
+     "ligne": 73
+    },
+    {
+     "x": 158,
+     "y": 125,
+     "ligne": 73
+    },
+    {
+     "x": 153,
+     "y": 126,
+     "ligne": 72
+    },
+    {
+     "x": 166,
+     "y": 126,
+     "ligne": 72
+    },
+    {
+     "x": 51,
+     "y": 128,
+     "ligne": 70
+    },
+    {
+     "x": 140,
+     "y": 128,
+     "ligne": 70
+    },
+    {
+     "x": 54,
+     "y": 129,
+     "ligne": 69
+    },
+    {
+     "x": 103,
+     "y": 129,
+     "ligne": 69
+    },
+    {
+     "x": 129,
+     "y": 129,
+     "ligne": 69
+    },
+    {
+     "x": 145,
+     "y": 129,
+     "ligne": 69
+    },
+    {
+     "x": 61,
+     "y": 130,
+     "ligne": 68
+    },
+    {
+     "x": 45,
+     "y": 131,
+     "ligne": 67
+    },
+    {
+     "x": 63,
+     "y": 132,
+     "ligne": 66
+    },
+    {
+     "x": 141,
+     "y": 133,
+     "ligne": 65
+    },
+    {
+     "x": 145,
+     "y": 133,
+     "ligne": 65
+    },
+    {
+     "x": 158,
+     "y": 133,
+     "ligne": 65
+    },
+    {
+     "x": 79,
+     "y": 134,
+     "ligne": 64
+    },
+    {
+     "x": 136,
+     "y": 134,
+     "ligne": 64
+    },
+    {
+     "x": 149,
+     "y": 135,
+     "ligne": 63
+    },
+    {
+     "x": 154,
+     "y": 135,
+     "ligne": 63
+    },
+    {
+     "x": 48,
+     "y": 136,
+     "ligne": 62
+    },
+    {
+     "x": 129,
+     "y": 136,
+     "ligne": 62
+    },
+    {
+     "x": 95,
+     "y": 137,
+     "ligne": 61
+    },
+    {
+     "x": 110,
+     "y": 138,
+     "ligne": 60
+    },
+    {
+     "x": 45,
+     "y": 139,
+     "ligne": 59
+    },
+    {
+     "x": 140,
+     "y": 140,
+     "ligne": 58
+    },
+    {
+     "x": 49,
+     "y": 142,
+     "ligne": 56
+    },
+    {
+     "x": 136,
+     "y": 142,
+     "ligne": 56
+    },
+    {
+     "x": 165,
+     "y": 142,
+     "ligne": 56
+    },
+    {
+     "x": 63,
+     "y": 143,
+     "ligne": 55
+    },
+    {
+     "x": 64,
+     "y": 144,
+     "ligne": 54
+    },
+    {
+     "x": 78,
+     "y": 144,
+     "ligne": 54
+    },
+    {
+     "x": 149,
+     "y": 144,
+     "ligne": 54
+    },
+    {
+     "x": 44,
+     "y": 145,
+     "ligne": 53
+    },
+    {
+     "x": 56,
+     "y": 145,
+     "ligne": 53
+    },
+    {
+     "x": 132,
+     "y": 145,
+     "ligne": 53
+    },
+    {
+     "x": 136,
+     "y": 146,
+     "ligne": 52
+    },
+    {
+     "x": 179,
+     "y": 146,
+     "ligne": 52
+    },
+    {
+     "x": 162,
+     "y": 150,
+     "ligne": 48
+    },
+    {
+     "x": 62,
+     "y": 151,
+     "ligne": 47
+    },
+    {
+     "x": 138,
+     "y": 151,
+     "ligne": 47
+    },
+    {
+     "x": 143,
+     "y": 151,
+     "ligne": 47
+    },
+    {
+     "x": 153,
+     "y": 151,
+     "ligne": 47
+    },
+    {
+     "x": 61,
+     "y": 156,
+     "ligne": 42
+    },
+    {
+     "x": 100,
+     "y": 156,
+     "ligne": 42
+    },
+    {
+     "x": 165,
+     "y": 156,
+     "ligne": 42
+    },
+    {
+     "x": 66,
+     "y": 157,
+     "ligne": 41
+    },
+    {
+     "x": 81,
+     "y": 157,
+     "ligne": 41
+    },
+    {
+     "x": 70,
+     "y": 158,
+     "ligne": 40
+    },
+    {
+     "x": 98,
+     "y": 159,
+     "ligne": 39
+    },
+    {
+     "x": 79,
+     "y": 164,
+     "ligne": 34
+    },
+    {
+     "x": 90,
+     "y": 166,
+     "ligne": 32
+    },
+    {
+     "x": 69,
+     "y": 169,
+     "ligne": 29
+    },
+    {
+     "x": 81,
+     "y": 175,
+     "ligne": 23
+    },
+    {
+     "x": 59,
+     "y": 184,
+     "ligne": 14
+    },
+    {
+     "x": 71,
+     "y": 184,
+     "ligne": 14
+    }
+   ]
+  },
+  {
+   "id": "tronc-couche-z-champignons",
+   "pose": "couche",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:93"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:109"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 74,
+     "y": 111,
+     "ligne": 87
+    },
+    {
+     "x": 54,
+     "y": 126,
+     "ligne": 72
+    },
+    {
+     "x": 122,
+     "y": 127,
+     "ligne": 71
+    },
+    {
+     "x": 116,
+     "y": 154,
+     "ligne": 44
+    },
+    {
+     "x": 129,
+     "y": 154,
+     "ligne": 44
+    },
+    {
+     "x": 105,
+     "y": 181,
+     "ligne": 17
+    }
+   ]
+  },
+  {
+   "id": "chene-rond-rouge",
+   "pose": "debout",
+   "largeur": 5,
+   "hauteur": 7,
+   "lignePieds": 6,
+   "piedsPx": 11,
+   "tuiles": [
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:130"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:131"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:144"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:145"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:146"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:147"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:148"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:160"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:161"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:162"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:163"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:164"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:176"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:177"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:178"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:179"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:180"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:67"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:68"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:69"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:70"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:71"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 5,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:85"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 6,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:101",
+      "Fantasy_Roofs:114",
+      "Fantasy_Roofs:130"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 181,
+     "y": 69,
+     "ligne": 124
+    },
+    {
+     "x": 162,
+     "y": 84,
+     "ligne": 109
+    },
+    {
+     "x": 182,
+     "y": 95,
+     "ligne": 98
+    },
+    {
+     "x": 163,
+     "y": 101,
+     "ligne": 92
+    },
+    {
+     "x": 173,
+     "y": 117,
+     "ligne": 76
+    }
+   ]
+  },
+  {
+   "id": "chene-large-rouge",
+   "pose": "debout",
+   "largeur": 5,
+   "hauteur": 5,
+   "lignePieds": 4,
+   "piedsPx": 11,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:35"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:36"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:37"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:38"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:39"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:51"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:52"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:53"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:54"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:55"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:67"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:68"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:69"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:70"
+     ]
+    },
+    {
+     "dx": 4,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:71"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:85"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:101",
+      "Fantasy_Roofs:114",
+      "Fantasy_Roofs:130"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 191,
+     "y": 47,
+     "ligne": 148
+    },
+    {
+     "x": 194,
+     "y": 60,
+     "ligne": 135
+    },
+    {
+     "x": 165,
+     "y": 67,
+     "ligne": 128
+    },
+    {
+     "x": 189,
+     "y": 77,
+     "ligne": 118
+    },
+    {
+     "x": 173,
+     "y": 80,
+     "ligne": 115
+    },
+    {
+     "x": 191,
+     "y": 89,
+     "ligne": 106
+    },
+    {
+     "x": 172,
+     "y": 96,
+     "ligne": 99
+    },
+    {
+     "x": 171,
+     "y": 104,
+     "ligne": 91
+    },
+    {
+     "x": 181,
+     "y": 109,
+     "ligne": 86
+    },
+    {
+     "x": 195,
+     "y": 113,
+     "ligne": 82
+    }
+   ]
+  },
+  {
+   "id": "petit-chene-rouge",
+   "pose": "debout",
+   "largeur": 4,
+   "hauteur": 5,
+   "lignePieds": 4,
+   "piedsPx": 27,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:0"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:1"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:2"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:3"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:16"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:17"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:18"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:19"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:32"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:33"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:34"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:49"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:65"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 197,
+     "y": 47,
+     "ligne": 148,
+     "absentes": 2
+    },
+    {
+     "x": 192,
+     "y": 53,
+     "ligne": 142
+    },
+    {
+     "x": 184,
+     "y": 58,
+     "ligne": 137
+    },
+    {
+     "x": 176,
+     "y": 60,
+     "ligne": 135
+    },
+    {
+     "x": 189,
+     "y": 63,
+     "ligne": 132
+    },
+    {
+     "x": 170,
+     "y": 65,
+     "ligne": 130
+    },
+    {
+     "x": 194,
+     "y": 73,
+     "ligne": 122
+    },
+    {
+     "x": 178,
+     "y": 76,
+     "ligne": 119
+    },
+    {
+     "x": 169,
+     "y": 79,
+     "ligne": 116
+    },
+    {
+     "x": 189,
+     "y": 83,
+     "ligne": 112
+    },
+    {
+     "x": 197,
+     "y": 88,
+     "ligne": 107,
+     "absentes": 2
+    },
+    {
+     "x": 184,
+     "y": 89,
+     "ligne": 106
+    },
+    {
+     "x": 192,
+     "y": 103,
+     "ligne": 92
+    },
+    {
+     "x": 191,
+     "y": 119,
+     "ligne": 76
+    }
+   ]
+  },
+  {
+   "id": "sapin-rouge",
+   "pose": "debout",
+   "largeur": 3,
+   "hauteur": 6,
+   "lignePieds": 5,
+   "piedsPx": 27,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:165"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:166"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:167"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:181"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:182"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:183"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:197"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:198"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:199"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:213"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:214"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:215"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:229"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:230"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:231"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 5,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:246"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 187,
+     "y": 47,
+     "ligne": 147
+    },
+    {
+     "x": 175,
+     "y": 56,
+     "ligne": 138
+    },
+    {
+     "x": 178,
+     "y": 69,
+     "ligne": 125
+    },
+    {
+     "x": 164,
+     "y": 76,
+     "ligne": 118
+    },
+    {
+     "x": 179,
+     "y": 85,
+     "ligne": 109
+    },
+    {
+     "x": 166,
+     "y": 95,
+     "ligne": 99
+    },
+    {
+     "x": 187,
+     "y": 97,
+     "ligne": 97
+    },
+    {
+     "x": 179,
+     "y": 100,
+     "ligne": 94
+    },
+    {
+     "x": 166,
+     "y": 108,
+     "ligne": 86
+    },
+    {
+     "x": 175,
+     "y": 110,
+     "ligne": 84
+    },
+    {
+     "x": 180,
+     "y": 120,
+     "ligne": 74
+    },
+    {
+     "x": 185,
+     "y": 129,
+     "ligne": 65
+    }
+   ]
+  },
+  {
+   "id": "gros-buisson-rouge",
+   "pose": "debout",
+   "largeur": 3,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 7,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:5"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:6"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:7"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:21"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:22"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:23"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 198,
+     "y": 52,
+     "ligne": 146,
+     "absentes": 2
+    },
+    {
+     "x": 199,
+     "y": 61,
+     "ligne": 137,
+     "absentes": 4
+    },
+    {
+     "x": 186,
+     "y": 63,
+     "ligne": 135
+    },
+    {
+     "x": 198,
+     "y": 68,
+     "ligne": 130,
+     "absentes": 2
+    },
+    {
+     "x": 190,
+     "y": 70,
+     "ligne": 128
+    },
+    {
+     "x": 193,
+     "y": 83,
+     "ligne": 115
+    },
+    {
+     "x": 196,
+     "y": 99,
+     "ligne": 99
+    },
+    {
+     "x": 199,
+     "y": 104,
+     "ligne": 94,
+     "absentes": 4
+    },
+    {
+     "x": 190,
+     "y": 113,
+     "ligne": 85
+    },
+    {
+     "x": 193,
+     "y": 117,
+     "ligne": 81
+    },
+    {
+     "x": 198,
+     "y": 119,
+     "ligne": 79,
+     "absentes": 2
+    },
+    {
+     "x": 193,
+     "y": 126,
+     "ligne": 72
+    }
+   ]
+  },
+  {
+   "id": "arbuste-rouge",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 14,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:87"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:103"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 196,
+     "y": 49,
+     "ligne": 149
+    },
+    {
+     "x": 191,
+     "y": 52,
+     "ligne": 146
+    },
+    {
+     "x": 198,
+     "y": 55,
+     "ligne": 143
+    },
+    {
+     "x": 192,
+     "y": 60,
+     "ligne": 138
+    },
+    {
+     "x": 173,
+     "y": 61,
+     "ligne": 137
+    },
+    {
+     "x": 187,
+     "y": 61,
+     "ligne": 137
+    },
+    {
+     "x": 179,
+     "y": 64,
+     "ligne": 134
+    },
+    {
+     "x": 197,
+     "y": 66,
+     "ligne": 132
+    },
+    {
+     "x": 188,
+     "y": 67,
+     "ligne": 131
+    },
+    {
+     "x": 194,
+     "y": 69,
+     "ligne": 129
+    },
+    {
+     "x": 190,
+     "y": 73,
+     "ligne": 125
+    },
+    {
+     "x": 198,
+     "y": 73,
+     "ligne": 125
+    },
+    {
+     "x": 187,
+     "y": 79,
+     "ligne": 119
+    },
+    {
+     "x": 178,
+     "y": 82,
+     "ligne": 116
+    },
+    {
+     "x": 197,
+     "y": 82,
+     "ligne": 116
+    },
+    {
+     "x": 171,
+     "y": 84,
+     "ligne": 114
+    },
+    {
+     "x": 194,
+     "y": 86,
+     "ligne": 112
+    },
+    {
+     "x": 190,
+     "y": 95,
+     "ligne": 103
+    },
+    {
+     "x": 196,
+     "y": 95,
+     "ligne": 103
+    },
+    {
+     "x": 192,
+     "y": 99,
+     "ligne": 99
+    },
+    {
+     "x": 197,
+     "y": 103,
+     "ligne": 95
+    },
+    {
+     "x": 177,
+     "y": 106,
+     "ligne": 92
+    },
+    {
+     "x": 170,
+     "y": 108,
+     "ligne": 90
+    },
+    {
+     "x": 194,
+     "y": 110,
+     "ligne": 88
+    },
+    {
+     "x": 189,
+     "y": 115,
+     "ligne": 83
+    },
+    {
+     "x": 197,
+     "y": 123,
+     "ligne": 75
+    },
+    {
+     "x": 190,
+     "y": 125,
+     "ligne": 73
+    }
+   ]
+  },
+  {
+   "id": "tronc-couche-z-champignons-rouge",
+   "pose": "couche",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:93"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D_Red:109"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 188,
+     "y": 11,
+     "ligne": 187
+    }
+   ]
+  },
+  {
+   "id": "arbre-mort",
+   "pose": "debout",
+   "largeur": 4,
+   "hauteur": 5,
+   "lignePieds": 4,
+   "piedsPx": 11,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Roofs:48"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Roofs:49"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Roofs:50"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Roofs:51"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Roofs:64"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Roofs:65"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Roofs:66"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Roofs:67"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Roofs:80"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Roofs:81"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Roofs:82"
+     ]
+    },
+    {
+     "dx": 3,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Roofs:83"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Roofs:98"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 4,
+     "tuiles": [
+      "Fantasy_Roofs:114",
+      "Fantasy_Roofs:130"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 185,
+     "y": 52,
+     "ligne": 143
+    },
+    {
+     "x": 122,
+     "y": 69,
+     "ligne": 126
+    },
+    {
+     "x": 168,
+     "y": 72,
+     "ligne": 123,
+     "absentes": 1
+    },
+    {
+     "x": 96,
+     "y": 86,
+     "ligne": 109
+    },
+    {
+     "x": 139,
+     "y": 87,
+     "ligne": 108
+    },
+    {
+     "x": 175,
+     "y": 89,
+     "ligne": 106
+    },
+    {
+     "x": 162,
+     "y": 93,
+     "ligne": 102
+    },
+    {
+     "x": 70,
+     "y": 94,
+     "ligne": 101
+    },
+    {
+     "x": 184,
+     "y": 104,
+     "ligne": 91
+    },
+    {
+     "x": 170,
+     "y": 116,
+     "ligne": 79
+    },
+    {
+     "x": 182,
+     "y": 124,
+     "ligne": 71,
+     "absentes": 2
+    }
+   ]
+  },
+  {
+   "id": "rocher-isole",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 11,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:28"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:30"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:61"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:62"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 58,
+     "y": 75,
+     "ligne": 123
+    }
+   ]
+  },
+  {
+   "id": "rocher-large",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 1,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:57"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:58"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:73"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:74"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 86,
+     "y": 0,
+     "ligne": 198
+    },
+    {
+     "x": 28,
+     "y": 1,
+     "ligne": 197
+    },
+    {
+     "x": 60,
+     "y": 1,
+     "ligne": 197
+    },
+    {
+     "x": 69,
+     "y": 1,
+     "ligne": 197
+    },
+    {
+     "x": 80,
+     "y": 3,
+     "ligne": 195
+    },
+    {
+     "x": 39,
+     "y": 4,
+     "ligne": 194
+    },
+    {
+     "x": 74,
+     "y": 5,
+     "ligne": 193
+    },
+    {
+     "x": 21,
+     "y": 7,
+     "ligne": 191
+    },
+    {
+     "x": 56,
+     "y": 7,
+     "ligne": 191
+    },
+    {
+     "x": 30,
+     "y": 12,
+     "ligne": 186
+    },
+    {
+     "x": 12,
+     "y": 14,
+     "ligne": 184
+    },
+    {
+     "x": 81,
+     "y": 15,
+     "ligne": 183
+    },
+    {
+     "x": 23,
+     "y": 18,
+     "ligne": 180
+    },
+    {
+     "x": 2,
+     "y": 20,
+     "ligne": 178
+    },
+    {
+     "x": 50,
+     "y": 21,
+     "ligne": 177
+    },
+    {
+     "x": 22,
+     "y": 26,
+     "ligne": 172
+    },
+    {
+     "x": 11,
+     "y": 31,
+     "ligne": 167
+    },
+    {
+     "x": 7,
+     "y": 32,
+     "ligne": 166
+    },
+    {
+     "x": 18,
+     "y": 33,
+     "ligne": 165
+    },
+    {
+     "x": 43,
+     "y": 40,
+     "ligne": 158
+    },
+    {
+     "x": 6,
+     "y": 43,
+     "ligne": 155
+    },
+    {
+     "x": 29,
+     "y": 43,
+     "ligne": 155
+    },
+    {
+     "x": 20,
+     "y": 45,
+     "ligne": 153
+    },
+    {
+     "x": 59,
+     "y": 45,
+     "ligne": 153
+    },
+    {
+     "x": 49,
+     "y": 47,
+     "ligne": 151
+    },
+    {
+     "x": 35,
+     "y": 50,
+     "ligne": 148
+    },
+    {
+     "x": 4,
+     "y": 55,
+     "ligne": 143
+    },
+    {
+     "x": 76,
+     "y": 56,
+     "ligne": 142
+    },
+    {
+     "x": 20,
+     "y": 60,
+     "ligne": 138
+    },
+    {
+     "x": 25,
+     "y": 63,
+     "ligne": 135
+    },
+    {
+     "x": 37,
+     "y": 64,
+     "ligne": 134
+    },
+    {
+     "x": 6,
+     "y": 66,
+     "ligne": 132
+    },
+    {
+     "x": 62,
+     "y": 71,
+     "ligne": 127
+    },
+    {
+     "x": 2,
+     "y": 74,
+     "ligne": 124
+    },
+    {
+     "x": 29,
+     "y": 74,
+     "ligne": 124
+    },
+    {
+     "x": 44,
+     "y": 76,
+     "ligne": 122
+    },
+    {
+     "x": 81,
+     "y": 78,
+     "ligne": 120
+    },
+    {
+     "x": 7,
+     "y": 83,
+     "ligne": 115
+    },
+    {
+     "x": 1,
+     "y": 88,
+     "ligne": 110
+    },
+    {
+     "x": 23,
+     "y": 91,
+     "ligne": 107
+    },
+    {
+     "x": 6,
+     "y": 98,
+     "ligne": 100
+    },
+    {
+     "x": 8,
+     "y": 107,
+     "ligne": 91
+    },
+    {
+     "x": 14,
+     "y": 110,
+     "ligne": 88
+    },
+    {
+     "x": 1,
+     "y": 114,
+     "ligne": 84
+    },
+    {
+     "x": 6,
+     "y": 123,
+     "ligne": 75
+    }
+   ]
+  },
+  {
+   "id": "rocher-plat",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 1,
+   "lignePieds": 0,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:75"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:76"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 36,
+     "y": 1,
+     "ligne": 198
+    },
+    {
+     "x": 57,
+     "y": 1,
+     "ligne": 198
+    },
+    {
+     "x": 79,
+     "y": 1,
+     "ligne": 198
+    },
+    {
+     "x": 18,
+     "y": 2,
+     "ligne": 197
+    },
+    {
+     "x": 86,
+     "y": 5,
+     "ligne": 194
+    },
+    {
+     "x": 27,
+     "y": 6,
+     "ligne": 193
+    },
+    {
+     "x": 64,
+     "y": 6,
+     "ligne": 193
+    },
+    {
+     "x": 36,
+     "y": 7,
+     "ligne": 192
+    },
+    {
+     "x": 51,
+     "y": 7,
+     "ligne": 192
+    },
+    {
+     "x": 72,
+     "y": 7,
+     "ligne": 192
+    },
+    {
+     "x": 19,
+     "y": 10,
+     "ligne": 189
+    },
+    {
+     "x": 6,
+     "y": 11,
+     "ligne": 188
+    },
+    {
+     "x": 2,
+     "y": 16,
+     "ligne": 183
+    },
+    {
+     "x": 13,
+     "y": 16,
+     "ligne": 183
+    },
+    {
+     "x": 23,
+     "y": 21,
+     "ligne": 178
+    },
+    {
+     "x": 6,
+     "y": 22,
+     "ligne": 177
+    },
+    {
+     "x": 15,
+     "y": 24,
+     "ligne": 175
+    },
+    {
+     "x": 19,
+     "y": 25,
+     "ligne": 174
+    },
+    {
+     "x": 41,
+     "y": 26,
+     "ligne": 173
+    },
+    {
+     "x": 14,
+     "y": 28,
+     "ligne": 171
+    },
+    {
+     "x": 6,
+     "y": 30,
+     "ligne": 169
+    },
+    {
+     "x": 68,
+     "y": 30,
+     "ligne": 169
+    },
+    {
+     "x": 21,
+     "y": 33,
+     "ligne": 166
+    },
+    {
+     "x": 8,
+     "y": 39,
+     "ligne": 160
+    },
+    {
+     "x": 19,
+     "y": 43,
+     "ligne": 156
+    },
+    {
+     "x": 1,
+     "y": 44,
+     "ligne": 155
+    },
+    {
+     "x": 44,
+     "y": 44,
+     "ligne": 155
+    },
+    {
+     "x": 37,
+     "y": 45,
+     "ligne": 154
+    },
+    {
+     "x": 25,
+     "y": 47,
+     "ligne": 152
+    },
+    {
+     "x": 6,
+     "y": 49,
+     "ligne": 150
+    },
+    {
+     "x": 51,
+     "y": 49,
+     "ligne": 150
+    },
+    {
+     "x": 1,
+     "y": 57,
+     "ligne": 142
+    },
+    {
+     "x": 42,
+     "y": 57,
+     "ligne": 142
+    },
+    {
+     "x": 7,
+     "y": 60,
+     "ligne": 139
+    },
+    {
+     "x": 26,
+     "y": 61,
+     "ligne": 138
+    },
+    {
+     "x": 23,
+     "y": 65,
+     "ligne": 134
+    },
+    {
+     "x": 2,
+     "y": 66,
+     "ligne": 133
+    },
+    {
+     "x": 6,
+     "y": 72,
+     "ligne": 127
+    },
+    {
+     "x": 52,
+     "y": 75,
+     "ligne": 124
+    },
+    {
+     "x": 60,
+     "y": 77,
+     "ligne": 122
+    },
+    {
+     "x": 3,
+     "y": 78,
+     "ligne": 121
+    },
+    {
+     "x": 78,
+     "y": 80,
+     "ligne": 119
+    },
+    {
+     "x": 9,
+     "y": 82,
+     "ligne": 117
+    },
+    {
+     "x": 13,
+     "y": 82,
+     "ligne": 117
+    },
+    {
+     "x": 2,
+     "y": 87,
+     "ligne": 112
+    },
+    {
+     "x": 5,
+     "y": 90,
+     "ligne": 109
+    },
+    {
+     "x": 3,
+     "y": 97,
+     "ligne": 102
+    },
+    {
+     "x": 6,
+     "y": 104,
+     "ligne": 95
+    },
+    {
+     "x": 20,
+     "y": 105,
+     "ligne": 94
+    },
+    {
+     "x": 7,
+     "y": 111,
+     "ligne": 88
+    },
+    {
+     "x": 0,
+     "y": 113,
+     "ligne": 86
+    },
+    {
+     "x": 5,
+     "y": 120,
+     "ligne": 79
+    },
+    {
+     "x": -1,
+     "y": 124,
+     "ligne": 75,
+     "absentes": 1
+    }
+   ]
+  },
+  {
+   "id": "rocher-dresse",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 22,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:89"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:105"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 39,
+     "y": -1,
+     "ligne": 199,
+     "absentes": 1
+    },
+    {
+     "x": 71,
+     "y": 0,
+     "ligne": 198
+    },
+    {
+     "x": 85,
+     "y": 0,
+     "ligne": 198
+    },
+    {
+     "x": 15,
+     "y": 1,
+     "ligne": 197
+    },
+    {
+     "x": 23,
+     "y": 1,
+     "ligne": 197
+    },
+    {
+     "x": 55,
+     "y": 1,
+     "ligne": 197
+    },
+    {
+     "x": 30,
+     "y": 2,
+     "ligne": 196
+    },
+    {
+     "x": 37,
+     "y": 4,
+     "ligne": 194
+    },
+    {
+     "x": 61,
+     "y": 4,
+     "ligne": 194
+    },
+    {
+     "x": 82,
+     "y": 4,
+     "ligne": 194
+    },
+    {
+     "x": 76,
+     "y": 5,
+     "ligne": 193
+    },
+    {
+     "x": 42,
+     "y": 6,
+     "ligne": 192
+    },
+    {
+     "x": 26,
+     "y": 7,
+     "ligne": 191
+    },
+    {
+     "x": 55,
+     "y": 7,
+     "ligne": 191
+    },
+    {
+     "x": 17,
+     "y": 9,
+     "ligne": 189
+    },
+    {
+     "x": 50,
+     "y": 9,
+     "ligne": 189
+    },
+    {
+     "x": 9,
+     "y": 10,
+     "ligne": 188
+    },
+    {
+     "x": 13,
+     "y": 12,
+     "ligne": 186
+    },
+    {
+     "x": 59,
+     "y": 13,
+     "ligne": 185
+    },
+    {
+     "x": 24,
+     "y": 15,
+     "ligne": 183
+    },
+    {
+     "x": 0,
+     "y": 16,
+     "ligne": 182
+    },
+    {
+     "x": 8,
+     "y": 17,
+     "ligne": 181
+    },
+    {
+     "x": 83,
+     "y": 19,
+     "ligne": 179
+    },
+    {
+     "x": 12,
+     "y": 21,
+     "ligne": 177
+    },
+    {
+     "x": 48,
+     "y": 21,
+     "ligne": 177
+    },
+    {
+     "x": 3,
+     "y": 24,
+     "ligne": 174
+    },
+    {
+     "x": 36,
+     "y": 29,
+     "ligne": 169
+    },
+    {
+     "x": 10,
+     "y": 30,
+     "ligne": 168
+    },
+    {
+     "x": 16,
+     "y": 33,
+     "ligne": 165
+    },
+    {
+     "x": 54,
+     "y": 33,
+     "ligne": 165
+    },
+    {
+     "x": 5,
+     "y": 36,
+     "ligne": 162
+    },
+    {
+     "x": 38,
+     "y": 37,
+     "ligne": 161
+    },
+    {
+     "x": 30,
+     "y": 39,
+     "ligne": 159
+    },
+    {
+     "x": 51,
+     "y": 39,
+     "ligne": 159
+    },
+    {
+     "x": 68,
+     "y": 40,
+     "ligne": 158
+    },
+    {
+     "x": 13,
+     "y": 41,
+     "ligne": 157
+    },
+    {
+     "x": 46,
+     "y": 44,
+     "ligne": 154
+    },
+    {
+     "x": 76,
+     "y": 44,
+     "ligne": 154
+    },
+    {
+     "x": 2,
+     "y": 48,
+     "ligne": 150
+    },
+    {
+     "x": 57,
+     "y": 48,
+     "ligne": 150
+    },
+    {
+     "x": 53,
+     "y": 49,
+     "ligne": 149
+    },
+    {
+     "x": 5,
+     "y": 50,
+     "ligne": 148
+    },
+    {
+     "x": 61,
+     "y": 50,
+     "ligne": 148
+    },
+    {
+     "x": 44,
+     "y": 51,
+     "ligne": 147
+    },
+    {
+     "x": 29,
+     "y": 53,
+     "ligne": 145
+    },
+    {
+     "x": 77,
+     "y": 53,
+     "ligne": 145
+    },
+    {
+     "x": 1,
+     "y": 54,
+     "ligne": 144
+    },
+    {
+     "x": 13,
+     "y": 54,
+     "ligne": 144
+    },
+    {
+     "x": 73,
+     "y": 54,
+     "ligne": 144
+    },
+    {
+     "x": 61,
+     "y": 57,
+     "ligne": 141
+    },
+    {
+     "x": 9,
+     "y": 61,
+     "ligne": 137
+    },
+    {
+     "x": 1,
+     "y": 62,
+     "ligne": 136
+    },
+    {
+     "x": 24,
+     "y": 62,
+     "ligne": 136
+    },
+    {
+     "x": 39,
+     "y": 62,
+     "ligne": 136
+    },
+    {
+     "x": 124,
+     "y": 62,
+     "ligne": 136
+    },
+    {
+     "x": 22,
+     "y": 63,
+     "ligne": 135
+    },
+    {
+     "x": 5,
+     "y": 64,
+     "ligne": 134
+    },
+    {
+     "x": 16,
+     "y": 64,
+     "ligne": 134
+    },
+    {
+     "x": 47,
+     "y": 65,
+     "ligne": 133
+    },
+    {
+     "x": 63,
+     "y": 66,
+     "ligne": 132
+    },
+    {
+     "x": 34,
+     "y": 67,
+     "ligne": 131
+    },
+    {
+     "x": 95,
+     "y": 68,
+     "ligne": 130
+    },
+    {
+     "x": 49,
+     "y": 69,
+     "ligne": 129
+    },
+    {
+     "x": 2,
+     "y": 71,
+     "ligne": 127
+    },
+    {
+     "x": 73,
+     "y": 72,
+     "ligne": 126
+    },
+    {
+     "x": 108,
+     "y": 72,
+     "ligne": 126
+    },
+    {
+     "x": 57,
+     "y": 73,
+     "ligne": 125
+    },
+    {
+     "x": 128,
+     "y": 73,
+     "ligne": 125
+    },
+    {
+     "x": 159,
+     "y": 73,
+     "ligne": 125
+    },
+    {
+     "x": 152,
+     "y": 76,
+     "ligne": 122
+    },
+    {
+     "x": 8,
+     "y": 77,
+     "ligne": 121
+    },
+    {
+     "x": 11,
+     "y": 77,
+     "ligne": 121
+    },
+    {
+     "x": 26,
+     "y": 77,
+     "ligne": 121
+    },
+    {
+     "x": 6,
+     "y": 78,
+     "ligne": 120
+    },
+    {
+     "x": 42,
+     "y": 78,
+     "ligne": 120
+    },
+    {
+     "x": 54,
+     "y": 81,
+     "ligne": 117
+    },
+    {
+     "x": 81,
+     "y": 81,
+     "ligne": 117
+    },
+    {
+     "x": 3,
+     "y": 82,
+     "ligne": 116
+    },
+    {
+     "x": 66,
+     "y": 82,
+     "ligne": 116
+    },
+    {
+     "x": 23,
+     "y": 84,
+     "ligne": 114
+    },
+    {
+     "x": 105,
+     "y": 85,
+     "ligne": 113
+    },
+    {
+     "x": 5,
+     "y": 87,
+     "ligne": 111
+    },
+    {
+     "x": 7,
+     "y": 87,
+     "ligne": 111
+    },
+    {
+     "x": 131,
+     "y": 87,
+     "ligne": 111
+    },
+    {
+     "x": 156,
+     "y": 88,
+     "ligne": 110
+    },
+    {
+     "x": 0,
+     "y": 94,
+     "ligne": 104
+    },
+    {
+     "x": 123,
+     "y": 95,
+     "ligne": 103
+    },
+    {
+     "x": 18,
+     "y": 96,
+     "ligne": 102
+    },
+    {
+     "x": 100,
+     "y": 97,
+     "ligne": 101
+    },
+    {
+     "x": 144,
+     "y": 97,
+     "ligne": 101
+    },
+    {
+     "x": 9,
+     "y": 98,
+     "ligne": 100
+    },
+    {
+     "x": 157,
+     "y": 100,
+     "ligne": 98
+    },
+    {
+     "x": 13,
+     "y": 107,
+     "ligne": 91
+    },
+    {
+     "x": 5,
+     "y": 108,
+     "ligne": 90
+    },
+    {
+     "x": 138,
+     "y": 108,
+     "ligne": 90
+    },
+    {
+     "x": 8,
+     "y": 113,
+     "ligne": 85
+    },
+    {
+     "x": 0,
+     "y": 117,
+     "ligne": 81
+    },
+    {
+     "x": 3,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 1,
+     "y": 124,
+     "ligne": 74
+    }
+   ]
+  },
+  {
+   "id": "tronc-couche",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 1,
+   "lignePieds": 0,
+   "piedsPx": 4,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:94"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:95"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 82,
+     "y": 109,
+     "ligne": 90
+    },
+    {
+     "x": 45,
+     "y": 137,
+     "ligne": 62
+    },
+    {
+     "x": 105,
+     "y": 158,
+     "ligne": 41
+    }
+   ]
+  },
+  {
+   "id": "tronc-couche-oblique",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 22,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:110"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:111"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:126"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:127"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 81,
+     "y": 115,
+     "ligne": 83,
+     "absentes": 1
+    },
+    {
+     "x": 93,
+     "y": 119,
+     "ligne": 79
+    },
+    {
+     "x": 119,
+     "y": 123,
+     "ligne": 75
+    },
+    {
+     "x": 50,
+     "y": 129,
+     "ligne": 69
+    },
+    {
+     "x": 47,
+     "y": 141,
+     "ligne": 57
+    },
+    {
+     "x": 121,
+     "y": 154,
+     "ligne": 44
+    },
+    {
+     "x": 133,
+     "y": 155,
+     "ligne": 43
+    },
+    {
+     "x": 105,
+     "y": 174,
+     "ligne": 24
+    },
+    {
+     "x": 93,
+     "y": 188,
+     "ligne": 10
+    }
+   ]
+  },
+  {
+   "id": "tronc-couche-z",
+   "pose": "couche",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 6,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:92"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:108"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 86,
+     "y": 112,
+     "ligne": 86
+    },
+    {
+     "x": 53,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 100,
+     "y": 121,
+     "ligne": 77
+    },
+    {
+     "x": 121,
+     "y": 157,
+     "ligne": 41
+    },
+    {
+     "x": 61,
+     "y": 159,
+     "ligne": 39
+    },
+    {
+     "x": 105,
+     "y": 166,
+     "ligne": 32
+    }
+   ]
+  },
+  {
+   "id": "souche-haute",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 20,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_D:80",
+      "Fantasy_Outside_D:96"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_D:112"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 77,
+     "y": 109,
+     "ligne": 89
+    },
+    {
+     "x": 65,
+     "y": 114,
+     "ligne": 84
+    },
+    {
+     "x": 79,
+     "y": 115,
+     "ligne": 83
+    },
+    {
+     "x": 90,
+     "y": 115,
+     "ligne": 83
+    },
+    {
+     "x": 133,
+     "y": 152,
+     "ligne": 46
+    },
+    {
+     "x": 110,
+     "y": 155,
+     "ligne": 43
+    },
+    {
+     "x": 126,
+     "y": 156,
+     "ligne": 42
+    },
+    {
+     "x": 104,
+     "y": 159,
+     "ligne": 39
+    },
+    {
+     "x": 103,
+     "y": 172,
+     "ligne": 26
+    },
+    {
+     "x": 94,
+     "y": 187,
+     "ligne": 11
+    }
+   ]
+  },
+  {
+   "id": "auvent-bleu",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 4,
+   "lignePieds": 3,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Roofs:36"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Roofs:37"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Roofs:52"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Roofs:53"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Roofs:68"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Roofs:69"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Roofs:133"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 23,
+     "y": 133,
+     "ligne": 63
+    },
+    {
+     "x": 30,
+     "y": 167,
+     "ligne": 29
+    }
+   ]
+  },
+  {
+   "id": "auvent-rouge",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 4,
+   "lignePieds": 3,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Roofs:38"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Roofs:39"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Roofs:54"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Roofs:55"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Roofs:70"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Roofs:71"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Roofs:134"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 28,
+     "y": 134,
+     "ligne": 62
+    }
+   ]
+  },
+  {
+   "id": "auvent-beige",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 4,
+   "lignePieds": 3,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Roofs:84"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Roofs:85"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Roofs:100"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Roofs:101"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Roofs:116"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Roofs:117"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Roofs:133"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 23,
+     "y": 136,
+     "ligne": 60
+    }
+   ]
+  },
+  {
+   "id": "puits-couvert",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 4,
+   "lignePieds": 3,
+   "piedsPx": 4,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:104"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:105"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:120"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:121"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_C:136"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_C:137"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_C:152"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_C:153"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 114,
+     "y": 108,
+     "ligne": 88
+    },
+    {
+     "x": 25,
+     "y": 118,
+     "ligne": 78
+    },
+    {
+     "x": 1,
+     "y": 148,
+     "ligne": 48
+    },
+    {
+     "x": 33,
+     "y": 165,
+     "ligne": 31
+    },
+    {
+     "x": 14,
+     "y": 196,
+     "ligne": 0
+    }
+   ]
+  },
+  {
+   "id": "puits-auvent-plein",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 3,
+   "lignePieds": 2,
+   "piedsPx": 1,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:168"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:184"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_C:200"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 33,
+     "y": 150,
+     "ligne": 47
+    }
+   ]
+  },
+  {
+   "id": "puits-auvent-vide",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 3,
+   "lignePieds": 2,
+   "piedsPx": 1,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:169"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:185"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_C:201"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 0,
+     "y": 197,
+     "ligne": 0
+    }
+   ]
+  },
+  {
+   "id": "colonne-brasero",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 4,
+   "lignePieds": 3,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Decoration:0"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:0"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Decoration:12"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_C:16"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_C:32"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 181,
+     "y": 11,
+     "ligne": 185
+    },
+    {
+     "x": 187,
+     "y": 16,
+     "ligne": 180
+    },
+    {
+     "x": 36,
+     "y": 133,
+     "ligne": 63
+    },
+    {
+     "x": 38,
+     "y": 137,
+     "ligne": 59
+    },
+    {
+     "x": 161,
+     "y": 143,
+     "ligne": 53
+    },
+    {
+     "x": 55,
+     "y": 181,
+     "ligne": 15
+    }
+   ]
+  },
+  {
+   "id": "feu-de-camp",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 1,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Decoration:30"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Decoration:42"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 14,
+     "y": 25,
+     "ligne": 173
+    },
+    {
+     "x": 41,
+     "y": 27,
+     "ligne": 171
+    },
+    {
+     "x": 68,
+     "y": 31,
+     "ligne": 167
+    },
+    {
+     "x": 41,
+     "y": 58,
+     "ligne": 140
+    },
+    {
+     "x": 58,
+     "y": 59,
+     "ligne": 139
+    },
+    {
+     "x": 155,
+     "y": 70,
+     "ligne": 128
+    },
+    {
+     "x": 130,
+     "y": 76,
+     "ligne": 122
+    },
+    {
+     "x": 77,
+     "y": 77,
+     "ligne": 121
+    },
+    {
+     "x": 106,
+     "y": 78,
+     "ligne": 120
+    },
+    {
+     "x": 37,
+     "y": 80,
+     "ligne": 118
+    },
+    {
+     "x": 15,
+     "y": 83,
+     "ligne": 115
+    },
+    {
+     "x": 148,
+     "y": 91,
+     "ligne": 107
+    },
+    {
+     "x": 75,
+     "y": 92,
+     "ligne": 106
+    },
+    {
+     "x": 170,
+     "y": 92,
+     "ligne": 106
+    },
+    {
+     "x": 35,
+     "y": 95,
+     "ligne": 103
+    },
+    {
+     "x": 20,
+     "y": 102,
+     "ligne": 96
+    },
+    {
+     "x": 181,
+     "y": 118,
+     "ligne": 80
+    },
+    {
+     "x": 143,
+     "y": 146,
+     "ligne": 52
+    }
+   ]
+  },
+  {
+   "id": "feu-de-camp-marmite",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 1,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Decoration:54"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Decoration:66"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 184,
+     "y": 54,
+     "ligne": 144
+    },
+    {
+     "x": 79,
+     "y": 68,
+     "ligne": 130
+    },
+    {
+     "x": 175,
+     "y": 72,
+     "ligne": 126
+    },
+    {
+     "x": 157,
+     "y": 153,
+     "ligne": 45
+    }
+   ]
+  },
+  {
+   "id": "lanterne-suspendue",
+   "pose": "suspendu",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 38,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Decoration:129"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Decoration:141"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 163,
+     "y": 140,
+     "ligne": 58
+    }
+   ]
+  },
+  {
+   "id": "lampadaire",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 3,
+   "lignePieds": 2,
+   "piedsPx": 12,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Lamp:0"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Lamp:12"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Lamp:24"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 31,
+     "y": 147,
+     "ligne": 50
+    },
+    {
+     "x": 22,
+     "y": 152,
+     "ligne": 45
+    },
+    {
+     "x": 41,
+     "y": 152,
+     "ligne": 45
+    },
+    {
+     "x": 30,
+     "y": 153,
+     "ligne": 44
+    },
+    {
+     "x": 49,
+     "y": 153,
+     "ligne": 44
+    },
+    {
+     "x": 13,
+     "y": 161,
+     "ligne": 36
+    },
+    {
+     "x": 31,
+     "y": 161,
+     "ligne": 36
+    },
+    {
+     "x": 57,
+     "y": 161,
+     "ligne": 36
+    },
+    {
+     "x": 44,
+     "y": 164,
+     "ligne": 33
+    },
+    {
+     "x": 11,
+     "y": 169,
+     "ligne": 28
+    },
+    {
+     "x": 33,
+     "y": 169,
+     "ligne": 28
+    },
+    {
+     "x": 53,
+     "y": 172,
+     "ligne": 25
+    },
+    {
+     "x": 24,
+     "y": 173,
+     "ligne": 24
+    },
+    {
+     "x": 13,
+     "y": 177,
+     "ligne": 20
+    },
+    {
+     "x": 36,
+     "y": 179,
+     "ligne": 18,
+     "absentes": 1
+    },
+    {
+     "x": 29,
+     "y": 180,
+     "ligne": 17
+    },
+    {
+     "x": 24,
+     "y": 183,
+     "ligne": 14
+    },
+    {
+     "x": 12,
+     "y": 186,
+     "ligne": 11,
+     "absentes": 1
+    }
+   ]
+  },
+  {
+   "id": "lampadaire-2",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 3,
+   "lignePieds": 2,
+   "piedsPx": 12,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Lamp:1"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Lamp:13"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Lamp:25"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 3,
+     "y": 150,
+     "ligne": 47
+    },
+    {
+     "x": 2,
+     "y": 179,
+     "ligne": 18
+    },
+    {
+     "x": 3,
+     "y": 189,
+     "ligne": 8
+    },
+    {
+     "x": 14,
+     "y": 195,
+     "ligne": 2
+    },
+    {
+     "x": 28,
+     "y": 197,
+     "ligne": 0
+    }
+   ]
+  },
+  {
+   "id": "armoire",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Door2:96",
+      "Fantasy_Door2:101"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Door2:108",
+      "Fantasy_Door2:113"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 36,
+     "y": 176,
+     "ligne": 22
+    },
+    {
+     "x": 2,
+     "y": 196,
+     "ligne": 2
+    }
+   ]
+  },
+  {
+   "id": "charrette-tonneaux",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:140"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:141"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:125"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:156"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:157"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 173,
+     "y": 142,
+     "ligne": 56,
+     "absentes": 1
+    },
+    {
+     "x": 2,
+     "y": 152,
+     "ligne": 46,
+     "absentes": 1
+    },
+    {
+     "x": 48,
+     "y": 160,
+     "ligne": 38,
+     "miroir": true,
+     "absentes": 1
+    },
+    {
+     "x": 30,
+     "y": 161,
+     "ligne": 37,
+     "absentes": 1
+    },
+    {
+     "x": 36,
+     "y": 167,
+     "ligne": 31,
+     "absentes": 1
+    },
+    {
+     "x": -1,
+     "y": 180,
+     "ligne": 18,
+     "absentes": 3
+    }
+   ]
+  },
+  {
+   "id": "charrette-sacs",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:108"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:107"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:124"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:123"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 31,
+     "y": 149,
+     "ligne": 49,
+     "miroir": true
+    },
+    {
+     "x": 52,
+     "y": 156,
+     "ligne": 42,
+     "miroir": true
+    }
+   ]
+  },
+  {
+   "id": "charrette",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:106"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:107"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:122"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:123"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 121,
+     "y": 109,
+     "ligne": 89
+    },
+    {
+     "x": 26,
+     "y": 163,
+     "ligne": 35
+    },
+    {
+     "x": 52,
+     "y": 187,
+     "ligne": 11
+    }
+   ]
+  },
+  {
+   "id": "charrette-foin",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:138"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:139"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:154"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:155"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 98,
+     "y": 123,
+     "ligne": 75
+    },
+    {
+     "x": 164,
+     "y": 143,
+     "ligne": 55,
+     "miroir": true
+    },
+    {
+     "x": 61,
+     "y": 149,
+     "ligne": 49
+    },
+    {
+     "x": 127,
+     "y": 152,
+     "ligne": 46
+    },
+    {
+     "x": 37,
+     "y": 154,
+     "ligne": 44
+    },
+    {
+     "x": 101,
+     "y": 161,
+     "ligne": 37,
+     "miroir": true
+    },
+    {
+     "x": 44,
+     "y": 162,
+     "ligne": 36,
+     "miroir": true
+    },
+    {
+     "x": 21,
+     "y": 178,
+     "ligne": 20,
+     "absentes": 2
+    },
+    {
+     "x": 57,
+     "y": 185,
+     "ligne": 13,
+     "miroir": true
+    },
+    {
+     "x": 9,
+     "y": 194,
+     "ligne": 4
+    }
+   ]
+  },
+  {
+   "id": "meule-de-foin",
+   "pose": "debout",
+   "largeur": 3,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:173",
+      "Fantasy_Outside_C:207"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:174"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:175",
+      "Fantasy_Outside_C:207"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:189"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:190"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:191"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 96,
+     "y": 122,
+     "ligne": 76
+    },
+    {
+     "x": 74,
+     "y": 135,
+     "ligne": 63
+    },
+    {
+     "x": 162,
+     "y": 142,
+     "ligne": 56,
+     "absentes": 1
+    },
+    {
+     "x": 125,
+     "y": 150,
+     "ligne": 48
+    },
+    {
+     "x": 121,
+     "y": 151,
+     "ligne": 47
+    },
+    {
+     "x": 124,
+     "y": 152,
+     "ligne": 46
+    },
+    {
+     "x": 39,
+     "y": 154,
+     "ligne": 44
+    },
+    {
+     "x": 103,
+     "y": 160,
+     "ligne": 38
+    },
+    {
+     "x": 104,
+     "y": 161,
+     "ligne": 37
+    },
+    {
+     "x": 103,
+     "y": 162,
+     "ligne": 36
+    },
+    {
+     "x": -2,
+     "y": 182,
+     "ligne": 16,
+     "absentes": 4
+    }
+   ]
+  },
+  {
+   "id": "pile-tonneaux",
+   "pose": "debout",
+   "largeur": 3,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 4,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:178"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:179"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:180"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:194"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:195"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:196"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 178,
+     "y": 134,
+     "ligne": 64
+    },
+    {
+     "x": 27,
+     "y": 140,
+     "ligne": 58
+    },
+    {
+     "x": 55,
+     "y": 161,
+     "ligne": 37
+    },
+    {
+     "x": 23,
+     "y": 163,
+     "ligne": 35
+    },
+    {
+     "x": 39,
+     "y": 169,
+     "ligne": 29
+    },
+    {
+     "x": 32,
+     "y": 182,
+     "ligne": 16,
+     "absentes": 3
+    },
+    {
+     "x": 4,
+     "y": 188,
+     "ligne": 10
+    },
+    {
+     "x": 24,
+     "y": 189,
+     "ligne": 9
+    }
+   ]
+  },
+  {
+   "id": "trois-tonneaux",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:197"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:198"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:213"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:214"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 169,
+     "y": 139,
+     "ligne": 59
+    },
+    {
+     "x": 177,
+     "y": 145,
+     "ligne": 53
+    },
+    {
+     "x": 29,
+     "y": 153,
+     "ligne": 45
+    },
+    {
+     "x": 4,
+     "y": 172,
+     "ligne": 26
+    },
+    {
+     "x": 12,
+     "y": 173,
+     "ligne": 25
+    }
+   ]
+  },
+  {
+   "id": "tas-de-bois",
+   "pose": "debout",
+   "largeur": 3,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 5,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:72"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:73"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:74"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:88"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:89"
+     ]
+    },
+    {
+     "dx": 2,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:90"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 92,
+     "y": 104,
+     "ligne": 94
+    },
+    {
+     "x": 79,
+     "y": 108,
+     "ligne": 90
+    },
+    {
+     "x": 104,
+     "y": 108,
+     "ligne": 90
+    },
+    {
+     "x": 66,
+     "y": 113,
+     "ligne": 85
+    },
+    {
+     "x": 51,
+     "y": 126,
+     "ligne": 72
+    },
+    {
+     "x": 168,
+     "y": 131,
+     "ligne": 67
+    },
+    {
+     "x": 23,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 110,
+     "y": 154,
+     "ligne": 44
+    },
+    {
+     "x": 31,
+     "y": 155,
+     "ligne": 43,
+     "absentes": 1
+    },
+    {
+     "x": 123,
+     "y": 155,
+     "ligne": 43
+    },
+    {
+     "x": 46,
+     "y": 161,
+     "ligne": 37
+    },
+    {
+     "x": 24,
+     "y": 170,
+     "ligne": 28
+    },
+    {
+     "x": 95,
+     "y": 184,
+     "ligne": 14
+    },
+    {
+     "x": -2,
+     "y": 188,
+     "ligne": 10,
+     "absentes": 5
+    },
+    {
+     "x": 88,
+     "y": 189,
+     "ligne": 9
+    },
+    {
+     "x": 15,
+     "y": 195,
+     "ligne": 3
+    }
+   ]
+  },
+  {
+   "id": "table-large",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:44"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:45"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:60"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:61"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 15,
+     "y": 165,
+     "ligne": 33
+    },
+    {
+     "x": 17,
+     "y": 165,
+     "ligne": 33
+    }
+   ]
+  },
+  {
+   "id": "banc",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 23,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:10"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:11"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:26"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:27"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 14,
+     "y": 118,
+     "ligne": 80
+    },
+    {
+     "x": 32,
+     "y": 163,
+     "ligne": 35
+    },
+    {
+     "x": 15,
+     "y": 166,
+     "ligne": 32
+    }
+   ]
+  },
+  {
+   "id": "banc-2",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 23,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:12"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:13"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:28"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:29"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 22,
+     "y": 112,
+     "ligne": 86
+    },
+    {
+     "x": 17,
+     "y": 166,
+     "ligne": 32
+    }
+   ]
+  },
+  {
+   "id": "caisse-inclinee",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:67"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:68"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:83"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:84"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 168,
+     "y": 132,
+     "ligne": 66
+    },
+    {
+     "x": 11,
+     "y": 144,
+     "ligne": 54
+    },
+    {
+     "x": 53,
+     "y": 154,
+     "ligne": 44,
+     "absentes": 2
+    },
+    {
+     "x": 47,
+     "y": 165,
+     "ligne": 33,
+     "absentes": 2
+    },
+    {
+     "x": 11,
+     "y": 180,
+     "ligne": 18
+    }
+   ]
+  },
+  {
+   "id": "rondin",
+   "pose": "debout",
+   "largeur": 2,
+   "hauteur": 1,
+   "lignePieds": 0,
+   "piedsPx": 2,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:57"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:58"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 183,
+     "y": 53,
+     "ligne": 146
+    },
+    {
+     "x": 58,
+     "y": 58,
+     "ligne": 141
+    },
+    {
+     "x": 40,
+     "y": 61,
+     "ligne": 138
+    },
+    {
+     "x": 77,
+     "y": 67,
+     "ligne": 132
+    },
+    {
+     "x": 155,
+     "y": 69,
+     "ligne": 130
+    },
+    {
+     "x": 174,
+     "y": 71,
+     "ligne": 128
+    },
+    {
+     "x": 128,
+     "y": 75,
+     "ligne": 124
+    },
+    {
+     "x": 175,
+     "y": 75,
+     "ligne": 124
+    },
+    {
+     "x": 76,
+     "y": 76,
+     "ligne": 123
+    },
+    {
+     "x": 107,
+     "y": 81,
+     "ligne": 118
+    },
+    {
+     "x": 36,
+     "y": 83,
+     "ligne": 116
+    },
+    {
+     "x": 14,
+     "y": 86,
+     "ligne": 113
+    },
+    {
+     "x": 147,
+     "y": 90,
+     "ligne": 109
+    },
+    {
+     "x": 73,
+     "y": 91,
+     "ligne": 108
+    },
+    {
+     "x": 169,
+     "y": 91,
+     "ligne": 108
+    },
+    {
+     "x": 146,
+     "y": 94,
+     "ligne": 105
+    },
+    {
+     "x": 75,
+     "y": 95,
+     "ligne": 104
+    },
+    {
+     "x": 19,
+     "y": 101,
+     "ligne": 98
+    },
+    {
+     "x": 181,
+     "y": 121,
+     "ligne": 78
+    },
+    {
+     "x": 133,
+     "y": 127,
+     "ligne": 72
+    },
+    {
+     "x": 152,
+     "y": 130,
+     "ligne": 69
+    },
+    {
+     "x": 158,
+     "y": 156,
+     "ligne": 43
+    }
+   ]
+  },
+  {
+   "id": "table-longue-z",
+   "pose": "couche",
+   "largeur": 1,
+   "hauteur": 3,
+   "lignePieds": 2,
+   "piedsPx": 2,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:43"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:59"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_C:75"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 177,
+     "y": 129,
+     "ligne": 68
+    },
+    {
+     "x": 0,
+     "y": 185,
+     "ligne": 12
+    },
+    {
+     "x": 17,
+     "y": 197,
+     "ligne": 0
+    }
+   ]
+  },
+  {
+   "id": "abreuvoir-z",
+   "pose": "couche",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 2,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:9"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:25"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 168,
+     "y": 143,
+     "ligne": 55
+    },
+    {
+     "x": 34,
+     "y": 151,
+     "ligne": 47
+    },
+    {
+     "x": 19,
+     "y": 168,
+     "ligne": 30
+    },
+    {
+     "x": 50,
+     "y": 173,
+     "ligne": 25
+    },
+    {
+     "x": 26,
+     "y": 187,
+     "ligne": 11
+    }
+   ]
+  },
+  {
+   "id": "massif-fleurs-z",
+   "pose": "couche",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 3,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:36"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:52"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 170,
+     "y": 148,
+     "ligne": 50
+    },
+    {
+     "x": 44,
+     "y": 164,
+     "ligne": 34
+    }
+   ]
+  },
+  {
+   "id": "rondin-z",
+   "pose": "couche",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 2,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:40"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:56"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 12,
+     "y": 25,
+     "ligne": 173
+    },
+    {
+     "x": 16,
+     "y": 26,
+     "ligne": 172
+    },
+    {
+     "x": 43,
+     "y": 27,
+     "ligne": 171
+    },
+    {
+     "x": 39,
+     "y": 28,
+     "ligne": 170
+    },
+    {
+     "x": 66,
+     "y": 31,
+     "ligne": 167
+    },
+    {
+     "x": 70,
+     "y": 32,
+     "ligne": 166
+    },
+    {
+     "x": 186,
+     "y": 54,
+     "ligne": 144
+    },
+    {
+     "x": 43,
+     "y": 59,
+     "ligne": 139
+    },
+    {
+     "x": 56,
+     "y": 59,
+     "ligne": 139
+    },
+    {
+     "x": 60,
+     "y": 59,
+     "ligne": 139
+    },
+    {
+     "x": 81,
+     "y": 67,
+     "ligne": 131
+    },
+    {
+     "x": 76,
+     "y": 69,
+     "ligne": 129
+    },
+    {
+     "x": 157,
+     "y": 71,
+     "ligne": 127
+    },
+    {
+     "x": 173,
+     "y": 73,
+     "ligne": 125
+    },
+    {
+     "x": 132,
+     "y": 75,
+     "ligne": 123
+    },
+    {
+     "x": 79,
+     "y": 77,
+     "ligne": 121
+    },
+    {
+     "x": 128,
+     "y": 77,
+     "ligne": 121
+    },
+    {
+     "x": 104,
+     "y": 78,
+     "ligne": 120
+    },
+    {
+     "x": 35,
+     "y": 80,
+     "ligne": 118
+    },
+    {
+     "x": 13,
+     "y": 84,
+     "ligne": 114
+    },
+    {
+     "x": 146,
+     "y": 91,
+     "ligne": 107
+    },
+    {
+     "x": 172,
+     "y": 91,
+     "ligne": 107
+    },
+    {
+     "x": 77,
+     "y": 92,
+     "ligne": 106
+    },
+    {
+     "x": 168,
+     "y": 93,
+     "ligne": 105
+    },
+    {
+     "x": 33,
+     "y": 95,
+     "ligne": 103
+    },
+    {
+     "x": 37,
+     "y": 96,
+     "ligne": 102
+    },
+    {
+     "x": 22,
+     "y": 103,
+     "ligne": 95
+    },
+    {
+     "x": 179,
+     "y": 119,
+     "ligne": 79
+    },
+    {
+     "x": 183,
+     "y": 119,
+     "ligne": 79
+    },
+    {
+     "x": 131,
+     "y": 125,
+     "ligne": 73
+    },
+    {
+     "x": 155,
+     "y": 130,
+     "ligne": 68
+    },
+    {
+     "x": 151,
+     "y": 132,
+     "ligne": 66
+    },
+    {
+     "x": 179,
+     "y": 145,
+     "ligne": 53
+    },
+    {
+     "x": 145,
+     "y": 146,
+     "ligne": 52
+    },
+    {
+     "x": 141,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 159,
+     "y": 153,
+     "ligne": 45
+    },
+    {
+     "x": 155,
+     "y": 154,
+     "ligne": 44
+    }
+   ]
+  },
+  {
+   "id": "echelle",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 3,
+   "lignePieds": 2,
+   "piedsPx": 29,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:48"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:64"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Outside_C:80"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 99,
+     "y": 110,
+     "ligne": 87
+    },
+    {
+     "x": 51,
+     "y": 167,
+     "ligne": 30
+    }
+   ]
+  },
+  {
+   "id": "buisson-en-bac",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 1,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:5"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:21"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 174,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 18,
+     "y": 168,
+     "ligne": 30
+    }
+   ]
+  },
+  {
+   "id": "cage",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 2,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:8"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:24"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 179,
+     "y": 129,
+     "ligne": 69
+    },
+    {
+     "x": 49,
+     "y": 159,
+     "ligne": 39
+    },
+    {
+     "x": 2,
+     "y": 186,
+     "ligne": 12
+    }
+   ]
+  },
+  {
+   "id": "cage-suspendue",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:231"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:247"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 48,
+     "y": 158,
+     "ligne": 40
+    }
+   ]
+  },
+  {
+   "id": "peau-tendue",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 26,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:33"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:49"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 10,
+     "y": 164,
+     "ligne": 34
+    }
+   ]
+  },
+  {
+   "id": "peau-tendue-profil",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 1,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:34"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:50"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 109,
+     "y": 106,
+     "ligne": 92
+    },
+    {
+     "x": 171,
+     "y": 139,
+     "ligne": 59
+    },
+    {
+     "x": 38,
+     "y": 153,
+     "ligne": 45
+    },
+    {
+     "x": 27,
+     "y": 171,
+     "ligne": 27
+    },
+    {
+     "x": 37,
+     "y": 176,
+     "ligne": 22
+    }
+   ]
+  },
+  {
+   "id": "enclume",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 25,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:35"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:51"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 180,
+     "y": 130,
+     "ligne": 68
+    },
+    {
+     "x": 34,
+     "y": 150,
+     "ligne": 48
+    },
+    {
+     "x": 53,
+     "y": 169,
+     "ligne": 29
+    }
+   ]
+  },
+  {
+   "id": "meule-a-aiguiser",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 21,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:65"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:81"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 175,
+     "y": 131,
+     "ligne": 67
+    },
+    {
+     "x": 176,
+     "y": 141,
+     "ligne": 57
+    },
+    {
+     "x": 32,
+     "y": 154,
+     "ligne": 44
+    },
+    {
+     "x": 48,
+     "y": 155,
+     "ligne": 43
+    }
+   ]
+  },
+  {
+   "id": "meule-a-aiguiser-2",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 24,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:66"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:82"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 24,
+     "y": 160,
+     "ligne": 38
+    },
+    {
+     "x": 23,
+     "y": 175,
+     "ligne": 23
+    }
+   ]
+  },
+  {
+   "id": "caisse",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:69"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:85"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 22,
+     "y": 154,
+     "ligne": 44
+    },
+    {
+     "x": 26,
+     "y": 173,
+     "ligne": 25
+    },
+    {
+     "x": 7,
+     "y": 186,
+     "ligne": 12
+    },
+    {
+     "x": 25,
+     "y": 190,
+     "ligne": 8
+    },
+    {
+     "x": 12,
+     "y": 197,
+     "ligne": 1
+    }
+   ]
+  },
+  {
+   "id": "coffre",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 21,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:71"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:87"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 14,
+     "y": 163,
+     "ligne": 35
+    }
+   ]
+  },
+  {
+   "id": "tabouret",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 46,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:63"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:79"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 169,
+     "y": 141,
+     "ligne": 57
+    },
+    {
+     "x": 181,
+     "y": 141,
+     "ligne": 57
+    },
+    {
+     "x": 24,
+     "y": 161,
+     "ligne": 37
+    }
+   ]
+  },
+  {
+   "id": "hache-sur-souche",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 1,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:76"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:92"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 73,
+     "y": 113,
+     "ligne": 85
+    },
+    {
+     "x": 84,
+     "y": 114,
+     "ligne": 84
+    },
+    {
+     "x": 64,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 93,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 56,
+     "y": 123,
+     "ligne": 75
+    },
+    {
+     "x": 49,
+     "y": 130,
+     "ligne": 68
+    },
+    {
+     "x": 45,
+     "y": 137,
+     "ligne": 61
+    },
+    {
+     "x": 61,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 131,
+     "y": 149,
+     "ligne": 49
+    },
+    {
+     "x": 120,
+     "y": 152,
+     "ligne": 46
+    },
+    {
+     "x": 107,
+     "y": 155,
+     "ligne": 43
+    },
+    {
+     "x": 24,
+     "y": 171,
+     "ligne": 27
+    },
+    {
+     "x": 3,
+     "y": 178,
+     "ligne": 20
+    },
+    {
+     "x": 100,
+     "y": 186,
+     "ligne": 12
+    },
+    {
+     "x": 84,
+     "y": 187,
+     "ligne": 11
+    }
+   ]
+  },
+  {
+   "id": "ratelier-haches",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 24,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:96"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:112"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 173,
+     "y": 131,
+     "ligne": 67
+    },
+    {
+     "x": 53,
+     "y": 157,
+     "ligne": 41
+    }
+   ]
+  },
+  {
+   "id": "ratelier-epees",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 24,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:97"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:113"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 47,
+     "y": 166,
+     "ligne": 32
+    }
+   ]
+  },
+  {
+   "id": "ratelier-bas",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 24,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:128"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:144"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 174,
+     "y": 131,
+     "ligne": 67
+    }
+   ]
+  },
+  {
+   "id": "caisse-drap",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 18,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:98",
+      "Fantasy_Outside_C:99"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:115"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 9,
+     "y": 126,
+     "ligne": 72
+    },
+    {
+     "x": 168,
+     "y": 140,
+     "ligne": 58
+    },
+    {
+     "x": 31,
+     "y": 148,
+     "ligne": 50
+    },
+    {
+     "x": 29,
+     "y": 152,
+     "ligne": 46
+    },
+    {
+     "x": 33,
+     "y": 155,
+     "ligne": 43
+    },
+    {
+     "x": 48,
+     "y": 159,
+     "ligne": 39
+    },
+    {
+     "x": 13,
+     "y": 162,
+     "ligne": 36
+    },
+    {
+     "x": 39,
+     "y": 168,
+     "ligne": 30
+    },
+    {
+     "x": 37,
+     "y": 179,
+     "ligne": 19
+    },
+    {
+     "x": 14,
+     "y": 181,
+     "ligne": 17
+    },
+    {
+     "x": 29,
+     "y": 182,
+     "ligne": 16,
+     "absentes": 1
+    },
+    {
+     "x": 17,
+     "y": 186,
+     "ligne": 12
+    },
+    {
+     "x": 24,
+     "y": 198,
+     "ligne": 0
+    }
+   ]
+  },
+  {
+   "id": "tonneau-et-sacs",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:100"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:116"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 9,
+     "y": 123,
+     "ligne": 75
+    },
+    {
+     "x": 169,
+     "y": 142,
+     "ligne": 56
+    },
+    {
+     "x": 23,
+     "y": 145,
+     "ligne": 53
+    },
+    {
+     "x": 34,
+     "y": 154,
+     "ligne": 44
+    },
+    {
+     "x": 52,
+     "y": 157,
+     "ligne": 41
+    },
+    {
+     "x": 20,
+     "y": 160,
+     "ligne": 38
+    },
+    {
+     "x": 40,
+     "y": 164,
+     "ligne": 34
+    },
+    {
+     "x": 24,
+     "y": 180,
+     "ligne": 18
+    },
+    {
+     "x": 13,
+     "y": 187,
+     "ligne": 11,
+     "absentes": 1
+    },
+    {
+     "x": 24,
+     "y": 196,
+     "ligne": 2
+    }
+   ]
+  },
+  {
+   "id": "caisse-ouverte",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:102"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:118"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 30,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 38,
+     "y": 169,
+     "ligne": 29
+    },
+    {
+     "x": 36,
+     "y": 180,
+     "ligne": 18
+    }
+   ]
+  },
+  {
+   "id": "caisse-couvercle",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:103"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:118",
+      "Fantasy_Outside_C:119"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 23,
+     "y": 146,
+     "ligne": 52
+    },
+    {
+     "x": 35,
+     "y": 155,
+     "ligne": 43
+    },
+    {
+     "x": 49,
+     "y": 158,
+     "ligne": 40
+    },
+    {
+     "x": 35,
+     "y": 163,
+     "ligne": 35
+    },
+    {
+     "x": 53,
+     "y": 174,
+     "ligne": 24
+    },
+    {
+     "x": 14,
+     "y": 182,
+     "ligne": 16
+    },
+    {
+     "x": 26,
+     "y": 182,
+     "ligne": 16
+    },
+    {
+     "x": 3,
+     "y": 186,
+     "ligne": 12
+    }
+   ]
+  },
+  {
+   "id": "tonneau-ouvert",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 24,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:131",
+      "Fantasy_Outside_C:163",
+      "Fantasy_Outside_C:164"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:147"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 181,
+     "y": 134,
+     "ligne": 64
+    },
+    {
+     "x": 53,
+     "y": 170,
+     "ligne": 28
+    },
+    {
+     "x": 39,
+     "y": 177,
+     "ligne": 21
+    }
+   ]
+  },
+  {
+   "id": "tonneau",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 24,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:132",
+      "Fantasy_Outside_C:229",
+      "Fantasy_Outside_C:230",
+      "Fantasy_Outside_C:244",
+      "Fantasy_Outside_C:245",
+      "Fantasy_Outside_C:246"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:147",
+      "Fantasy_Outside_C:148"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 101,
+     "y": 105,
+     "ligne": 93
+    },
+    {
+     "x": 103,
+     "y": 114,
+     "ligne": 84
+    },
+    {
+     "x": 9,
+     "y": 125,
+     "ligne": 73
+    },
+    {
+     "x": 10,
+     "y": 129,
+     "ligne": 69
+    },
+    {
+     "x": 11,
+     "y": 129,
+     "ligne": 69
+    },
+    {
+     "x": 176,
+     "y": 133,
+     "ligne": 65
+    },
+    {
+     "x": 177,
+     "y": 134,
+     "ligne": 64
+    },
+    {
+     "x": 176,
+     "y": 145,
+     "ligne": 53
+    },
+    {
+     "x": 176,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 177,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 41,
+     "y": 151,
+     "ligne": 47
+    },
+    {
+     "x": 41,
+     "y": 152,
+     "ligne": 46
+    },
+    {
+     "x": 48,
+     "y": 156,
+     "ligne": 42
+    },
+    {
+     "x": 48,
+     "y": 157,
+     "ligne": 41
+    },
+    {
+     "x": 53,
+     "y": 158,
+     "ligne": 40
+    },
+    {
+     "x": 35,
+     "y": 164,
+     "ligne": 34
+    },
+    {
+     "x": 47,
+     "y": 167,
+     "ligne": 31
+    },
+    {
+     "x": 26,
+     "y": 176,
+     "ligne": 22
+    },
+    {
+     "x": 26,
+     "y": 177,
+     "ligne": 21
+    },
+    {
+     "x": 26,
+     "y": 178,
+     "ligne": 20
+    },
+    {
+     "x": 30,
+     "y": 181,
+     "ligne": 17
+    }
+   ]
+  },
+  {
+   "id": "caisse-et-sac",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 23,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:133"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:149"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 11,
+     "y": 140,
+     "ligne": 58
+    },
+    {
+     "x": 169,
+     "y": 140,
+     "ligne": 58
+    },
+    {
+     "x": 29,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 53,
+     "y": 155,
+     "ligne": 43
+    },
+    {
+     "x": 15,
+     "y": 163,
+     "ligne": 35
+    },
+    {
+     "x": 33,
+     "y": 168,
+     "ligne": 30
+    },
+    {
+     "x": 18,
+     "y": 186,
+     "ligne": 12
+    }
+   ]
+  },
+  {
+   "id": "caisse-fermee",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 20,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:134"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:150"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 9,
+     "y": 124,
+     "ligne": 74
+    },
+    {
+     "x": 170,
+     "y": 140,
+     "ligne": 58
+    },
+    {
+     "x": 30,
+     "y": 148,
+     "ligne": 50
+    }
+   ]
+  },
+  {
+   "id": "caisse-remplie",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 22,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:135"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:151"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 12,
+     "y": 141,
+     "ligne": 57
+    },
+    {
+     "x": 176,
+     "y": 142,
+     "ligne": 56
+    },
+    {
+     "x": 0,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 41,
+     "y": 150,
+     "ligne": 48
+    },
+    {
+     "x": 49,
+     "y": 157,
+     "ligne": 41
+    },
+    {
+     "x": 20,
+     "y": 159,
+     "ligne": 39
+    },
+    {
+     "x": 44,
+     "y": 168,
+     "ligne": 30
+    },
+    {
+     "x": 13,
+     "y": 174,
+     "ligne": 24
+    },
+    {
+     "x": 39,
+     "y": 176,
+     "ligne": 22
+    },
+    {
+     "x": 26,
+     "y": 186,
+     "ligne": 12
+    }
+   ]
+  },
+  {
+   "id": "roue",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 40,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:142"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:158"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 127,
+     "y": 112,
+     "ligne": 86
+    },
+    {
+     "x": 48,
+     "y": 153,
+     "ligne": 45
+    },
+    {
+     "x": 52,
+     "y": 169,
+     "ligne": 29
+    },
+    {
+     "x": 26,
+     "y": 174,
+     "ligne": 24
+    }
+   ]
+  },
+  {
+   "id": "planches-dressees",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 32,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:127"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:143"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 108,
+     "y": 101,
+     "ligne": 97
+    },
+    {
+     "x": 45,
+     "y": 161,
+     "ligne": 37
+    },
+    {
+     "x": 4,
+     "y": 178,
+     "ligne": 20
+    }
+   ]
+  },
+  {
+   "id": "mannequin",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 18,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:160",
+      "Fantasy_Outside_C:192"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:176"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 64,
+     "y": 123,
+     "ligne": 75
+    },
+    {
+     "x": 74,
+     "y": 123,
+     "ligne": 75
+    },
+    {
+     "x": 114,
+     "y": 124,
+     "ligne": 74
+    },
+    {
+     "x": 87,
+     "y": 126,
+     "ligne": 72
+    },
+    {
+     "x": 69,
+     "y": 129,
+     "ligne": 69
+    },
+    {
+     "x": 108,
+     "y": 129,
+     "ligne": 69
+    },
+    {
+     "x": 80,
+     "y": 131,
+     "ligne": 67
+    },
+    {
+     "x": 94,
+     "y": 133,
+     "ligne": 65
+    },
+    {
+     "x": 120,
+     "y": 133,
+     "ligne": 65
+    },
+    {
+     "x": 56,
+     "y": 139,
+     "ligne": 59
+    },
+    {
+     "x": 75,
+     "y": 139,
+     "ligne": 59
+    },
+    {
+     "x": 113,
+     "y": 139,
+     "ligne": 59
+    },
+    {
+     "x": 90,
+     "y": 140,
+     "ligne": 58
+    },
+    {
+     "x": 101,
+     "y": 144,
+     "ligne": 54
+    },
+    {
+     "x": 121,
+     "y": 144,
+     "ligne": 54
+    },
+    {
+     "x": 67,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 86,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 41,
+     "y": 149,
+     "ligne": 49
+    },
+    {
+     "x": 98,
+     "y": 151,
+     "ligne": 47
+    },
+    {
+     "x": 73,
+     "y": 154,
+     "ligne": 44
+    },
+    {
+     "x": 84,
+     "y": 157,
+     "ligne": 41
+    },
+    {
+     "x": 91,
+     "y": 161,
+     "ligne": 37
+    },
+    {
+     "x": 74,
+     "y": 165,
+     "ligne": 33
+    },
+    {
+     "x": 65,
+     "y": 168,
+     "ligne": 30
+    },
+    {
+     "x": 97,
+     "y": 170,
+     "ligne": 28
+    },
+    {
+     "x": 50,
+     "y": 174,
+     "ligne": 24
+    },
+    {
+     "x": 86,
+     "y": 174,
+     "ligne": 24
+    },
+    {
+     "x": 97,
+     "y": 179,
+     "ligne": 19
+    },
+    {
+     "x": 75,
+     "y": 181,
+     "ligne": 17
+    },
+    {
+     "x": 62,
+     "y": 182,
+     "ligne": 16
+    },
+    {
+     "x": 87,
+     "y": 182,
+     "ligne": 16
+    },
+    {
+     "x": 49,
+     "y": 191,
+     "ligne": 7
+    },
+    {
+     "x": 76,
+     "y": 193,
+     "ligne": 5
+    },
+    {
+     "x": 63,
+     "y": 195,
+     "ligne": 3
+    },
+    {
+     "x": 38,
+     "y": 196,
+     "ligne": 2
+    }
+   ]
+  },
+  {
+   "id": "cible",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 26,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:161",
+      "Fantasy_Outside_C:162"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:177"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 172,
+     "y": 131,
+     "ligne": 67
+    },
+    {
+     "x": 3,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 44,
+     "y": 161,
+     "ligne": 37
+    }
+   ]
+  },
+  {
+   "id": "sacs",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 25,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:165"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:181"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 12,
+     "y": 129,
+     "ligne": 69
+    },
+    {
+     "x": 173,
+     "y": 143,
+     "ligne": 55
+    },
+    {
+     "x": 26,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 33,
+     "y": 149,
+     "ligne": 49
+    },
+    {
+     "x": 1,
+     "y": 151,
+     "ligne": 47
+    },
+    {
+     "x": 18,
+     "y": 163,
+     "ligne": 35
+    },
+    {
+     "x": 36,
+     "y": 165,
+     "ligne": 33
+    },
+    {
+     "x": 19,
+     "y": 175,
+     "ligne": 23
+    },
+    {
+     "x": 3,
+     "y": 198,
+     "ligne": 0
+    }
+   ]
+  },
+  {
+   "id": "sacs-2",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 31,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:166"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:182"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 174,
+     "y": 143,
+     "ligne": 55
+    },
+    {
+     "x": 27,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 34,
+     "y": 149,
+     "ligne": 49
+    },
+    {
+     "x": 2,
+     "y": 151,
+     "ligne": 47
+    },
+    {
+     "x": 19,
+     "y": 163,
+     "ligne": 35
+    },
+    {
+     "x": 37,
+     "y": 165,
+     "ligne": 33
+    },
+    {
+     "x": 20,
+     "y": 175,
+     "ligne": 23
+    },
+    {
+     "x": 4,
+     "y": 198,
+     "ligne": 0
+    }
+   ]
+  },
+  {
+   "id": "tombe-croix",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 12,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:171"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:186",
+      "Fantasy_Outside_C:187",
+      "Fantasy_Outside_C:202"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 22,
+     "y": 114,
+     "ligne": 84
+    },
+    {
+     "x": 19,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 20,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 22,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 17,
+     "y": 118,
+     "ligne": 80
+    },
+    {
+     "x": 20,
+     "y": 118,
+     "ligne": 80
+    },
+    {
+     "x": 21,
+     "y": 118,
+     "ligne": 80
+    },
+    {
+     "x": 11,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 14,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 16,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 17,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 20,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 22,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 23,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 12,
+     "y": 122,
+     "ligne": 76
+    },
+    {
+     "x": 13,
+     "y": 122,
+     "ligne": 76
+    },
+    {
+     "x": 15,
+     "y": 122,
+     "ligne": 76
+    },
+    {
+     "x": 17,
+     "y": 122,
+     "ligne": 76
+    },
+    {
+     "x": 19,
+     "y": 122,
+     "ligne": 76
+    },
+    {
+     "x": 20,
+     "y": 122,
+     "ligne": 76
+    },
+    {
+     "x": 22,
+     "y": 122,
+     "ligne": 76
+    },
+    {
+     "x": 11,
+     "y": 124,
+     "ligne": 74
+    },
+    {
+     "x": 14,
+     "y": 124,
+     "ligne": 74
+    },
+    {
+     "x": 15,
+     "y": 124,
+     "ligne": 74
+    },
+    {
+     "x": 16,
+     "y": 124,
+     "ligne": 74
+    },
+    {
+     "x": 20,
+     "y": 124,
+     "ligne": 74
+    },
+    {
+     "x": 21,
+     "y": 124,
+     "ligne": 74
+    },
+    {
+     "x": 24,
+     "y": 124,
+     "ligne": 74
+    }
+   ]
+  },
+  {
+   "id": "tombe-stele",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 14,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:172",
+      "Fantasy_Outside_C:203"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:188",
+      "Fantasy_Outside_C:204"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 21,
+     "y": 114,
+     "ligne": 84
+    },
+    {
+     "x": 21,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 18,
+     "y": 118,
+     "ligne": 80
+    },
+    {
+     "x": 19,
+     "y": 118,
+     "ligne": 80
+    },
+    {
+     "x": 12,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 13,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 18,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 21,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 14,
+     "y": 122,
+     "ligne": 76
+    },
+    {
+     "x": 16,
+     "y": 122,
+     "ligne": 76
+    },
+    {
+     "x": 21,
+     "y": 122,
+     "ligne": 76
+    },
+    {
+     "x": 24,
+     "y": 122,
+     "ligne": 76
+    },
+    {
+     "x": 12,
+     "y": 124,
+     "ligne": 74
+    },
+    {
+     "x": 13,
+     "y": 124,
+     "ligne": 74
+    },
+    {
+     "x": 19,
+     "y": 124,
+     "ligne": 74
+    },
+    {
+     "x": 22,
+     "y": 124,
+     "ligne": 74
+    },
+    {
+     "x": 23,
+     "y": 124,
+     "ligne": 74
+    }
+   ]
+  },
+  {
+   "id": "tonneaux-couches",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 36,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:211"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:227"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 180,
+     "y": 133,
+     "ligne": 65
+    },
+    {
+     "x": 11,
+     "y": 140,
+     "ligne": 58
+    },
+    {
+     "x": 175,
+     "y": 140,
+     "ligne": 58
+    },
+    {
+     "x": 40,
+     "y": 153,
+     "ligne": 45
+    },
+    {
+     "x": 49,
+     "y": 154,
+     "ligne": 44
+    },
+    {
+     "x": 29,
+     "y": 155,
+     "ligne": 43
+    },
+    {
+     "x": 11,
+     "y": 163,
+     "ligne": 35
+    },
+    {
+     "x": 35,
+     "y": 169,
+     "ligne": 29
+    },
+    {
+     "x": 45,
+     "y": 169,
+     "ligne": 29
+    },
+    {
+     "x": 19,
+     "y": 178,
+     "ligne": 20,
+     "absentes": 1
+    },
+    {
+     "x": 25,
+     "y": 192,
+     "ligne": 6
+    },
+    {
+     "x": 13,
+     "y": 195,
+     "ligne": 3
+    }
+   ]
+  },
+  {
+   "id": "tonneau-et-caisse",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 21,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:212"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:228"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 181,
+     "y": 133,
+     "ligne": 65
+    },
+    {
+     "x": 12,
+     "y": 140,
+     "ligne": 58
+    },
+    {
+     "x": 176,
+     "y": 140,
+     "ligne": 58
+    },
+    {
+     "x": 0,
+     "y": 146,
+     "ligne": 52
+    },
+    {
+     "x": 41,
+     "y": 153,
+     "ligne": 45
+    },
+    {
+     "x": 48,
+     "y": 154,
+     "ligne": 44
+    },
+    {
+     "x": 30,
+     "y": 155,
+     "ligne": 43
+    },
+    {
+     "x": 10,
+     "y": 163,
+     "ligne": 35
+    },
+    {
+     "x": 36,
+     "y": 169,
+     "ligne": 29
+    },
+    {
+     "x": 44,
+     "y": 169,
+     "ligne": 29
+    },
+    {
+     "x": 50,
+     "y": 172,
+     "ligne": 26
+    },
+    {
+     "x": 20,
+     "y": 178,
+     "ligne": 20,
+     "absentes": 1
+    },
+    {
+     "x": 26,
+     "y": 192,
+     "ligne": 6
+    },
+    {
+     "x": 14,
+     "y": 195,
+     "ligne": 3
+    }
+   ]
+  },
+  {
+   "id": "panneau-affichage",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 31,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:208"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:240"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 174,
+     "y": 139,
+     "ligne": 59
+    },
+    {
+     "x": 52,
+     "y": 153,
+     "ligne": 45
+    },
+    {
+     "x": 39,
+     "y": 165,
+     "ligne": 33
+    }
+   ]
+  },
+  {
+   "id": "panneau-direction",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_C:225",
+      "Fantasy_Outside_C:226",
+      "Fantasy_Outside_C:241"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_C:242",
+      "Fantasy_Outside_C:243"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 120,
+     "y": 85,
+     "ligne": 113
+    },
+    {
+     "x": 58,
+     "y": 88,
+     "ligne": 110
+    },
+    {
+     "x": 101,
+     "y": 123,
+     "ligne": 75
+    },
+    {
+     "x": 58,
+     "y": 131,
+     "ligne": 67
+    },
+    {
+     "x": 38,
+     "y": 133,
+     "ligne": 65
+    },
+    {
+     "x": 158,
+     "y": 139,
+     "ligne": 59
+    },
+    {
+     "x": 115,
+     "y": 148,
+     "ligne": 50
+    },
+    {
+     "x": 78,
+     "y": 157,
+     "ligne": 41
+    },
+    {
+     "x": 78,
+     "y": 169,
+     "ligne": 29
+    }
+   ]
+  },
+  {
+   "id": "cheminee-fumante-haute",
+   "pose": "toit",
+   "largeur": 1,
+   "hauteur": 4,
+   "lignePieds": 3,
+   "piedsPx": 2,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Chimney:0",
+      "Fantasy_Chimney:2",
+      "Fantasy_Chimney:4",
+      "Fantasy_Chimney:6"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Chimney:12",
+      "Fantasy_Chimney:14",
+      "Fantasy_Chimney:16",
+      "Fantasy_Chimney:18"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Chimney:24",
+      "Fantasy_Chimney:26",
+      "Fantasy_Chimney:28",
+      "Fantasy_Chimney:30"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 3,
+     "tuiles": [
+      "Fantasy_Outside_B:178",
+      "Fantasy_Outside_B:179",
+      "Fantasy_Outside_B:180",
+      "Fantasy_Outside_B:181",
+      "Fantasy_Outside_B:182"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 112,
+     "y": 95,
+     "ligne": 101
+    },
+    {
+     "x": 124,
+     "y": 106,
+     "ligne": 90
+    },
+    {
+     "x": 102,
+     "y": 108,
+     "ligne": 88
+    },
+    {
+     "x": 169,
+     "y": 123,
+     "ligne": 73
+    },
+    {
+     "x": 3,
+     "y": 127,
+     "ligne": 69
+    },
+    {
+     "x": 1,
+     "y": 133,
+     "ligne": 63
+    },
+    {
+     "x": 6,
+     "y": 140,
+     "ligne": 56
+    },
+    {
+     "x": 24,
+     "y": 148,
+     "ligne": 48
+    },
+    {
+     "x": 56,
+     "y": 150,
+     "ligne": 46
+    },
+    {
+     "x": 1,
+     "y": 151,
+     "ligne": 45
+    },
+    {
+     "x": 15,
+     "y": 153,
+     "ligne": 43
+    },
+    {
+     "x": 27,
+     "y": 155,
+     "ligne": 41
+    },
+    {
+     "x": 39,
+     "y": 157,
+     "ligne": 39
+    },
+    {
+     "x": 3,
+     "y": 158,
+     "ligne": 38
+    },
+    {
+     "x": 51,
+     "y": 161,
+     "ligne": 35
+    },
+    {
+     "x": 25,
+     "y": 162,
+     "ligne": 34
+    },
+    {
+     "x": 1,
+     "y": 164,
+     "ligne": 32
+    },
+    {
+     "x": 20,
+     "y": 167,
+     "ligne": 29
+    },
+    {
+     "x": 6,
+     "y": 172,
+     "ligne": 24
+    },
+    {
+     "x": 16,
+     "y": 177,
+     "ligne": 19
+    },
+    {
+     "x": 30,
+     "y": 181,
+     "ligne": 15
+    },
+    {
+     "x": 13,
+     "y": 186,
+     "ligne": 10
+    },
+    {
+     "x": 6,
+     "y": 190,
+     "ligne": 6
+    },
+    {
+     "x": 19,
+     "y": 194,
+     "ligne": 2
+    }
+   ]
+  },
+  {
+   "id": "cheminee-fumante",
+   "pose": "toit",
+   "largeur": 1,
+   "hauteur": 3,
+   "lignePieds": 2,
+   "piedsPx": 0,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Chimney:0",
+      "Fantasy_Chimney:2",
+      "Fantasy_Chimney:4",
+      "Fantasy_Chimney:6"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Chimney:12",
+      "Fantasy_Chimney:14",
+      "Fantasy_Chimney:16",
+      "Fantasy_Chimney:18"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Fantasy_Chimney:24",
+      "Fantasy_Chimney:26",
+      "Fantasy_Chimney:28",
+      "Fantasy_Chimney:30"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 95,
+     "y": 104,
+     "ligne": 93
+    },
+    {
+     "x": 47,
+     "y": 144,
+     "ligne": 53
+    },
+    {
+     "x": 33,
+     "y": 171,
+     "ligne": 26,
+     "absentes": 1
+    },
+    {
+     "x": 8,
+     "y": 179,
+     "ligne": 18,
+     "absentes": 1
+    }
+   ]
+  },
+  {
+   "id": "cheminee-haute",
+   "pose": "toit",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 2,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Fantasy_Outside_B:162",
+      "Fantasy_Outside_B:163",
+      "Fantasy_Outside_B:164",
+      "Fantasy_Outside_B:165",
+      "Fantasy_Outside_B:166",
+      "Fantasy_Outside_B:167"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Fantasy_Outside_B:178",
+      "Fantasy_Outside_B:179",
+      "Fantasy_Outside_B:180",
+      "Fantasy_Outside_B:181",
+      "Fantasy_Outside_B:182"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 94,
+     "y": 99,
+     "ligne": 99
+    },
+    {
+     "x": 98,
+     "y": 101,
+     "ligne": 97
+    },
+    {
+     "x": 121,
+     "y": 104,
+     "ligne": 94
+    },
+    {
+     "x": 166,
+     "y": 131,
+     "ligne": 67
+    },
+    {
+     "x": 9,
+     "y": 135,
+     "ligne": 63
+    },
+    {
+     "x": 4,
+     "y": 142,
+     "ligne": 56
+    },
+    {
+     "x": 8,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 18,
+     "y": 149,
+     "ligne": 49
+    },
+    {
+     "x": 6,
+     "y": 152,
+     "ligne": 46
+    },
+    {
+     "x": 45,
+     "y": 152,
+     "ligne": 46
+    },
+    {
+     "x": 10,
+     "y": 155,
+     "ligne": 43
+    },
+    {
+     "x": 32,
+     "y": 156,
+     "ligne": 42
+    },
+    {
+     "x": 23,
+     "y": 164,
+     "ligne": 34
+    },
+    {
+     "x": 9,
+     "y": 166,
+     "ligne": 32
+    },
+    {
+     "x": 16,
+     "y": 167,
+     "ligne": 31
+    },
+    {
+     "x": 57,
+     "y": 169,
+     "ligne": 29
+    },
+    {
+     "x": 14,
+     "y": 172,
+     "ligne": 26
+    },
+    {
+     "x": 4,
+     "y": 173,
+     "ligne": 25
+    },
+    {
+     "x": 43,
+     "y": 173,
+     "ligne": 25
+    },
+    {
+     "x": 8,
+     "y": 181,
+     "ligne": 17
+    },
+    {
+     "x": 16,
+     "y": 189,
+     "ligne": 9
+    },
+    {
+     "x": 24,
+     "y": 189,
+     "ligne": 9
+    }
+   ]
+  },
+  {
+   "id": "lucarne-bois",
+   "pose": "toit",
+   "largeur": 2,
+   "hauteur": 3,
+   "lignePieds": 2,
+   "piedsPx": 18,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:0"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:1"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:24"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:25"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Roof_Windows:48"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Roof_Windows:49"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 100,
+     "y": 101,
+     "ligne": 96
+    },
+    {
+     "x": 95,
+     "y": 107,
+     "ligne": 90
+    },
+    {
+     "x": 97,
+     "y": 107,
+     "ligne": 90
+    },
+    {
+     "x": 126,
+     "y": 108,
+     "ligne": 89
+    },
+    {
+     "x": 5,
+     "y": 129,
+     "ligne": 68
+    },
+    {
+     "x": 7,
+     "y": 129,
+     "ligne": 68
+    },
+    {
+     "x": 25,
+     "y": 141,
+     "ligne": 56
+    },
+    {
+     "x": 27,
+     "y": 141,
+     "ligne": 56
+    },
+    {
+     "x": 15,
+     "y": 149,
+     "ligne": 48
+    },
+    {
+     "x": 5,
+     "y": 160,
+     "ligne": 37
+    },
+    {
+     "x": 7,
+     "y": 160,
+     "ligne": 37
+    },
+    {
+     "x": 53,
+     "y": 163,
+     "ligne": 34
+    },
+    {
+     "x": 55,
+     "y": 163,
+     "ligne": 34
+    },
+    {
+     "x": 3,
+     "y": 180,
+     "ligne": 17
+    },
+    {
+     "x": 5,
+     "y": 180,
+     "ligne": 17
+    },
+    {
+     "x": 10,
+     "y": 188,
+     "ligne": 9
+    }
+   ]
+  },
+  {
+   "id": "lucarne-bois-eclairee",
+   "pose": "toit",
+   "largeur": 2,
+   "hauteur": 3,
+   "lignePieds": 2,
+   "piedsPx": 18,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:2"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:3"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:26"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:27"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Roof_Windows:50"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Roof_Windows:51"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 124,
+     "y": 99,
+     "ligne": 98
+    },
+    {
+     "x": 126,
+     "y": 99,
+     "ligne": 98
+    }
+   ]
+  },
+  {
+   "id": "lucarne-cintree",
+   "pose": "toit",
+   "largeur": 2,
+   "hauteur": 3,
+   "lignePieds": 2,
+   "piedsPx": 24,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:4"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:5"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:28"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:29"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Roof_Windows:52"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Roof_Windows:53"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 4,
+     "y": 147,
+     "ligne": 50
+    },
+    {
+     "x": 6,
+     "y": 147,
+     "ligne": 50
+    },
+    {
+     "x": 12,
+     "y": 167,
+     "ligne": 30
+    },
+    {
+     "x": 14,
+     "y": 167,
+     "ligne": 30
+    },
+    {
+     "x": 7,
+     "y": 189,
+     "ligne": 8
+    }
+   ]
+  },
+  {
+   "id": "lucarne-cintree-eclairee",
+   "pose": "toit",
+   "largeur": 2,
+   "hauteur": 3,
+   "lignePieds": 2,
+   "piedsPx": 24,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:6"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:7"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:30"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:31"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Roof_Windows:54"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Roof_Windows:55"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 4,
+     "y": 189,
+     "ligne": 8
+    }
+   ]
+  },
+  {
+   "id": "lucarne-ardoise",
+   "pose": "toit",
+   "largeur": 2,
+   "hauteur": 3,
+   "lignePieds": 2,
+   "piedsPx": 18,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:72"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:73"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:96"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:97"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Roof_Windows:120"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Roof_Windows:121"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 12,
+     "y": 131,
+     "ligne": 66
+    },
+    {
+     "x": 20,
+     "y": 131,
+     "ligne": 66
+    },
+    {
+     "x": 8,
+     "y": 142,
+     "ligne": 55,
+     "absentes": 1
+    },
+    {
+     "x": 48,
+     "y": 147,
+     "ligne": 50
+    },
+    {
+     "x": 50,
+     "y": 147,
+     "ligne": 50
+    },
+    {
+     "x": 52,
+     "y": 147,
+     "ligne": 50
+    },
+    {
+     "x": 3,
+     "y": 153,
+     "ligne": 44
+    },
+    {
+     "x": 27,
+     "y": 164,
+     "ligne": 33
+    },
+    {
+     "x": 8,
+     "y": 174,
+     "ligne": 23
+    },
+    {
+     "x": 32,
+     "y": 183,
+     "ligne": 14
+    },
+    {
+     "x": 21,
+     "y": 196,
+     "ligne": 1
+    }
+   ]
+  },
+  {
+   "id": "lucarne-bleue-eclairee",
+   "pose": "toit",
+   "largeur": 2,
+   "hauteur": 3,
+   "lignePieds": 2,
+   "piedsPx": 18,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:146"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:147"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:170"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:171"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Roof_Windows:194"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Roof_Windows:195"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 34,
+     "y": 172,
+     "ligne": 25
+    }
+   ]
+  },
+  {
+   "id": "lucarne-orange",
+   "pose": "toit",
+   "largeur": 2,
+   "hauteur": 3,
+   "lignePieds": 2,
+   "piedsPx": 18,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:216"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:217"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:240"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:241"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 2,
+     "tuiles": [
+      "Roof_Windows:264"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 2,
+     "tuiles": [
+      "Roof_Windows:265"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 3,
+     "y": 135,
+     "ligne": 62
+    },
+    {
+     "x": 26,
+     "y": 150,
+     "ligne": 47
+    },
+    {
+     "x": 14,
+     "y": 157,
+     "ligne": 40
+    },
+    {
+     "x": 16,
+     "y": 157,
+     "ligne": 40
+    },
+    {
+     "x": 18,
+     "y": 157,
+     "ligne": 40
+    },
+    {
+     "x": 3,
+     "y": 166,
+     "ligne": 31
+    },
+    {
+     "x": 44,
+     "y": 170,
+     "ligne": 27
+    },
+    {
+     "x": 46,
+     "y": 170,
+     "ligne": 27
+    },
+    {
+     "x": 48,
+     "y": 170,
+     "ligne": 27
+    },
+    {
+     "x": 18,
+     "y": 179,
+     "ligne": 18
+    },
+    {
+     "x": 21,
+     "y": 179,
+     "ligne": 18
+    },
+    {
+     "x": 18,
+     "y": 189,
+     "ligne": 8
+    },
+    {
+     "x": 6,
+     "y": 196,
+     "ligne": 1
+    },
+    {
+     "x": 8,
+     "y": 196,
+     "ligne": 1
+    },
+    {
+     "x": 10,
+     "y": 196,
+     "ligne": 1
+    }
+   ]
+  },
+  {
+   "id": "lucarne-profil-bois",
+   "pose": "toit",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 33,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:32"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:33"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:56"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 1,
+     "y": 142,
+     "ligne": 56
+    },
+    {
+     "x": 1,
+     "y": 173,
+     "ligne": 25
+    },
+    {
+     "x": 40,
+     "y": 173,
+     "ligne": 25
+    }
+   ]
+  },
+  {
+   "id": "lucarne-profil-ardoise-gauche",
+   "pose": "toit",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 33,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:100"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:101"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:124"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 14,
+     "y": 129,
+     "ligne": 69
+    },
+    {
+     "x": 14,
+     "y": 134,
+     "ligne": 64
+    },
+    {
+     "x": 14,
+     "y": 136,
+     "ligne": 62
+    },
+    {
+     "x": 44,
+     "y": 149,
+     "ligne": 49
+    },
+    {
+     "x": 54,
+     "y": 149,
+     "ligne": 49
+    },
+    {
+     "x": 44,
+     "y": 152,
+     "ligne": 46,
+     "absentes": 1
+    },
+    {
+     "x": 54,
+     "y": 152,
+     "ligne": 46
+    },
+    {
+     "x": 44,
+     "y": 155,
+     "ligne": 43
+    },
+    {
+     "x": 54,
+     "y": 155,
+     "ligne": 43
+    },
+    {
+     "x": 3,
+     "y": 192,
+     "ligne": 6
+    }
+   ]
+  },
+  {
+   "id": "lucarne-profil-ardoise-droite",
+   "pose": "toit",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 33,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:102"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:103"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:127"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 18,
+     "y": 129,
+     "ligne": 69
+    },
+    {
+     "x": 18,
+     "y": 134,
+     "ligne": 64
+    },
+    {
+     "x": 166,
+     "y": 134,
+     "ligne": 64
+    },
+    {
+     "x": 18,
+     "y": 136,
+     "ligne": 62
+    },
+    {
+     "x": 46,
+     "y": 149,
+     "ligne": 49
+    },
+    {
+     "x": 56,
+     "y": 149,
+     "ligne": 49,
+     "absentes": 1
+    },
+    {
+     "x": 46,
+     "y": 152,
+     "ligne": 46
+    },
+    {
+     "x": 56,
+     "y": 152,
+     "ligne": 46
+    },
+    {
+     "x": 12,
+     "y": 154,
+     "ligne": 44
+    },
+    {
+     "x": 46,
+     "y": 155,
+     "ligne": 43
+    },
+    {
+     "x": 56,
+     "y": 155,
+     "ligne": 43
+    },
+    {
+     "x": 12,
+     "y": 156,
+     "ligne": 42
+    },
+    {
+     "x": 10,
+     "y": 181,
+     "ligne": 17
+    }
+   ]
+  },
+  {
+   "id": "lucarne-profil-bleue",
+   "pose": "toit",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 30,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:172"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:173"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:196"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 0,
+     "y": 129,
+     "ligne": 69
+    },
+    {
+     "x": 0,
+     "y": 160,
+     "ligne": 38
+    },
+    {
+     "x": 48,
+     "y": 163,
+     "ligne": 35
+    },
+    {
+     "x": 20,
+     "y": 164,
+     "ligne": 34
+    },
+    {
+     "x": 21,
+     "y": 190,
+     "ligne": 8
+    }
+   ]
+  },
+  {
+   "id": "lucarne-profil-orange-gauche",
+   "pose": "toit",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 32,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:244"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:245"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:268"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 6,
+     "y": 135,
+     "ligne": 63
+    },
+    {
+     "x": 6,
+     "y": 154,
+     "ligne": 44
+    },
+    {
+     "x": 6,
+     "y": 166,
+     "ligne": 32
+    },
+    {
+     "x": 54,
+     "y": 169,
+     "ligne": 29
+    },
+    {
+     "x": 14,
+     "y": 174,
+     "ligne": 24
+    }
+   ]
+  },
+  {
+   "id": "lucarne-profil-orange-droite",
+   "pose": "toit",
+   "largeur": 2,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 32,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:246"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 0,
+     "tuiles": [
+      "Roof_Windows:247"
+     ]
+    },
+    {
+     "dx": 1,
+     "dy": 1,
+     "tuiles": [
+      "Roof_Windows:271"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 8,
+     "y": 152,
+     "ligne": 46
+    },
+    {
+     "x": 8,
+     "y": 154,
+     "ligne": 44
+    },
+    {
+     "x": 34,
+     "y": 157,
+     "ligne": 41
+    },
+    {
+     "x": 16,
+     "y": 172,
+     "ligne": 26
+    },
+    {
+     "x": 16,
+     "y": 174,
+     "ligne": 24
+    },
+    {
+     "x": 1,
+     "y": 190,
+     "ligne": 8
+    }
+   ]
+  },
+  {
+   "id": "fleur-bleue",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 18,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Decoration_Vegetation:72"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Decoration_Vegetation:84"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 84,
+     "y": 109,
+     "ligne": 89
+    },
+    {
+     "x": 75,
+     "y": 111,
+     "ligne": 87
+    },
+    {
+     "x": 148,
+     "y": 112,
+     "ligne": 86
+    },
+    {
+     "x": 81,
+     "y": 113,
+     "ligne": 85
+    },
+    {
+     "x": 158,
+     "y": 113,
+     "ligne": 85
+    },
+    {
+     "x": 63,
+     "y": 114,
+     "ligne": 84
+    },
+    {
+     "x": 73,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 91,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 96,
+     "y": 119,
+     "ligne": 79
+    },
+    {
+     "x": 51,
+     "y": 121,
+     "ligne": 77
+    },
+    {
+     "x": 56,
+     "y": 128,
+     "ligne": 70
+    },
+    {
+     "x": 137,
+     "y": 131,
+     "ligne": 67
+    },
+    {
+     "x": 139,
+     "y": 149,
+     "ligne": 49
+    },
+    {
+     "x": 158,
+     "y": 153,
+     "ligne": 45
+    }
+   ]
+  },
+  {
+   "id": "fleur-bleue-rouge",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 18,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Decoration_Vegetation:78"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Decoration_Vegetation:90"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 197,
+     "y": 55,
+     "ligne": 143
+    },
+    {
+     "x": 176,
+     "y": 62,
+     "ligne": 136
+    },
+    {
+     "x": 194,
+     "y": 63,
+     "ligne": 135
+    },
+    {
+     "x": 191,
+     "y": 73,
+     "ligne": 125
+    },
+    {
+     "x": 184,
+     "y": 81,
+     "ligne": 117
+    },
+    {
+     "x": 173,
+     "y": 83,
+     "ligne": 115
+    },
+    {
+     "x": 193,
+     "y": 97,
+     "ligne": 101
+    },
+    {
+     "x": 192,
+     "y": 106,
+     "ligne": 92
+    },
+    {
+     "x": 172,
+     "y": 107,
+     "ligne": 91
+    },
+    {
+     "x": 190,
+     "y": 117,
+     "ligne": 81
+    },
+    {
+     "x": 191,
+     "y": 125,
+     "ligne": 73
+    }
+   ]
+  },
+  {
+   "id": "fleur-bleue-2",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 28,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Decoration_Vegetation:96"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Decoration_Vegetation:108"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 157,
+     "y": 109,
+     "ligne": 89
+    },
+    {
+     "x": 55,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 143,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 127,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 56,
+     "y": 121,
+     "ligne": 77
+    },
+    {
+     "x": 162,
+     "y": 122,
+     "ligne": 76
+    },
+    {
+     "x": 144,
+     "y": 124,
+     "ligne": 74
+    },
+    {
+     "x": 148,
+     "y": 128,
+     "ligne": 70
+    },
+    {
+     "x": 47,
+     "y": 130,
+     "ligne": 68
+    },
+    {
+     "x": 134,
+     "y": 130,
+     "ligne": 68
+    },
+    {
+     "x": 159,
+     "y": 130,
+     "ligne": 68
+    },
+    {
+     "x": 130,
+     "y": 138,
+     "ligne": 60
+    },
+    {
+     "x": 149,
+     "y": 142,
+     "ligne": 56
+    },
+    {
+     "x": 138,
+     "y": 147,
+     "ligne": 51
+    },
+    {
+     "x": 156,
+     "y": 151,
+     "ligne": 47
+    },
+    {
+     "x": 163,
+     "y": 156,
+     "ligne": 42
+    }
+   ]
+  },
+  {
+   "id": "fleur-bleue-2-rouge",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 28,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Decoration_Vegetation:102"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Decoration_Vegetation:114"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 190,
+     "y": 54,
+     "ligne": 144
+    },
+    {
+     "x": 180,
+     "y": 64,
+     "ligne": 134
+    },
+    {
+     "x": 197,
+     "y": 71,
+     "ligne": 127
+    },
+    {
+     "x": 180,
+     "y": 81,
+     "ligne": 117
+    },
+    {
+     "x": 171,
+     "y": 85,
+     "ligne": 113
+    },
+    {
+     "x": 190,
+     "y": 90,
+     "ligne": 108
+    },
+    {
+     "x": 198,
+     "y": 92,
+     "ligne": 106
+    },
+    {
+     "x": 190,
+     "y": 100,
+     "ligne": 98
+    },
+    {
+     "x": 195,
+     "y": 105,
+     "ligne": 93
+    },
+    {
+     "x": 173,
+     "y": 109,
+     "ligne": 89
+    },
+    {
+     "x": 199,
+     "y": 118,
+     "ligne": 80
+    },
+    {
+     "x": 187,
+     "y": 120,
+     "ligne": 78
+    },
+    {
+     "x": 191,
+     "y": 121,
+     "ligne": 77
+    }
+   ]
+  },
+  {
+   "id": "herbes",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 17,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Decoration_Vegetation:120"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Decoration_Vegetation:132"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 71,
+     "y": 113,
+     "ligne": 85
+    },
+    {
+     "x": 87,
+     "y": 114,
+     "ligne": 84
+    },
+    {
+     "x": 48,
+     "y": 144,
+     "ligne": 54
+    }
+   ]
+  },
+  {
+   "id": "herbes-rouge",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 17,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Decoration_Vegetation:126"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Decoration_Vegetation:138"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 194,
+     "y": 50,
+     "ligne": 148
+    },
+    {
+     "x": 195,
+     "y": 53,
+     "ligne": 145
+    },
+    {
+     "x": 199,
+     "y": 53,
+     "ligne": 145
+    },
+    {
+     "x": 191,
+     "y": 56,
+     "ligne": 142
+    },
+    {
+     "x": 194,
+     "y": 58,
+     "ligne": 140
+    },
+    {
+     "x": 172,
+     "y": 61,
+     "ligne": 137
+    },
+    {
+     "x": 186,
+     "y": 62,
+     "ligne": 136
+    },
+    {
+     "x": 174,
+     "y": 63,
+     "ligne": 135
+    },
+    {
+     "x": 195,
+     "y": 64,
+     "ligne": 134
+    },
+    {
+     "x": 199,
+     "y": 65,
+     "ligne": 133
+    },
+    {
+     "x": 192,
+     "y": 67,
+     "ligne": 131
+    },
+    {
+     "x": 189,
+     "y": 70,
+     "ligne": 128
+    },
+    {
+     "x": 196,
+     "y": 71,
+     "ligne": 127
+    },
+    {
+     "x": 192,
+     "y": 75,
+     "ligne": 123
+    },
+    {
+     "x": 199,
+     "y": 77,
+     "ligne": 121
+    },
+    {
+     "x": 188,
+     "y": 79,
+     "ligne": 119
+    },
+    {
+     "x": 182,
+     "y": 81,
+     "ligne": 117
+    },
+    {
+     "x": 171,
+     "y": 82,
+     "ligne": 116
+    },
+    {
+     "x": 195,
+     "y": 82,
+     "ligne": 116
+    },
+    {
+     "x": 176,
+     "y": 83,
+     "ligne": 115
+    },
+    {
+     "x": 190,
+     "y": 87,
+     "ligne": 111
+    },
+    {
+     "x": 196,
+     "y": 88,
+     "ligne": 110
+    },
+    {
+     "x": 194,
+     "y": 92,
+     "ligne": 106
+    },
+    {
+     "x": 199,
+     "y": 92,
+     "ligne": 106
+    },
+    {
+     "x": 191,
+     "y": 97,
+     "ligne": 101
+    },
+    {
+     "x": 195,
+     "y": 100,
+     "ligne": 98
+    },
+    {
+     "x": 199,
+     "y": 102,
+     "ligne": 96
+    },
+    {
+     "x": 175,
+     "y": 106,
+     "ligne": 92
+    },
+    {
+     "x": 197,
+     "y": 107,
+     "ligne": 91
+    },
+    {
+     "x": 173,
+     "y": 108,
+     "ligne": 90
+    },
+    {
+     "x": 190,
+     "y": 108,
+     "ligne": 90
+    },
+    {
+     "x": 193,
+     "y": 112,
+     "ligne": 86
+    },
+    {
+     "x": 188,
+     "y": 115,
+     "ligne": 83
+    },
+    {
+     "x": 192,
+     "y": 117,
+     "ligne": 81
+    },
+    {
+     "x": 198,
+     "y": 117,
+     "ligne": 81
+    },
+    {
+     "x": 196,
+     "y": 122,
+     "ligne": 76
+    },
+    {
+     "x": 189,
+     "y": 124,
+     "ligne": 74
+    },
+    {
+     "x": 193,
+     "y": 126,
+     "ligne": 72
+    }
+   ]
+  },
+  {
+   "id": "herbes-2",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 17,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Decoration_Vegetation:168"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Decoration_Vegetation:180"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 78,
+     "y": 109,
+     "ligne": 89
+    },
+    {
+     "x": 85,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 96,
+     "y": 121,
+     "ligne": 77
+    },
+    {
+     "x": 46,
+     "y": 138,
+     "ligne": 60
+    }
+   ]
+  },
+  {
+   "id": "herbes-2-rouge",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 17,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Decoration_Vegetation:174"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Decoration_Vegetation:186"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 198,
+     "y": 51,
+     "ligne": 147
+    },
+    {
+     "x": 192,
+     "y": 52,
+     "ligne": 146
+    },
+    {
+     "x": 198,
+     "y": 56,
+     "ligne": 142
+    },
+    {
+     "x": 197,
+     "y": 59,
+     "ligne": 139
+    },
+    {
+     "x": 175,
+     "y": 61,
+     "ligne": 137
+    },
+    {
+     "x": 188,
+     "y": 61,
+     "ligne": 137
+    },
+    {
+     "x": 191,
+     "y": 62,
+     "ligne": 136
+    },
+    {
+     "x": 170,
+     "y": 63,
+     "ligne": 135
+    },
+    {
+     "x": 181,
+     "y": 63,
+     "ligne": 135
+    },
+    {
+     "x": 179,
+     "y": 65,
+     "ligne": 133
+    },
+    {
+     "x": 187,
+     "y": 65,
+     "ligne": 133
+    },
+    {
+     "x": 190,
+     "y": 71,
+     "ligne": 127
+    },
+    {
+     "x": 199,
+     "y": 71,
+     "ligne": 127
+    },
+    {
+     "x": 194,
+     "y": 75,
+     "ligne": 123
+    },
+    {
+     "x": 186,
+     "y": 79,
+     "ligne": 119
+    },
+    {
+     "x": 192,
+     "y": 81,
+     "ligne": 117
+    },
+    {
+     "x": 196,
+     "y": 84,
+     "ligne": 114
+    },
+    {
+     "x": 199,
+     "y": 87,
+     "ligne": 111
+    },
+    {
+     "x": 189,
+     "y": 88,
+     "ligne": 110
+    },
+    {
+     "x": 196,
+     "y": 90,
+     "ligne": 108
+    },
+    {
+     "x": 190,
+     "y": 93,
+     "ligne": 105
+    },
+    {
+     "x": 195,
+     "y": 96,
+     "ligne": 102
+    },
+    {
+     "x": 191,
+     "y": 99,
+     "ligne": 99
+    },
+    {
+     "x": 193,
+     "y": 102,
+     "ligne": 96
+    },
+    {
+     "x": 196,
+     "y": 103,
+     "ligne": 95
+    },
+    {
+     "x": 191,
+     "y": 105,
+     "ligne": 93
+    },
+    {
+     "x": 174,
+     "y": 107,
+     "ligne": 91
+    },
+    {
+     "x": 177,
+     "y": 107,
+     "ligne": 91
+    },
+    {
+     "x": 193,
+     "y": 107,
+     "ligne": 91
+    },
+    {
+     "x": 196,
+     "y": 109,
+     "ligne": 89
+    },
+    {
+     "x": 198,
+     "y": 112,
+     "ligne": 86
+    },
+    {
+     "x": 190,
+     "y": 114,
+     "ligne": 84
+    },
+    {
+     "x": 188,
+     "y": 117,
+     "ligne": 81
+    },
+    {
+     "x": 193,
+     "y": 117,
+     "ligne": 81
+    },
+    {
+     "x": 196,
+     "y": 118,
+     "ligne": 80
+    },
+    {
+     "x": 194,
+     "y": 121,
+     "ligne": 77
+    },
+    {
+     "x": 196,
+     "y": 125,
+     "ligne": 73
+    },
+    {
+     "x": 188,
+     "y": 126,
+     "ligne": 72
+    }
+   ]
+  },
+  {
+   "id": "champignon",
+   "pose": "debout",
+   "largeur": 1,
+   "hauteur": 2,
+   "lignePieds": 1,
+   "piedsPx": 11,
+   "tuiles": [
+    {
+     "dx": 0,
+     "dy": 0,
+     "tuiles": [
+      "Decoration_Vegetation:177"
+     ]
+    },
+    {
+     "dx": 0,
+     "dy": 1,
+     "tuiles": [
+      "Decoration_Vegetation:189"
+     ]
+    }
+   ],
+   "occurrences": [
+    {
+     "x": 74,
+     "y": 108,
+     "ligne": 90
+    },
+    {
+     "x": 85,
+     "y": 109,
+     "ligne": 89
+    },
+    {
+     "x": 76,
+     "y": 111,
+     "ligne": 87
+    },
+    {
+     "x": 69,
+     "y": 114,
+     "ligne": 84
+    },
+    {
+     "x": 63,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 81,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 87,
+     "y": 116,
+     "ligne": 82
+    },
+    {
+     "x": 95,
+     "y": 118,
+     "ligne": 80
+    },
+    {
+     "x": 49,
+     "y": 137,
+     "ligne": 61
+    },
+    {
+     "x": 44,
+     "y": 141,
+     "ligne": 57
+    },
+    {
+     "x": 48,
+     "y": 141,
+     "ligne": 57
+    },
+    {
+     "x": 59,
+     "y": 142,
+     "ligne": 56
+    },
+    {
+     "x": 48,
+     "y": 145,
+     "ligne": 53
+    },
+    {
+     "x": 55,
+     "y": 145,
+     "ligne": 53
+    },
+    {
+     "x": 67,
+     "y": 158,
+     "ligne": 40
+    }
+   ]
+  }
+ ],
+ "batiments": [
+  {
+   "type": "pente",
+   "materiau": "rondins",
+   "x": 108,
+   "largeur": 5,
+   "yToitHaut": 97,
+   "yToitBas": 99,
+   "yPieds": 101,
+   "accord": "5/5",
+   "ligne": 98
+  },
+  {
+   "type": "pignon",
+   "materiau": "bois",
+   "x": 90,
+   "largeur": 6,
+   "yToitHaut": 98,
+   "yToitBas": 103,
+   "xFaite": [
+    93
+   ],
+   "yPieds": 104,
+   "accord": "4/4",
+   "ligne": 95
+  },
+  {
+   "type": "pente",
+   "materiau": "chaume-clair",
+   "x": 123,
+   "largeur": 6,
+   "yToitHaut": 99,
+   "yToitBas": 101,
+   "yPieds": 103,
+   "accord": "6/6",
+   "ligne": 96
+  },
+  {
+   "type": "pente",
+   "materiau": "chaume-sombre",
+   "x": 98,
+   "largeur": 5,
+   "yToitHaut": 101,
+   "yToitBas": 103,
+   "yPieds": 105,
+   "accord": "5/5",
+   "ligne": 94
+  },
+  {
+   "type": "pignon",
+   "materiau": "bois",
+   "x": 117,
+   "largeur": 6,
+   "yToitHaut": 103,
+   "yToitBas": 108,
+   "xFaite": [
+    120
+   ],
+   "yPieds": 109,
+   "accord": "4/4",
+   "ligne": 90
+  },
+  {
+   "type": "pente",
+   "materiau": "chaume-sombre",
+   "x": 104,
+   "largeur": 5,
+   "yToitHaut": 104,
+   "yToitBas": 106,
+   "yPieds": 108,
+   "accord": "5/5",
+   "ligne": 91
+  },
+  {
+   "type": "pente",
+   "materiau": "chaume-clair",
+   "x": 94,
+   "largeur": 6,
+   "yToitHaut": 107,
+   "yToitBas": 109,
+   "yPieds": 111,
+   "accord": "6/6",
+   "ligne": 88
+  },
+  {
+   "type": "pente",
+   "materiau": "chaume-sombre",
+   "x": 124,
+   "largeur": 5,
+   "yToitHaut": 108,
+   "yToitBas": 110,
+   "yPieds": 112,
+   "accord": "5/5",
+   "ligne": 87
+  },
+  {
+   "type": "pignon",
+   "materiau": "bois",
+   "x": 101,
+   "largeur": 6,
+   "yToitHaut": 109,
+   "yToitBas": 113,
+   "xFaite": [
+    104
+   ],
+   "yPieds": 114,
+   "accord": "4/4",
+   "ligne": 85
+  },
+  {
+   "type": "pente",
+   "materiau": "planches-ajourees",
+   "x": 116,
+   "largeur": 5,
+   "yToitHaut": 113,
+   "yToitBas": 114,
+   "yPieds": 116,
+   "accord": "5/5",
+   "nom": "moulin",
+   "roue": {
+    "calque": "mur-3",
+    "tileset": "Waterwheel"
+   },
+   "ligne": 83
+  },
+  {
+   "type": "pente",
+   "materiau": "bardeaux-cadre",
+   "x": 168,
+   "largeur": 8,
+   "yToitHaut": 125,
+   "yToitBas": 127,
+   "yPieds": 131,
+   "accord": "8/8",
+   "nom": "fort",
+   "ligne": 68
+  },
+  {
+   "type": "pignon",
+   "materiau": "ardoise",
+   "x": 13,
+   "largeur": 8,
+   "yToitHaut": 127,
+   "yToitBas": 137,
+   "xFaite": [
+    17
+   ],
+   "yPieds": 146,
+   "accord": "4/4",
+   "note": "cathédrale : nef et croisée, deux pignons à la suite sur le même faîte",
+   "ligne": 53
+  },
+  {
+   "type": "pignon",
+   "materiau": "bleu",
+   "x": 0,
+   "largeur": 4,
+   "yToitHaut": 128,
+   "yToitBas": 132,
+   "xFaite": [
+    2
+   ],
+   "yPieds": 134,
+   "accord": "2/2",
+   "ligne": 65
+  },
+  {
+   "type": "pente",
+   "materiau": "ardoise-bleue",
+   "x": 4,
+   "largeur": 6,
+   "yToitHaut": 129,
+   "yToitBas": 131,
+   "yPieds": 135,
+   "accord": "6/6",
+   "colonnesCachees": 6,
+   "ligne": 64
+  },
+  {
+   "type": "pente",
+   "materiau": "planches",
+   "x": 168,
+   "largeur": 3,
+   "yToitHaut": 129,
+   "yToitBas": 130,
+   "yPieds": 131,
+   "accord": "3/3",
+   "note": "abri de bois adossé au fort, poteaux Fantasy_Outside_B 72 à 90",
+   "ligne": 68
+  },
+  {
+   "type": "pente",
+   "materiau": "ecailles-grises",
+   "x": 163,
+   "largeur": 5,
+   "yToitHaut": 130,
+   "yToitBas": 133,
+   "yPieds": 138,
+   "accord": "1/1",
+   "note": "aile ouest du fort, en partie sous le toit voisin",
+   "ligne": 61
+  },
+  {
+   "type": "pente",
+   "materiau": "ecailles-grises",
+   "x": 11,
+   "largeur": 12,
+   "yToitHaut": 131,
+   "yToitBas": 133,
+   "yPieds": 139,
+   "accord": "4/6",
+   "note": "cathédrale : transept",
+   "colonnesCachees": 2,
+   "ligne": 60
+  },
+  {
+   "type": "pignon",
+   "materiau": "ardoise",
+   "x": 163,
+   "largeur": 6,
+   "yToitHaut": 132,
+   "yToitBas": 137,
+   "xFaite": [
+    166
+   ],
+   "yPieds": 142,
+   "accord": "4/4",
+   "note": "faîte raccordé par une noue au toit de l'aile ouest",
+   "ligne": 57
+  },
+  {
+   "type": "pignon",
+   "materiau": "orange",
+   "x": 5,
+   "largeur": 6,
+   "yToitHaut": 133,
+   "yToitBas": 139,
+   "xFaite": [
+    8
+   ],
+   "yPieds": 142,
+   "accord": "4/4",
+   "colonnesCachees": 6,
+   "ligne": 57
+  },
+  {
+   "type": "pente",
+   "materiau": "tuiles-roses",
+   "x": 0,
+   "largeur": 6,
+   "yToitHaut": 135,
+   "yToitBas": 137,
+   "yPieds": 141,
+   "accord": "6/6",
+   "colonnesCachees": 4,
+   "ligne": 58
+  },
+  {
+   "type": "pente",
+   "materiau": "ecailles-grises",
+   "x": 16,
+   "largeur": 2,
+   "yToitHaut": 138,
+   "yToitBas": 139,
+   "yPieds": 145,
+   "accord": "2/2",
+   "note": "cathédrale : porche entre les clochers",
+   "ligne": 54
+  },
+  {
+   "type": "pignon",
+   "materiau": "bois",
+   "x": 0,
+   "largeur": 5,
+   "yToitHaut": 140,
+   "yToitBas": 145,
+   "xFaite": [
+    3
+   ],
+   "yPieds": 147,
+   "accord": "3/3",
+   "colonnesCachees": 1,
+   "ligne": 52
+  },
+  {
+   "type": "pente",
+   "materiau": "ardoise-noire",
+   "x": 24,
+   "largeur": 6,
+   "yToitHaut": 141,
+   "yToitBas": 143,
+   "yPieds": 147,
+   "accord": "6/6",
+   "ligne": 52
+  },
+  {
+   "type": "pente",
+   "materiau": "ecailles-grises",
+   "x": 5,
+   "largeur": 6,
+   "yToitHaut": 142,
+   "yToitBas": 144,
+   "yPieds": 148,
+   "accord": "6/6",
+   "colonnesCachees": 5,
+   "ligne": 51
+  },
+  {
+   "type": "pente",
+   "materiau": "tuiles-rouges",
+   "x": 4,
+   "largeur": 6,
+   "yToitHaut": 147,
+   "yToitBas": 149,
+   "yPieds": 153,
+   "accord": "6/6",
+   "colonnesCachees": 6,
+   "ligne": 46
+  },
+  {
+   "type": "pignon",
+   "materiau": "ardoise",
+   "x": 43,
+   "largeur": 6,
+   "yToitHaut": 147,
+   "yToitBas": 158,
+   "xFaite": [
+    46
+   ],
+   "yPieds": 161,
+   "accord": "4/4",
+   "ligne": 38
+  },
+  {
+   "type": "pente",
+   "materiau": "ecailles-grises",
+   "x": 44,
+   "largeur": 14,
+   "yToitHaut": 147,
+   "yToitBas": 149,
+   "yPieds": 153,
+   "accord": "8/14",
+   "note": "corps central ; ses extrémités sont sous les pignons des ailes",
+   "colonnesCachees": 10,
+   "ligne": 46
+  },
+  {
+   "type": "pignon",
+   "materiau": "ardoise",
+   "x": 53,
+   "largeur": 6,
+   "yToitHaut": 147,
+   "yToitBas": 158,
+   "xFaite": [
+    56
+   ],
+   "yPieds": 161,
+   "accord": "4/4",
+   "ligne": 38
+  },
+  {
+   "type": "pente",
+   "materiau": "ecailles-brunes",
+   "x": 14,
+   "largeur": 6,
+   "yToitHaut": 149,
+   "yToitBas": 151,
+   "yPieds": 155,
+   "accord": "6/6",
+   "colonnesCachees": 6,
+   "ligne": 44
+  },
+  {
+   "type": "pente",
+   "materiau": "tuiles-roses",
+   "x": 23,
+   "largeur": 6,
+   "yToitHaut": 150,
+   "yToitBas": 152,
+   "yPieds": 156,
+   "accord": "6/6",
+   "colonnesCachees": 6,
+   "ligne": 43
+  },
+  {
+   "type": "pignon",
+   "materiau": "orange",
+   "x": 5,
+   "largeur": 6,
+   "yToitHaut": 151,
+   "yToitBas": 157,
+   "xFaite": [
+    8
+   ],
+   "yPieds": 160,
+   "accord": "4/4",
+   "colonnesCachees": 5,
+   "ligne": 39
+  },
+  {
+   "type": "pente",
+   "materiau": "ardoise-bleue",
+   "x": 0,
+   "largeur": 6,
+   "yToitHaut": 153,
+   "yToitBas": 155,
+   "yPieds": 159,
+   "accord": "6/6",
+   "colonnesCachees": 2,
+   "ligne": 40
+  },
+  {
+   "type": "pignon",
+   "materiau": "ardoise",
+   "x": 9,
+   "largeur": 6,
+   "yToitHaut": 153,
+   "yToitBas": 159,
+   "xFaite": [
+    12
+   ],
+   "yPieds": 162,
+   "accord": "4/4",
+   "colonnesCachees": 1,
+   "ligne": 37
+  },
+  {
+   "type": "pignon",
+   "materiau": "orange",
+   "x": 14,
+   "largeur": 6,
+   "yToitHaut": 153,
+   "yToitBas": 156,
+   "xFaite": [
+    17
+   ],
+   "yPieds": 163,
+   "note": "pignon arrière de la maison dont le toit commence au rang 157",
+   "ligne": 36
+  },
+  {
+   "type": "pignon",
+   "materiau": "orange",
+   "x": 31,
+   "largeur": 6,
+   "yToitHaut": 155,
+   "yToitBas": 160,
+   "xFaite": [
+    34
+   ],
+   "yPieds": 163,
+   "accord": "4/4",
+   "ligne": 36
+  },
+  {
+   "type": "pente",
+   "materiau": "bardeaux-cadre",
+   "x": 23,
+   "largeur": 9,
+   "yToitHaut": 156,
+   "yToitBas": 159,
+   "yPieds": 160,
+   "accord": "5/8",
+   "nom": "forge",
+   "note": "auvent ouvert au centre",
+   "colonnesCachees": 1,
+   "ligne": 39
+  },
+  {
+   "type": "pente",
+   "materiau": "bardeaux",
+   "x": 37,
+   "largeur": 5,
+   "yToitHaut": 156,
+   "yToitBas": 158,
+   "yPieds": 162,
+   "accord": "2/3",
+   "note": "seules les colonnes 40 et 41 dépassent du pignon voisin",
+   "colonnesCachees": 2,
+   "ligne": 37
+  },
+  {
+   "type": "pente",
+   "materiau": "tuiles-brunes",
+   "x": 14,
+   "largeur": 6,
+   "yToitHaut": 157,
+   "yToitBas": 159,
+   "yPieds": 163,
+   "accord": "6/6",
+   "ligne": 36
+  },
+  {
+   "type": "pignon",
+   "materiau": "ardoise",
+   "x": 35,
+   "largeur": 6,
+   "yToitHaut": 158,
+   "yToitBas": 162,
+   "xFaite": [
+    38
+   ],
+   "yPieds": 165,
+   "accord": "4/4",
+   "ligne": 34
+  },
+  {
+   "type": "pignon",
+   "materiau": "bleu",
+   "x": 0,
+   "largeur": 4,
+   "yToitHaut": 159,
+   "yToitBas": 163,
+   "xFaite": [
+    2
+   ],
+   "yPieds": 165,
+   "accord": "2/2",
+   "ligne": 34
+  },
+  {
+   "type": "pente",
+   "materiau": "ardoise-bleue",
+   "x": 4,
+   "largeur": 6,
+   "yToitHaut": 160,
+   "yToitBas": 162,
+   "yPieds": 166,
+   "accord": "6/6",
+   "colonnesCachees": 6,
+   "ligne": 33
+  },
+  {
+   "type": "pignon",
+   "materiau": "bleu",
+   "x": 47,
+   "largeur": 5,
+   "yToitHaut": 162,
+   "yToitBas": 166,
+   "xFaite": [
+    50
+   ],
+   "yPieds": 168,
+   "accord": "3/3",
+   "ligne": 31
+  },
+  {
+   "type": "pignon",
+   "materiau": "bleu",
+   "x": 19,
+   "largeur": 5,
+   "yToitHaut": 163,
+   "yToitBas": 167,
+   "xFaite": [
+    22
+   ],
+   "yPieds": 169,
+   "accord": "3/3",
+   "colonnesCachees": 5,
+   "ligne": 30
+  },
+  {
+   "type": "pente",
+   "materiau": "ardoise-bleue",
+   "x": 52,
+   "largeur": 6,
+   "yToitHaut": 163,
+   "yToitBas": 165,
+   "yPieds": 169,
+   "accord": "6/6",
+   "colonnesCachees": 5,
+   "ligne": 30
+  },
+  {
+   "type": "pignon",
+   "materiau": "orange",
+   "x": 5,
+   "largeur": 6,
+   "yToitHaut": 164,
+   "yToitBas": 170,
+   "xFaite": [
+    8
+   ],
+   "yPieds": 173,
+   "accord": "4/4",
+   "colonnesCachees": 1,
+   "ligne": 26
+  },
+  {
+   "type": "pente",
+   "materiau": "ecailles-grises",
+   "x": 24,
+   "largeur": 6,
+   "yToitHaut": 164,
+   "yToitBas": 166,
+   "yPieds": 170,
+   "accord": "6/6",
+   "ligne": 29
+  },
+  {
+   "type": "pente",
+   "materiau": "tuiles-roses",
+   "x": 0,
+   "largeur": 6,
+   "yToitHaut": 166,
+   "yToitBas": 168,
+   "yPieds": 172,
+   "accord": "6/6",
+   "colonnesCachees": 4,
+   "ligne": 27
+  },
+  {
+   "type": "pente",
+   "materiau": "tuiles-rouges",
+   "x": 12,
+   "largeur": 6,
+   "yToitHaut": 167,
+   "yToitBas": 169,
+   "yPieds": 173,
+   "accord": "6/6",
+   "colonnesCachees": 5,
+   "ligne": 26
+  },
+  {
+   "type": "pignon",
+   "materiau": "orange",
+   "x": 53,
+   "largeur": 6,
+   "yToitHaut": 167,
+   "yToitBas": 173,
+   "xFaite": [
+    56
+   ],
+   "yPieds": 176,
+   "accord": "2/4",
+   "note": "bas du mur caché par les créneaux du rempart sud",
+   "ligne": 23
+  },
+  {
+   "type": "pente",
+   "materiau": "ardoise-noire",
+   "x": 18,
+   "largeur": 6,
+   "yToitHaut": 169,
+   "yToitBas": 171,
+   "yPieds": 175,
+   "accord": "6/6",
+   "colonnesCachees": 1,
+   "ligne": 24
+  },
+  {
+   "type": "pente",
+   "materiau": "tuiles-orange",
+   "x": 44,
+   "largeur": 6,
+   "yToitHaut": 170,
+   "yToitBas": 172,
+   "yPieds": 176,
+   "accord": "6/6",
+   "colonnesCachees": 1,
+   "ligne": 23
+  },
+  {
+   "type": "pignon",
+   "materiau": "bois",
+   "x": 0,
+   "largeur": 6,
+   "yToitHaut": 171,
+   "yToitBas": 176,
+   "xFaite": [
+    3
+   ],
+   "yPieds": 178,
+   "accord": "4/4",
+   "ligne": 21
+  },
+  {
+   "type": "pignon",
+   "materiau": "orange",
+   "x": 13,
+   "largeur": 6,
+   "yToitHaut": 171,
+   "yToitBas": 177,
+   "xFaite": [
+    16
+   ],
+   "yPieds": 180,
+   "accord": "4/4",
+   "colonnesCachees": 4,
+   "ligne": 19
+  },
+  {
+   "type": "pignon",
+   "materiau": "bois",
+   "x": 39,
+   "largeur": 6,
+   "yToitHaut": 171,
+   "yToitBas": 176,
+   "xFaite": [
+    42
+   ],
+   "yPieds": 178,
+   "accord": "4/4",
+   "ligne": 21
+  },
+  {
+   "type": "pignon",
+   "materiau": "bleu",
+   "x": 29,
+   "largeur": 6,
+   "yToitHaut": 172,
+   "yToitBas": 176,
+   "xFaite": [
+    32
+   ],
+   "yPieds": 179,
+   "accord": "4/4",
+   "ligne": 20
+  },
+  {
+   "type": "pente",
+   "materiau": "tuiles-bleues",
+   "x": 30,
+   "largeur": 6,
+   "yToitHaut": 172,
+   "yToitBas": 174,
+   "yPieds": 178,
+   "accord": "2/2",
+   "note": "seules les colonnes 34 et 35 dépassent du pignon voisin",
+   "ligne": 21
+  },
+  {
+   "type": "pente",
+   "materiau": "bardeaux",
+   "x": 36,
+   "largeur": 4,
+   "yToitHaut": 173,
+   "yToitBas": 174,
+   "yPieds": 176,
+   "accord": "4/4",
+   "colonnesCachees": 1,
+   "ligne": 23
+  },
+  {
+   "type": "pente",
+   "materiau": "ardoise-bleue",
+   "x": 5,
+   "largeur": 6,
+   "yToitHaut": 174,
+   "yToitBas": 176,
+   "yPieds": 180,
+   "accord": "6/6",
+   "colonnesCachees": 6,
+   "ligne": 19
+  },
+  {
+   "type": "pignon",
+   "materiau": "ardoise",
+   "x": 7,
+   "largeur": 6,
+   "yToitHaut": 179,
+   "yToitBas": 185,
+   "xFaite": [
+    10
+   ],
+   "yPieds": 188,
+   "accord": "4/4",
+   "colonnesCachees": 4,
+   "ligne": 11
+  },
+  {
+   "type": "pente",
+   "materiau": "tuiles-canal",
+   "x": 15,
+   "largeur": 9,
+   "yToitHaut": 179,
+   "yToitBas": 181,
+   "yPieds": 186,
+   "accord": "9/9",
+   "ligne": 13
+  },
+  {
+   "type": "pente",
+   "materiau": "ardoise-noire",
+   "x": 2,
+   "largeur": 6,
+   "yToitHaut": 180,
+   "yToitBas": 182,
+   "yPieds": 186,
+   "accord": "6/6",
+   "ligne": 13
+  },
+  {
+   "type": "pente",
+   "materiau": "ardoise-bleue",
+   "x": 29,
+   "largeur": 6,
+   "yToitHaut": 183,
+   "yToitBas": 185,
+   "yPieds": 189,
+   "accord": "6/6",
+   "ligne": 10
+  },
+  {
+   "type": "pignon",
+   "materiau": "bleu",
+   "x": 20,
+   "largeur": 6,
+   "yToitHaut": 187,
+   "yToitBas": 193,
+   "xFaite": [
+    23
+   ],
+   "yPieds": 196,
+   "accord": "4/4",
+   "colonnesCachees": 4,
+   "ligne": 3
+  },
+  {
+   "type": "pignon",
+   "materiau": "orange",
+   "x": 0,
+   "largeur": 4,
+   "yToitHaut": 188,
+   "yToitBas": 192,
+   "xFaite": [
+    1
+   ],
+   "yPieds": 196,
+   "accord": "2/2",
+   "ligne": 3
+  },
+  {
+   "type": "pente",
+   "materiau": "ecailles-brunes",
+   "x": 9,
+   "largeur": 6,
+   "yToitHaut": 188,
+   "yToitBas": 190,
+   "yPieds": 194,
+   "accord": "6/6",
+   "ligne": 5
+  },
+  {
+   "type": "pente",
+   "materiau": "ardoise-bleue",
+   "x": 4,
+   "largeur": 5,
+   "yToitHaut": 189,
+   "yToitBas": 191,
+   "yPieds": 195,
+   "accord": "2/3",
+   "note": "seules les colonnes 7 et 8 dépassent du pignon voisin",
+   "colonnesCachees": 1,
+   "ligne": 4
+  },
+  {
+   "type": "pente",
+   "materiau": "tuiles-roses",
+   "x": 15,
+   "largeur": 6,
+   "yToitHaut": 189,
+   "yToitBas": 191,
+   "yPieds": 195,
+   "accord": "6/6",
+   "ligne": 4
+  },
+  {
+   "type": "pignon",
+   "materiau": "ardoise",
+   "x": 2,
+   "largeur": 6,
+   "yToitHaut": 191,
+   "yToitBas": 195,
+   "xFaite": [
+    5
+   ],
+   "yPieds": 198,
+   "accord": "3/4",
+   "colonnesCachees": 2,
+   "ligne": 1
+  },
+  {
+   "type": "pente",
+   "materiau": "tuiles-orange",
+   "x": 6,
+   "largeur": 6,
+   "yToitHaut": 196,
+   "yToitBas": 198,
+   "yPieds": 199,
+   "accord": "6/6",
+   "ligne": 0
+  },
+  {
+   "type": "pente",
+   "materiau": "ardoise-bleue",
+   "x": 18,
+   "largeur": 6,
+   "yToitHaut": 196,
+   "yToitBas": 198,
+   "yPieds": 199,
+   "accord": "6/6",
+   "ligne": 0
+  }
+ ],
+ "tours": [
+  {
+   "nom": "tour-rempart-nord",
+   "xFut": 31,
+   "largeurFut": 2,
+   "yHaut": 131,
+   "yPieds": 141,
+   "toit": {
+    "x": 30,
+    "largeur": 4,
+    "yHaut": 132,
+    "yBas": 137
+   },
+   "note": "deux fûts empilés ; tour du pont-levis latéral",
+   "ligne": 58
+  },
+  {
+   "nom": "tour-porte-sud-ouest",
+   "xFut": 48,
+   "largeurFut": 2,
+   "yHaut": 174,
+   "yPieds": 180,
+   "toit": {
+    "x": 47,
+    "largeur": 4,
+    "yHaut": 172,
+    "yBas": 177
+   },
+   "ligne": 19
+  },
+  {
+   "nom": "tour-porte-sud-est",
+   "xFut": 54,
+   "largeurFut": 2,
+   "yHaut": 174,
+   "yPieds": 180,
+   "toit": null,
+   "ligne": 19
+  },
+  {
+   "nom": "tour-fort-ouest",
+   "xFut": 166,
+   "largeurFut": 2,
+   "yHaut": 138,
+   "yPieds": 144,
+   "toit": {
+    "x": 165,
+    "largeur": 4,
+    "yHaut": 135,
+    "yBas": 140
+   },
+   "ligne": 55
+  },
+  {
+   "nom": "tour-fort-est",
+   "xFut": 177,
+   "largeurFut": 2,
+   "yHaut": 137,
+   "yPieds": 143,
+   "toit": {
+    "x": 176,
+    "largeur": 4,
+    "yHaut": 134,
+    "yBas": 139
+   },
+   "ligne": 56
+  },
+  {
+   "nom": "tour-fort-nord",
+   "xFut": 176,
+   "largeurFut": 1,
+   "yHaut": 125,
+   "yPieds": 131,
+   "toit": null,
+   "note": "seule la moitié est de la tour est dessinée ; posée sur la terrasse du fort",
+   "ligne": 68
+  },
+  {
+   "nom": "clocher-ouest",
+   "xFut": 13,
+   "largeurFut": 3,
+   "yHaut": 136,
+   "yPieds": 146,
+   "toit": null,
+   "ligne": 53
+  },
+  {
+   "nom": "clocher-est",
+   "xFut": 18,
+   "largeurFut": 3,
+   "yHaut": 136,
+   "yPieds": 146,
+   "toit": null,
+   "ligne": 53
+  },
+  {
+   "nom": "tour-noire",
+   "xFut": 19,
+   "largeurFut": 3,
+   "yHaut": 84,
+   "yPieds": 98,
+   "toit": null,
+   "note": "cornes et pointes débordent d'une colonne de chaque côté",
+   "ligne": 101
+  },
+  {
+   "nom": "tour-bord-sud",
+   "xFut": 10,
+   "largeurFut": 2,
+   "yHaut": 198,
+   "yPieds": null,
+   "toit": {
+    "x": 9,
+    "largeur": 4,
+    "yHaut": 198,
+    "yBas": 199
+   },
+   "note": "coupée par le bord de la carte",
+   "ligne": null
+  }
+ ],
+ "reglesContexte": [
+  {
+   "tileset": "Fantasy_Outside_D",
+   "ids": [
+    2,
+    3,
+    19,
+    130,
+    131,
+    144,
+    145,
+    146,
+    147,
+    148,
+    160,
+    161,
+    162,
+    163,
+    164,
+    176,
+    177,
+    178,
+    179,
+    180,
+    192,
+    193,
+    194,
+    195,
+    196,
+    208,
+    209,
+    210,
+    211,
+    212,
+    224,
+    225,
+    226,
+    227,
+    228,
+    240,
+    241,
+    242,
+    243,
+    244
+   ],
+   "calques": [
+    "toit-1",
+    "toit-2"
+   ],
+   "regle": "Case membre d'un chene-rond ou petit-chene de ce fichier : dresser avec l'objet. Sinon lisière de forêt (souvent tournée ou en miroir) : dessus de la masse forestière, à la hauteur de A4_Walls 592."
+  },
+  {
+   "tileset": "A4_Walls",
+   "ids": [
+    614,
+    615,
+    616
+   ],
+   "calques": [
+    "toit-1"
+   ],
+   "regle": "Rangée la plus au sud d'une masse de feuillage : arête avant du volume, au-dessus des troncs de mur-1. 591 à 593 : dessus, à la hauteur de la canopée."
+  },
+  {
+   "tileset": "Fantasy_Roofs",
+   "ids": [
+    114,
+    130
+   ],
+   "calques": [
+    "deco-1"
+   ],
+   "regle": "Pied partagé : sous Fantasy_Roofs 98 c'est l'arbre mort, sous l'id 85 un chêne large ou rond."
+  },
+  {
+   "tileset": "Fantasy_Outside_B",
+   "ids": [
+    27,
+    28,
+    40,
+    56
+   ],
+   "calques": [
+    "deco-1",
+    "deco-3",
+    "toit-1",
+    "toit-2"
+   ],
+   "regle": "Parapet nord-sud : volume bas longeant z sur le bord du chemin de ronde, pas une façade."
+  },
+  {
+   "tileset": "Fantasy_Outside_B",
+   "ids": [
+    9,
+    12,
+    25,
+    41,
+    43,
+    44,
+    47
+   ],
+   "calques": [
+    "deco-1",
+    "deco-3",
+    "toit-1",
+    "toit-2"
+   ],
+   "regle": "Créneau de face : 9 et 12 sur le parapet nord (dos visible), 25, 41, 43, 44, 47 sur le parapet sud, dans le plan de la façade du rempart qui commence une ligne plus bas."
+  },
+  {
+   "tileset": "Fantasy_Outside_B",
+   "ids": [
+    184,
+    185,
+    200,
+    201
+   ],
+   "calques": [
+    "deco-1",
+    "deco-2",
+    "deco-3",
+    "toit-1",
+    "toit-2",
+    "toit-3"
+   ],
+   "regle": "Clôture nord-sud : une suite verticale de ces ids est une seule clôture dans le plan YZ. Ne pas empiler les tuiles en hauteur."
+  },
+  {
+   "tileset": "Fantasy_Outside_B",
+   "ids": [
+    152,
+    153
+   ],
+   "calques": [
+    "deco-3",
+    "toit-2",
+    "toit-3"
+   ],
+   "regle": "Haut de poteau : appartient à la clôture de la rangée du dessous (232, 233, 184, 185 ou 201), à dresser dans son plan."
+  },
+  {
+   "tileset": "Big_drawbridge",
+   "ids": [
+    44,
+    45,
+    46,
+    47,
+    56,
+    57,
+    58,
+    59,
+    68,
+    69,
+    70,
+    71
+   ],
+   "calques": [
+    "deco-2"
+   ],
+   "regle": "Tablier à plat au-dessus de l'eau ; la chaîne peinte sur 45, 46, 57, 58 est redoublée par 92, 105, 118, 131 de deco-3, à tendre de la tour au bout du tablier."
+  },
+  {
+   "tileset": "PM_Shadows",
+   "ids": [
+    17
+   ],
+   "calques": [
+    "toit-3"
+   ],
+   "regle": "En forêt (x >= 75, y TMX < 66) l'id 17 forme un voile continu d'assombrissement, pas une ombre portée. Voile et ombres portées sont séparés dans ombres-ambiantes.json."
+  }
+ ],
+ "casDouteux": [
+  "Statues : aucune dans ces calques ; les objets les plus proches sont les colonnes à brasero et les tombes.",
+  "Moulin : seul son toit est ici ; murs dans mur-1, roue dans mur-3 (tileset Waterwheel).",
+  "Big_Decoration 160 à 212, tour noire : dessinée en légère plongée, traitée en façade ; 162-163 et 173-175 montrent aussi un dessus.",
+  "Fantasy_Outside_B 45, 46 : dessus de tour et créneau avant dans la même tuile, classées top.",
+  "Diagonal_Walls_Top 60, 62, 63, 71 : sol et parapet diagonal dans la même tuile, classées top.",
+  "Fantasy_Outside_A5_Red 91, 115 : falaise et herbe du plateau dans la même tuile, classées cliff.",
+  "Fantasy_Outside_C 25, 75 : dessus et face avant dans la même tuile, classées prop.",
+  "Fantasy_Door2 21 : trappe posée à plat près de l'arbre lumineux, seule de son espèce.",
+  "Fantasy_Outside_A5 79, 87, 102 : terre de plateau sans bord ; indiscernable du sol, d'où top par voisinage."
+ ],
+ "tuilesHorsMotif": {
+  "Decoration_Vegetation:138": 1,
+  "Fantasy_Outside_B:162": 4,
+  "Fantasy_Outside_B:163": 5,
+  "Fantasy_Outside_B:165": 2,
+  "Fantasy_Outside_B:167": 1,
+  "Fantasy_Outside_B:180": 1,
+  "Fantasy_Outside_C:63": 1,
+  "Fantasy_Outside_C:98": 3,
+  "Fantasy_Outside_C:163": 1,
+  "Fantasy_Outside_C:164": 1,
+  "Fantasy_Outside_C:207": 2,
+  "Fantasy_Outside_D:2": 2,
+  "Fantasy_Outside_D:3": 1,
+  "Fantasy_Outside_D:19": 1,
+  "Fantasy_Outside_D:71": 1,
+  "Fantasy_Outside_D:96": 1,
+  "Fantasy_Outside_D:130": 28,
+  "Fantasy_Outside_D:131": 27,
+  "Fantasy_Outside_D:144": 5,
+  "Fantasy_Outside_D:145": 7,
+  "Fantasy_Outside_D:146": 2,
+  "Fantasy_Outside_D:147": 251,
+  "Fantasy_Outside_D:148": 223,
+  "Fantasy_Outside_D:160": 14,
+  "Fantasy_Outside_D:161": 7,
+  "Fantasy_Outside_D:162": 15,
+  "Fantasy_Outside_D:163": 7,
+  "Fantasy_Outside_D:164": 555,
+  "Fantasy_Outside_D:176": 10,
+  "Fantasy_Outside_D:179": 3,
+  "Fantasy_Outside_D:180": 466
+ }
+}

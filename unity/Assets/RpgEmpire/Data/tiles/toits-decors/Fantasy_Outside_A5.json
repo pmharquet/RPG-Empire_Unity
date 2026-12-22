@@ -1,0 +1,17 @@
+{
+  "tileset": "Fantasy_Outside_A5",
+  "tiles": {
+    "40": {"kind": "stairs", "surface": "bois", "note": "marches du chemin de ronde"},
+    "42": {"kind": "stairs", "surface": "bois", "note": "marches du chemin de ronde"},
+    "79": {"kind": "top", "surface": "terre", "note": "plateau de falaise"},
+    "87": {"kind": "top", "surface": "terre", "note": "plateau de falaise"},
+    "93": {"kind": "top", "surface": "terre", "note": "bord de plateau de falaise"},
+    "94": {"kind": "top", "surface": "terre", "note": "bord de plateau de falaise"},
+    "95": {"kind": "top", "surface": "terre", "note": "bord de plateau de falaise"},
+    "102": {"kind": "top", "surface": "terre", "note": "plateau de falaise"},
+    "110": {"kind": "top", "surface": "terre", "note": "bord de plateau de falaise"},
+    "111": {"kind": "top", "surface": "terre", "note": "bord de plateau de falaise"},
+    "118": {"kind": "cliff", "surface": "pierre", "note": ""},
+    "119": {"kind": "cliff", "surface": "pierre", "note": ""}
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "tileset": "Signs",
+  "tiles": {
+    "0": {"kind": "overlay", "surface": "bois", "note": "enseigne plaquée, vue de face ; ombre peinte incluse à détourer"},
+    "3": {"kind": "overlay", "surface": "bois", "note": "enseigne plaquée, vue de face ; ombre peinte incluse à détourer"},
+    "9": {"kind": "overlay", "surface": "bois", "note": "enseigne plaquée, vue de face ; ombre peinte incluse à détourer"},
+    "29": {"kind": "prop", "surface": "bois", "note": "enseigne sur potence latérale"},
+    "31": {"kind": "prop", "surface": "bois", "note": "enseigne sur potence latérale"},
+    "32": {"kind": "prop", "surface": "bois", "note": "enseigne sur potence latérale"}
+  }
+}

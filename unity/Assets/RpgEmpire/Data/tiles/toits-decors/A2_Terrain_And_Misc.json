@@ -1,0 +1,6 @@
+{
+  "tileset": "A2_Terrain_And_Misc",
+  "tiles": {
+    "1063": {"kind": "top", "surface": "bois", "note": "chemin de ronde"}
+  }
+}

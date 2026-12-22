@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Compilation seule : ces tests ont besoin de la boucle de jeu. -->
+  <Import Project="../Unity.props" />
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(AssetsRoot)Tests/PlayMode/**/*.cs" LinkBase="PlayMode" />
+    <Reference Include="$(UnityPackages)/UnityEngine.TestRunner.dll;$(UnityPackages)/Unity.InputSystem.TestFramework.dll" />
+    <PackageReference Include="NUnit" Version="3.14.0" Condition="'$(UnityNUnit)' == ''" />
+    <Reference Include="$(UnityNUnit)" Condition="'$(UnityNUnit)' != ''" />
+    <ProjectReference Include="../Runtime/RpgEmpire.Runtime.csproj" />
+    <ProjectReference Include="../Tiled/RpgEmpire.Tiled.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../Unity.props" />
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(AssetsRoot)Runtime/**/*.cs" LinkBase="Runtime" />
+    <ProjectReference Include="../Domain/RpgEmpire.Domain.csproj" />
+  </ItemGroup>
+</Project>

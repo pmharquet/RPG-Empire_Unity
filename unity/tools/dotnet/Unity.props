@@ -1,0 +1,25 @@
+<Project>
+  <!--
+    Compile Runtime, Editor et leurs tests contre les DLL de l'éditeur installé, sans l'ouvrir. Les paquets viennent de
+    Library/ScriptAssemblies : le projet doit avoir été importé une fois, sinon passer -p:UnityPackages=<dossier>.
+    -p:UnityNUnit=<nunit.framework.dll de com.unity.ext.nunit> compile les tests contre le NUnit de l'éditeur, plus ancien.
+    -p:UnityModulesAbsents=<fichier de modules.py> retire les modules que Packages/manifest.json ne déclare pas.
+    Un test qui appelle le moteur natif (GameObject, VisualElement...) échoue ici : seul l'éditeur fait foi pour lui.
+  -->
+  <PropertyGroup>
+    <UnityVersion>$([System.Text.RegularExpressions.Regex]::Match($([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)../../ProjectSettings/ProjectVersion.txt')), 'm_EditorVersion: (\S+)').Groups[1].Value)</UnityVersion>
+    <UnityManaged Condition="'$(UnityManaged)' == ''">$(ProgramFiles)/Unity/Hub/Editor/$(UnityVersion)/Editor/Data/Managed/UnityEngine</UnityManaged>
+    <UnityPackages Condition="'$(UnityPackages)' == ''">$(MSBuildThisFileDirectory)../../Library/ScriptAssemblies</UnityPackages>
+    <_ModulesAbsents Condition="'$(UnityModulesAbsents)' != ''">$([System.IO.File]::ReadAllText('$(UnityModulesAbsents)').Split(';'))</_ModulesAbsents>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <DefineConstants>$(DefineConstants);UNITY_6000_3_OR_NEWER;UNITY_STANDALONE;UNITY_STANDALONE_WIN;ENABLE_INPUT_SYSTEM;UNITY_INCLUDE_TESTS</DefineConstants>
+    <!-- -p:Player=true compile comme pour l'exécutable : sans UnityEditor. -->
+    <DefineConstants Condition="'$(Player)' != 'true'">$(DefineConstants);UNITY_EDITOR;UNITY_EDITOR_WIN</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(UnityManaged)/UnityEngine*.dll" Exclude="$(_ModulesAbsents)" />
+    <Reference Include="$(UnityManaged)/UnityEditor*.dll" Condition="'$(Player)' != 'true'" />
+    <Reference Include="$(UnityPackages)/Unity.InputSystem.dll;$(UnityPackages)/Unity.RenderPipelines.Core.Runtime.dll;$(UnityPackages)/Unity.RenderPipelines.Universal.Runtime.dll" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
+  </ItemGroup>
+</Project>

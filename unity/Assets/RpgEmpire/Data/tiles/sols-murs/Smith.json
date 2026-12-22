@@ -1,0 +1,11 @@
+{
+  "tileset": "Smith",
+  "tiles": {
+    "18": {"kind": "prop", "surface": "pierre", "note": "forge, foyer allumé ; animée"},
+    "19": {"kind": "prop", "surface": "pierre", "note": "forge, foyer allumé ; animée"},
+    "20": {"kind": "prop", "surface": "pierre", "note": "forge, foyer allumé ; animée"},
+    "27": {"kind": "prop", "surface": "pierre", "note": "forge, foyer allumé"},
+    "28": {"kind": "prop", "surface": "pierre", "note": "forge, foyer allumé"},
+    "29": {"kind": "prop", "surface": "pierre", "note": "forge, foyer allumé"}
+  }
+}

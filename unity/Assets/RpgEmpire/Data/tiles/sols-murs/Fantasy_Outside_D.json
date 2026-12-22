@@ -1,0 +1,23 @@
+{
+  "tileset": "Fantasy_Outside_D",
+  "tiles": {
+    "4": {"kind": "prop", "surface": "bois", "note": "souche"},
+    "20": {"kind": "prop", "surface": "bois", "note": "souche"},
+    "56": {"kind": "cliff", "surface": "pierre", "note": "haut d'entrée de grotte dans la falaise"},
+    "59": {"kind": "prop", "surface": "pierre", "note": "rocher"},
+    "72": {"kind": "cliff", "surface": "pierre", "note": "bas d'entrée de grotte dans la falaise"},
+    "77": {"kind": "overlay", "surface": "pierre", "note": "cailloux"},
+    "78": {"kind": "prop", "surface": "bois", "note": "tronc couché"},
+    "91": {"kind": "overlay", "surface": "pierre", "note": "pierres plates"},
+    "94": {"kind": "prop", "surface": "bois", "note": "tronc couché"},
+    "95": {"kind": "prop", "surface": "bois", "note": "tronc couché"},
+    "107": {"kind": "prop", "surface": "bois", "note": "tronc couché"},
+    "132": {"kind": "shadow", "surface": "autre", "note": "ombre sur le canal, sous l'arche"},
+    "142": {"kind": "overlay", "surface": "herbe", "note": "fleurs vues de dessus"},
+    "172": {"kind": "overlay", "surface": "herbe", "note": "fleurs vues de dessus"},
+    "174": {"kind": "prop", "surface": "autre", "note": "champignons ; ombre peinte incluse dans l'image"},
+    "175": {"kind": "prop", "surface": "autre", "note": "champignons ; ombre peinte incluse dans l'image"},
+    "206": {"kind": "prop", "surface": "autre", "note": "champignons ; ombre peinte incluse dans l'image"},
+    "207": {"kind": "prop", "surface": "autre", "note": "champignons ; ombre peinte incluse dans l'image"}
+  }
+}

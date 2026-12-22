@@ -1,0 +1,29 @@
+{
+  "tileset": "Fantasy_Outside_A5_Red",
+  "tiles": {
+    "72": {"kind": "cliff", "surface": "pierre", "note": "CONTEXTE : sur un flanc est ou ouest, la colonne suit la longueur du flanc et non sa hauteur"},
+    "74": {"kind": "cliff", "surface": "pierre", "note": "CONTEXTE : sur un flanc est ou ouest, la colonne suit la longueur du flanc et non sa hauteur"},
+    "75": {"kind": "cliff", "surface": "pierre", "note": "trou sombre décoratif ; CONTEXTE : sur un flanc est ou ouest, la colonne suit la longueur du flanc et non sa hauteur"},
+    "76": {"kind": "top", "surface": "herbe", "note": "CONTEXTE : coin rentrant du liseré de plateau, au niveau haut ; s'il n'y a aucune falaise en contact le long du liseré, c'est une bordure décorative sans dénivelé"},
+    "77": {"kind": "top", "surface": "herbe", "note": "CONTEXTE : coin rentrant du liseré de plateau, au niveau haut ; s'il n'y a aucune falaise en contact le long du liseré, c'est une bordure décorative sans dénivelé"},
+    "80": {"kind": "cliff", "surface": "pierre", "note": "CONTEXTE : sur un flanc est ou ouest, la colonne suit la longueur du flanc et non sa hauteur"},
+    "82": {"kind": "cliff", "surface": "pierre", "note": "CONTEXTE : sur un flanc est ou ouest, la colonne suit la longueur du flanc et non sa hauteur"},
+    "84": {"kind": "top", "surface": "herbe", "note": "CONTEXTE : coin rentrant du liseré de plateau, au niveau haut ; s'il n'y a aucune falaise en contact le long du liseré, c'est une bordure décorative sans dénivelé"},
+    "85": {"kind": "top", "surface": "herbe", "note": "CONTEXTE : coin rentrant du liseré de plateau, au niveau haut ; s'il n'y a aucune falaise en contact le long du liseré, c'est une bordure décorative sans dénivelé"},
+    "88": {"kind": "top", "surface": "herbe", "note": "CONTEXTE : liseré nord ou latéral de plateau, au niveau haut ; s'il n'y a aucune falaise en contact le long du liseré, c'est une bordure décorative sans dénivelé"},
+    "89": {"kind": "top", "surface": "herbe", "note": "CONTEXTE : liseré nord ou latéral de plateau, au niveau haut ; s'il n'y a aucune falaise en contact le long du liseré, c'est une bordure décorative sans dénivelé"},
+    "91": {"kind": "cliff", "surface": "pierre", "note": "CONTEXTE : crête de falaise en diagonale, coin haut au niveau du plateau, reste vertical ; fausse la hauteur si la colonne est comptée en tuiles entières"},
+    "96": {"kind": "top", "surface": "herbe", "note": "CONTEXTE : liseré nord ou latéral de plateau, au niveau haut ; s'il n'y a aucune falaise en contact le long du liseré, c'est une bordure décorative sans dénivelé"},
+    "97": {"kind": "floor", "surface": "herbe", "note": "herbe rouge ; CONTEXTE : intérieur, au niveau du palier qui l'entoure"},
+    "98": {"kind": "top", "surface": "herbe", "note": "CONTEXTE : liseré nord ou latéral de plateau, au niveau haut ; s'il n'y a aucune falaise en contact le long du liseré, c'est une bordure décorative sans dénivelé"},
+    "104": {"kind": "top", "surface": "herbe", "note": "crête sud de plateau, au niveau haut, toujours suivie d'une falaise sur la ligne du dessous"},
+    "105": {"kind": "top", "surface": "herbe", "note": "crête sud de plateau, au niveau haut, toujours suivie d'une falaise sur la ligne du dessous"},
+    "106": {"kind": "top", "surface": "herbe", "note": "crête sud de plateau, au niveau haut, toujours suivie d'une falaise sur la ligne du dessous"},
+    "112": {"kind": "cliff", "surface": "pierre", "note": "CONTEXTE : sur un flanc est ou ouest, la colonne suit la longueur du flanc et non sa hauteur"},
+    "113": {"kind": "cliff", "surface": "pierre", "note": "CONTEXTE : sur un flanc est ou ouest, la colonne suit la longueur du flanc et non sa hauteur"},
+    "114": {"kind": "cliff", "surface": "pierre", "note": "CONTEXTE : sur un flanc est ou ouest, la colonne suit la longueur du flanc et non sa hauteur"},
+    "120": {"kind": "cliff", "surface": "pierre", "note": "CONTEXTE : pied de falaise, un coin bas montre le sol inférieur ; compte comme vertical dans la colonne"},
+    "121": {"kind": "cliff", "surface": "pierre", "note": "CONTEXTE : sur un flanc est ou ouest, la colonne suit la longueur du flanc et non sa hauteur"},
+    "122": {"kind": "cliff", "surface": "pierre", "note": "CONTEXTE : pied de falaise, un coin bas montre le sol inférieur ; compte comme vertical dans la colonne"}
+  }
+}

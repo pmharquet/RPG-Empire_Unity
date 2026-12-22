@@ -1,0 +1,7 @@
+{
+  "tileset": "PM_Shadows",
+  "tiles": {
+    "17": {"kind": "shadow", "surface": "autre", "note": ""},
+    "65": {"kind": "shadow", "surface": "autre", "note": ""}
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "tileset": "Waterwheel",
+  "tiles": {
+    "0": {"kind": "prop", "surface": "bois", "note": "roue du moulin, bas dans la rivière ; animée"},
+    "1": {"kind": "prop", "surface": "bois", "note": "roue du moulin, bas dans la rivière ; animée"},
+    "2": {"kind": "prop", "surface": "bois", "note": "roue du moulin, bas dans la rivière ; animée"},
+    "9": {"kind": "prop", "surface": "bois", "note": "roue du moulin, bas dans la rivière ; animée"},
+    "10": {"kind": "prop", "surface": "bois", "note": "roue du moulin, bas dans la rivière ; animée"},
+    "11": {"kind": "prop", "surface": "bois", "note": "roue du moulin, bas dans la rivière ; animée"},
+    "18": {"kind": "prop", "surface": "bois", "note": "roue du moulin, bas dans la rivière ; animée"},
+    "19": {"kind": "prop", "surface": "bois", "note": "roue du moulin, bas dans la rivière ; animée"},
+    "20": {"kind": "prop", "surface": "bois", "note": "roue du moulin, bas dans la rivière ; animée"}
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "tileset": "Epitech_Pixel",
+  "tiles": {
+    "0": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"},
+    "1": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"},
+    "2": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"},
+    "3": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"},
+    "4": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"},
+    "5": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"},
+    "6": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"},
+    "7": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"},
+    "8": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"},
+    "9": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"},
+    "10": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"},
+    "11": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"},
+    "12": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"},
+    "13": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"},
+    "14": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"},
+    "15": {"kind": "overlay", "surface": "autre", "note": "logo EPITECH peint au sol devant le château"}
+  }
+}

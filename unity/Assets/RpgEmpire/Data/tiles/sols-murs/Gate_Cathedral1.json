@@ -1,0 +1,13 @@
+{
+  "tileset": "Gate_Cathedral1",
+  "tiles": {
+    "0": {"kind": "overlay", "surface": "bois", "note": "portail plaqué sur la façade de la cathédrale"},
+    "1": {"kind": "overlay", "surface": "bois", "note": "portail plaqué sur la façade de la cathédrale"},
+    "9": {"kind": "overlay", "surface": "bois", "note": "portail plaqué sur la façade de la cathédrale"},
+    "10": {"kind": "overlay", "surface": "bois", "note": "portail plaqué sur la façade de la cathédrale"},
+    "18": {"kind": "overlay", "surface": "bois", "note": "portail plaqué sur la façade de la cathédrale"},
+    "19": {"kind": "overlay", "surface": "bois", "note": "portail plaqué sur la façade de la cathédrale"},
+    "27": {"kind": "overlay", "surface": "bois", "note": "portail plaqué sur la façade de la cathédrale"},
+    "28": {"kind": "overlay", "surface": "bois", "note": "portail plaqué sur la façade de la cathédrale"}
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tileset": "Fantasy_Roofs",
+  "tiles": {
+    "144": {"kind": "wall", "surface": "bois", "note": "pignon sous le toit"},
+    "145": {"kind": "wall", "surface": "bois", "note": "pignon sous le toit"},
+    "146": {"kind": "wall", "surface": "bois", "note": "pignon sous le toit"},
+    "147": {"kind": "wall", "surface": "bois", "note": "pignon sous le toit"},
+    "148": {"kind": "wall", "surface": "autre", "note": "pignon à colombage sous le toit"},
+    "149": {"kind": "wall", "surface": "autre", "note": "pignon à colombage sous le toit"},
+    "150": {"kind": "wall", "surface": "autre", "note": "pignon à colombage sous le toit"},
+    "151": {"kind": "wall", "surface": "autre", "note": "pignon à colombage sous le toit"},
+    "160": {"kind": "wall", "surface": "bois", "note": "pignon sous le toit"},
+    "161": {"kind": "wall", "surface": "bois", "note": "pignon sous le toit"},
+    "162": {"kind": "wall", "surface": "bois", "note": "pignon sous le toit"},
+    "163": {"kind": "wall", "surface": "bois", "note": "pignon sous le toit"},
+    "164": {"kind": "wall", "surface": "autre", "note": "pignon à colombage sous le toit"},
+    "165": {"kind": "wall", "surface": "autre", "note": "pignon à colombage sous le toit"},
+    "166": {"kind": "wall", "surface": "autre", "note": "pignon à colombage sous le toit"},
+    "167": {"kind": "wall", "surface": "autre", "note": "pignon à colombage sous le toit"},
+    "180": {"kind": "wall", "surface": "autre", "note": "pignon à colombage sous le toit"},
+    "181": {"kind": "wall", "surface": "autre", "note": "pignon à colombage sous le toit"},
+    "182": {"kind": "wall", "surface": "autre", "note": "pignon à colombage sous le toit"},
+    "183": {"kind": "wall", "surface": "autre", "note": "pignon à colombage sous le toit"}
+  }
+}

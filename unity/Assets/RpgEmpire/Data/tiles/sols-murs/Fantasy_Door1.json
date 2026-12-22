@@ -1,0 +1,21 @@
+{
+  "tileset": "Fantasy_Door1",
+  "tiles": {
+    "0": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "2": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "3": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "4": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "5": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "6": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "9": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "12": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "14": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "15": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "16": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "17": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "18": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "21": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "101": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"},
+    "113": {"kind": "overlay", "surface": "bois", "note": "porte plaquée sur la façade"}
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "tileset": "Big_drawbridge",
+  "tiles": {
+    "41": {"kind": "floor", "surface": "bois", "note": "pont-levis baissé, tablier plat praticable ; CONTEXTE : garde le niveau de la porte (ligne 180) sur ses trois lignes"},
+    "42": {"kind": "floor", "surface": "bois", "note": "pont-levis baissé, tablier plat praticable ; CONTEXTE : garde le niveau de la porte (ligne 180) sur ses trois lignes"},
+    "53": {"kind": "floor", "surface": "bois", "note": "pont-levis baissé, tablier plat praticable ; CONTEXTE : garde le niveau de la porte (ligne 180) sur ses trois lignes"},
+    "54": {"kind": "floor", "surface": "bois", "note": "pont-levis baissé, tablier plat praticable ; CONTEXTE : garde le niveau de la porte (ligne 180) sur ses trois lignes"},
+    "65": {"kind": "floor", "surface": "bois", "note": "pont-levis baissé, tablier plat praticable ; CONTEXTE : garde le niveau de la porte (ligne 180) sur ses trois lignes"},
+    "66": {"kind": "floor", "surface": "bois", "note": "pont-levis baissé, tablier plat praticable ; CONTEXTE : garde le niveau de la porte (ligne 180) sur ses trois lignes"}
+  }
+}

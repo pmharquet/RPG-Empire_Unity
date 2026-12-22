@@ -1,0 +1,22 @@
+{
+  "tileset": "PM_Wheat_Field",
+  "tiles": {
+    "0": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "1": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "2": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "3": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "4": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "5": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "6": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "7": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "8": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "9": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "11": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "12": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "13": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "14": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "15": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "16": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"},
+    "17": {"kind": "overlay", "surface": "herbe", "note": "champ de blé, à plat, infranchissable partout"}
+  }
+}

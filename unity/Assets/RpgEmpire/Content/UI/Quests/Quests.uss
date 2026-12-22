@@ -1,0 +1,101 @@
+/* Tableau et journal : cadre 700x400 du jeu Java. Places comptées depuis l'intérieur de la bordure. */
+
+.rpg-quests__title {
+    top: 14.75px;
+}
+
+.rpg-quests__line {
+    height: 1px;
+}
+
+.rpg-quests__line--top {
+    top: 53px;
+}
+
+.rpg-quests__line--bottom {
+    top: 524px;
+}
+
+.rpg-quests__middle {
+    top: 53px;
+    width: 1px;
+    height: 471px;
+}
+
+.rpg-quests__list,
+.rpg-quests__details,
+.rpg-quests__footer {
+    position: absolute;
+}
+
+.rpg-quests__details {
+    right: 0;
+}
+
+.rpg-quests__paragraph {
+    margin-top: 22.5px;
+}
+
+/* La récompense suit la dernière étape de 37,5 px, au lieu de 52,5 px après la description. */
+
+.rpg-quests__steps {
+    margin-top: 22.5px;
+    margin-bottom: -15px;
+}
+
+.rpg-quests__step {
+    margin-top: 7.5px;
+}
+
+.rpg-quests__footer {
+    left: 0;
+    right: 0;
+    top: 547.25px;
+    align-items: center;
+}
+
+.rpg-quests--board .rpg-quests__line {
+    left: 21.48px;
+    right: 21.48px;
+}
+
+.rpg-quests--board .rpg-quests__middle {
+    left: 523.59px;
+}
+
+.rpg-quests--board .rpg-quests__list {
+    left: 12.49px;
+    top: 104.75px;
+    width: 508px;
+    height: 418px;
+}
+
+.rpg-quests--board .rpg-quests__details {
+    left: 537.08px;
+    top: 67.25px;
+}
+
+.rpg-quests--journal .rpg-quests__line {
+    left: -1px;
+    right: -1px;
+}
+
+.rpg-quests--journal .rpg-quests__middle {
+    left: 388.7px;
+}
+
+.rpg-quests--journal .rpg-quests__list {
+    left: 19.98px;
+    top: 67.25px;
+    width: 366px;
+    height: 456px;
+}
+
+.rpg-quests--journal .rpg-list__row {
+    height: 37.5px;
+}
+
+.rpg-quests--journal .rpg-quests__details {
+    left: 409.68px;
+    top: 74.75px;
+}

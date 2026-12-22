@@ -1,0 +1,33 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="Menus.uss" />
+    <ui:VisualElement name="intro" class="rpg-screen rpg-intro">
+        <ui:VisualElement name="intro-video" picking-mode="Ignore" class="rpg-intro__video" />
+        <ui:Label text="Passer ({Use|Confirm})" picking-mode="Ignore" class="rpg-intro__hint" />
+    </ui:VisualElement>
+    <ui:VisualElement name="main-menu" class="rpg-menu rpg-menu--opaque">
+        <ui:Label text="MENU PRINCIPAL" class="rpg-title rpg-menu__title" />
+        <ui:VisualElement class="rpg-main-menu__logo" />
+        <ui:VisualElement name="main-menu-options" class="rpg-list rpg-list--menu rpg-menu__rows" />
+        <ui:Label name="main-menu-message" class="rpg-menu__message" />
+        <ui:TextField name="player-name" placeholder-text="Entrez votre nom..." class="rpg-main-menu__name" />
+    </ui:VisualElement>
+    <ui:VisualElement name="load-failure" class="rpg-menu rpg-menu--opaque">
+        <ui:Label name="load-failure-explanation" class="rpg-load-failure__explanation" />
+        <ui:VisualElement name="load-failure-choices" class="rpg-list rpg-list--menu rpg-menu__rows" />
+        <ui:Label name="load-failure-message" class="rpg-menu__message" />
+    </ui:VisualElement>
+    <ui:VisualElement name="slideshow" class="rpg-screen rpg-slideshow">
+        <ui:VisualElement class="rpg-slideshow__slide rpg-slideshow__slide--1" />
+        <ui:VisualElement class="rpg-slideshow__slide rpg-slideshow__slide--2" />
+        <ui:VisualElement class="rpg-slideshow__slide rpg-slideshow__slide--3" />
+        <ui:VisualElement class="rpg-slideshow__slide rpg-slideshow__slide--4" />
+        <ui:VisualElement class="rpg-slideshow__slide rpg-slideshow__slide--5" />
+        <ui:VisualElement class="rpg-slideshow__slide rpg-slideshow__slide--6" />
+    </ui:VisualElement>
+    <!-- Après le diaporama : fermer la fenêtre pendant qu'il est ouvert met en pause par-dessus. -->
+    <ui:VisualElement name="pause" class="rpg-menu rpg-menu--opaque">
+        <ui:Label text="MENU PAUSE" class="rpg-title rpg-menu__title rpg-pause__title" />
+        <ui:VisualElement name="pause-options" class="rpg-list rpg-list--menu rpg-menu__rows rpg-pause__rows" />
+        <ui:Label name="pause-message" class="rpg-menu__message rpg-pause__message" />
+    </ui:VisualElement>
+</ui:UXML>

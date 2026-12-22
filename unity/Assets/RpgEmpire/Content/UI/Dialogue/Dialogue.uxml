@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="Dialogue.uss" />
+    <ui:VisualElement class="rpg-screen">
+        <ui:VisualElement class="rpg-window rpg-dialogue">
+            <ui:Label name="speaker" enable-rich-text="false" class="rpg-dialogue__speaker" />
+            <ui:Label name="text" class="rpg-dialogue__text" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

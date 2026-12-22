@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 866ee5608c994318653e55e1af549dc6, type: 3}
+  m_Name: AudioClips
+  m_EditorClassIdentifier: RpgEmpire.Runtime::RpgEmpire.Runtime.Audio.AudioClipCatalog
+  _clips:
+  - {fileID: 8300000, guid: e3fe9b07d25d072f735b85edeae2d86d, type: 3}
+  - {fileID: 8300000, guid: d8b6633dbd8fd5de039c547721d22dbe, type: 3}
+  - {fileID: 8300000, guid: f29d698249df8eef61e181eea9337722, type: 3}
+  - {fileID: 8300000, guid: 9ced66390b00e892c528434f3799fa4b, type: 3}
+  - {fileID: 8300000, guid: 4429b017465e725e508a574d7a9b656c, type: 3}
+  - {fileID: 8300000, guid: 8f84b4ffd0884e7d91cdaa46361e598d, type: 3}
+  - {fileID: 8300000, guid: ebd52b997f8801dbabc6ac3444767d15, type: 3}
+  - {fileID: 8300000, guid: 5b9d730e9ded2469fb9e40aa9a4ef624, type: 3}
+  - {fileID: 8300000, guid: b279c6eccd86bde86070beaa30370927, type: 3}
+  - {fileID: 8300000, guid: 2605aa50248380ae8cc6661c2c2cf15f, type: 3}

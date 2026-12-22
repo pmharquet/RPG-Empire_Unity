@@ -1,0 +1,30 @@
+/* Même mise en page que le menu principal, d'où les options s'ouvrent. */
+.rpg-options__rows {
+    width: 560px;
+}
+
+.rpg-options__value {
+    width: 180px;
+    color: var(--rpg-color-text);
+    font-size: var(--rpg-size-menu);
+    -unity-font-definition: var(--rpg-font-title);
+    -unity-text-align: middle-center;
+}
+
+.rpg-options__arrow {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border-width: 0;
+    font-size: var(--rpg-size-menu);
+    -unity-font-definition: var(--rpg-font-title);
+    -unity-text-align: middle-center;
+}
+
+.rpg-options__message {
+    top: 641.07px;
+    width: 880px;
+    height: 76px;
+    white-space: normal;
+    -unity-text-align: upper-left;
+}

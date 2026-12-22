@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="Hud.uss" />
+    <ui:VisualElement name="player-status" picking-mode="Ignore" class="rpg-hud__status">
+        <ui:VisualElement picking-mode="Ignore" class="rpg-hud__health-track">
+            <ui:VisualElement name="health-fill" picking-mode="Ignore" class="rpg-hud__health-fill" />
+        </ui:VisualElement>
+        <ui:VisualElement picking-mode="Ignore" class="rpg-hud__status-frame" />
+        <ui:VisualElement name="weapon" picking-mode="Ignore" class="rpg-hud__weapon" />
+    </ui:VisualElement>
+    <ui:VisualElement name="zone-banner" picking-mode="Ignore" class="rpg-zone-banner rpg-hidden">
+        <ui:Label name="zone-name" enable-rich-text="false" picking-mode="Ignore" class="rpg-zone-banner__name" />
+    </ui:VisualElement>
+    <ui:VisualElement name="notifications" picking-mode="Ignore" class="rpg-toasts" />
+</ui:UXML>

@@ -1,0 +1,21 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="Quests.uss" />
+    <ui:VisualElement class="rpg-screen">
+        <ui:VisualElement class="rpg-window rpg-quests--board">
+            <ui:Label text="TABLEAU DE QUÊTES" class="rpg-window__title rpg-quests__title" />
+            <ui:VisualElement picking-mode="Ignore" class="rpg-window__line rpg-quests__line rpg-quests__line--top" />
+            <ui:VisualElement picking-mode="Ignore" class="rpg-window__line rpg-quests__line rpg-quests__line--bottom" />
+            <ui:VisualElement picking-mode="Ignore" class="rpg-window__line rpg-quests__middle" />
+            <ui:ScrollView name="list" class="rpg-list rpg-quests__list" />
+            <ui:VisualElement name="details" class="rpg-quests__details">
+                <ui:Label text="Description :" />
+                <ui:Label name="description" enable-rich-text="false" />
+                <ui:Label name="author" enable-rich-text="false" class="rpg-quests__paragraph" />
+                <ui:Label name="reward" class="rpg-quests__paragraph" />
+            </ui:VisualElement>
+            <ui:VisualElement picking-mode="Ignore" class="rpg-quests__footer">
+                <ui:Label name="action" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

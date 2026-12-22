@@ -1,0 +1,106 @@
+/* État du joueur, en haut à gauche. Images agrandies ×4. */
+
+.rpg-hud__status {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 332px;
+    height: 140px;
+}
+
+.rpg-hud__status-frame {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 332px;
+    height: 140px;
+    background-image: url("Images/player-status.png");
+}
+
+.rpg-hud__health-track {
+    position: absolute;
+    left: 132px;
+    top: 48px;
+    width: 180px;
+    height: 20px;
+}
+
+/* La vue règle la largeur en % : l'image est étirée, comme dans l'original. */
+.rpg-hud__health-fill {
+    width: 100%;
+    height: 100%;
+    background-image: url("Images/player-health-bar.png");
+}
+
+.rpg-hud__weapon {
+    position: absolute;
+    left: 46px;
+    top: 36px;
+    width: 48px;
+    height: 48px;
+}
+
+.rpg-hud__weapon--sw01 {
+    background-image: url("Images/weapon-sw01.png");
+}
+
+.rpg-hud__weapon--hb01 {
+    background-image: url("Images/weapon-hb01.png");
+}
+
+.rpg-hud__weapon--bo02 {
+    background-image: url("Images/weapon-bo02.png");
+}
+
+/* Bannière de zone, ancrée en haut à droite. */
+
+.rpg-zone-banner {
+    position: absolute;
+    right: 80px;
+    top: 0;
+    width: 672px;
+    height: 112px;
+    align-items: center;
+    justify-content: center;
+    background-image: url("Images/banner-hud.png");
+}
+
+.rpg-zone-banner__name {
+    color: var(--rpg-color-text);
+    font-size: var(--rpg-size-zone);
+    -unity-text-align: middle-center;
+}
+
+/* Notifications, en bas à droite, hors du cadre de dialogue centré. */
+
+.rpg-toasts {
+    position: absolute;
+    right: 24px;
+    bottom: 24px;
+    width: 340px;
+    align-items: flex-end;
+}
+
+.rpg-toast {
+    max-width: 100%;
+    margin-top: 8px;
+    padding: 8px 14px;
+    background-color: var(--rpg-color-panel);
+    border-left-width: 4px;
+    border-left-color: var(--rpg-color-text);
+}
+
+.rpg-toast--quest {
+    border-left-color: var(--rpg-color-selection);
+}
+
+.rpg-toast__heading {
+    margin-bottom: 2px;
+    color: var(--rpg-color-selection);
+    font-size: var(--rpg-size-small);
+}
+
+.rpg-toast__text {
+    color: var(--rpg-color-text);
+    white-space: normal;
+}

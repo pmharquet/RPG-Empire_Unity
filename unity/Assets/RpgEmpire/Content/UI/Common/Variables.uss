@@ -1,0 +1,31 @@
+/* Couleurs relevées dans les images de assets/UI. */
+:root {
+    --rpg-color-text: rgb(255, 255, 255);
+    --rpg-color-text-dimmed: rgb(168, 164, 180);
+    --rpg-color-selection: rgb(255, 196, 27);
+    --rpg-color-title: rgb(226, 58, 58);
+    --rpg-color-line: rgba(255, 255, 255, 0.35);
+    --rpg-color-row-selected: rgba(255, 196, 27, 0.16);
+    --rpg-color-row-hover: rgba(255, 255, 255, 0.08);
+    --rpg-color-panel: rgba(0, 0, 0, 0.78);
+
+    --rpg-font-text: url("Fonts/RpgEmpireSans.asset");
+    --rpg-font-title: url("Fonts/SinisterRegular.ttf");
+
+    /*
+     * Tailles de la police des textes, huit fois celles de l'écran : ses lettres sont huit fois plus petites (TextFont).
+     * Unity arrondit une taille au pixel, et 22,5 px donnait des lignes trop longues. À l'écran : 14, 17, 22,5, 33,75
+     * et 30 px.
+     */
+    --rpg-size-small: 112px;
+    --rpg-size-text: 136px;
+    --rpg-size-window: 180px;
+    --rpg-size-window-title: 270px;
+    --rpg-size-zone: 240px;
+
+    /* Tailles de la police des titres, celles de l'écran. */
+    --rpg-size-menu: 32px;
+    --rpg-size-title: 48px;
+
+    --rpg-space-m: 12px;
+}

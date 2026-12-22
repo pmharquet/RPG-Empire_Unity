@@ -1,0 +1,22 @@
+/* Cadre 450x125 du jeu Java. Places comptées depuis l'intérieur de la bordure. */
+
+.rpg-dialogue {
+    left: 302.76px;
+    top: 472.5px;
+    width: 674.47px;
+    height: 187.5px;
+}
+
+.rpg-dialogue__speaker,
+.rpg-dialogue__text {
+    position: absolute;
+    left: 12.49px;
+}
+
+.rpg-dialogue__speaker {
+    top: 7.25px;
+}
+
+.rpg-dialogue__text {
+    top: 52.25px;
+}

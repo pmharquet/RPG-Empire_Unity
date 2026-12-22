@@ -1,0 +1,542 @@
+{
+  "version": 1,
+  "whiteGround": {
+    "day": {
+      "lit": [
+        255,
+        255,
+        255
+      ],
+      "shadow": [
+        184,
+        184,
+        184
+      ]
+    },
+    "19:45": {
+      "lit": [
+        196,
+        175,
+        173
+      ],
+      "shadow": [
+        133,
+        124,
+        134
+      ]
+    },
+    "night": {
+      "lit": [
+        99,
+        108,
+        124
+      ],
+      "shadow": [
+        69,
+        75,
+        89
+      ]
+    }
+  },
+  "views": [
+    {
+      "id": "lumiere-port",
+      "title": "Lumière : Port, torches du château",
+      "x": 176,
+      "row": 60,
+      "witnesses": [
+        {
+          "id": "ombre",
+          "x": 171.5,
+          "row": 56,
+          "height": 2
+        }
+      ],
+      "points": [
+        {
+          "id": "terrain-decouvert",
+          "lighting": "day",
+          "x": 180.422,
+          "row": 55.62,
+          "color": [
+            124.9,
+            116.6,
+            92.7
+          ],
+          "tolerance": 0.07,
+          "reason": "ciel seul",
+          "radius": 3
+        },
+        {
+          "id": "ombre-portee",
+          "lighting": "day",
+          "x": 172.484,
+          "row": 57.474,
+          "color": [
+            85.1,
+            80.3,
+            74.7
+          ],
+          "tolerance": 0.07,
+          "reason": "ambiante seule, ombre du témoin",
+          "radius": 3
+        },
+        {
+          "id": "sous-la-torche",
+          "lighting": "day",
+          "x": 174.38,
+          "row": 58.516,
+          "color": [
+            64.4,
+            144.0,
+            109.1
+          ],
+          "tolerance": 0.07,
+          "reason": "intensité ; à midi, borne finale de la lumière",
+          "radius": 3
+        },
+        {
+          "id": "entre-les-torches",
+          "lighting": "day",
+          "x": 172.484,
+          "row": 58.474,
+          "color": [
+            104.6,
+            108.4,
+            105.4
+          ],
+          "tolerance": 0.07,
+          "reason": "atténuation, cumul de deux sources",
+          "radius": 3
+        },
+        {
+          "id": "mur-pres-de-la-torche",
+          "lighting": "day",
+          "x": 173.88,
+          "row": 61.391,
+          "color": [
+            130.5,
+            147.6,
+            145.4
+          ],
+          "tolerance": 0.07,
+          "reason": "normale des murs",
+          "radius": 3
+        },
+        {
+          "id": "terrain-decouvert",
+          "lighting": "19:45",
+          "x": 180.422,
+          "row": 55.62,
+          "color": [
+            94.4,
+            77.9,
+            60.3
+          ],
+          "tolerance": 0.07,
+          "reason": "ciel seul",
+          "radius": 3
+        },
+        {
+          "id": "ombre-portee",
+          "lighting": "19:45",
+          "x": 172.484,
+          "row": 57.474,
+          "color": [
+            67.3,
+            55.5,
+            52.7
+          ],
+          "tolerance": 0.07,
+          "reason": "ambiante seule, ombre du témoin",
+          "radius": 3
+        },
+        {
+          "id": "sous-la-torche",
+          "lighting": "19:45",
+          "x": 174.38,
+          "row": 58.516,
+          "color": [
+            64.4,
+            116.5,
+            74.8
+          ],
+          "tolerance": 0.07,
+          "reason": "intensité ; à midi, borne finale de la lumière",
+          "radius": 3
+        },
+        {
+          "id": "entre-les-torches",
+          "lighting": "19:45",
+          "x": 172.484,
+          "row": 58.474,
+          "color": [
+            93.8,
+            78.4,
+            70.3
+          ],
+          "tolerance": 0.07,
+          "reason": "atténuation, cumul de deux sources",
+          "radius": 3
+        },
+        {
+          "id": "mur-pres-de-la-torche",
+          "lighting": "19:45",
+          "x": 173.88,
+          "row": 61.391,
+          "color": [
+            130.5,
+            119.6,
+            101.0
+          ],
+          "tolerance": 0.07,
+          "reason": "normale des murs",
+          "radius": 3
+        },
+        {
+          "id": "terrain-decouvert",
+          "lighting": "night",
+          "x": 180.422,
+          "row": 55.62,
+          "color": [
+            44.6,
+            45.2,
+            40.6
+          ],
+          "tolerance": 0.07,
+          "reason": "ciel seul",
+          "radius": 3
+        },
+        {
+          "id": "ombre-portee",
+          "lighting": "night",
+          "x": 172.484,
+          "row": 57.474,
+          "color": [
+            50.2,
+            37.4,
+            33.6
+          ],
+          "tolerance": 0.07,
+          "reason": "ambiante seule, ombre du témoin",
+          "radius": 3
+        },
+        {
+          "id": "sous-la-torche",
+          "lighting": "night",
+          "x": 174.38,
+          "row": 58.516,
+          "color": [
+            55.5,
+            88.2,
+            53.5
+          ],
+          "tolerance": 0.07,
+          "reason": "intensité ; à midi, borne finale de la lumière",
+          "radius": 3
+        },
+        {
+          "id": "entre-les-torches",
+          "lighting": "night",
+          "x": 172.484,
+          "row": 58.474,
+          "color": [
+            64.3,
+            52.2,
+            48.8
+          ],
+          "tolerance": 0.07,
+          "reason": "atténuation, cumul de deux sources",
+          "radius": 3
+        },
+        {
+          "id": "mur-pres-de-la-torche",
+          "lighting": "night",
+          "x": 173.88,
+          "row": 61.391,
+          "color": [
+            114.4,
+            90.7,
+            73.5
+          ],
+          "tolerance": 0.07,
+          "reason": "normale des murs",
+          "radius": 3
+        }
+      ],
+      "lightings": [
+        "neutral",
+        "day",
+        "19:45",
+        "night"
+      ]
+    },
+    {
+      "id": "lumiere-lampadaire",
+      "title": "Lumière : lampadaire isolé",
+      "x": 44,
+      "row": 33,
+      "witnesses": [],
+      "points": [
+        {
+          "id": "halo-1-tuile",
+          "lighting": "day",
+          "x": 45.547,
+          "row": 31.807,
+          "color": [
+            100.0,
+            126.3,
+            124.2
+          ],
+          "tolerance": 0.07,
+          "reason": "position et intensité",
+          "radius": 3
+        },
+        {
+          "id": "halo-2-tuiles",
+          "lighting": "day",
+          "x": 46.276,
+          "row": 31.682,
+          "color": [
+            99.2,
+            123.2,
+            125.2
+          ],
+          "tolerance": 0.07,
+          "reason": "atténuation",
+          "radius": 3
+        },
+        {
+          "id": "halo-3-tuiles",
+          "lighting": "day",
+          "x": 47.255,
+          "row": 30.661,
+          "color": [
+            99.0,
+            123.0,
+            125.0
+          ],
+          "tolerance": 0.07,
+          "reason": "atténuation",
+          "radius": 3
+        },
+        {
+          "id": "hors-halo",
+          "lighting": "day",
+          "x": 37.63,
+          "row": 30.516,
+          "color": [
+            109.1,
+            113.1,
+            112.9
+          ],
+          "tolerance": 0.07,
+          "reason": "ciel et fenêtres",
+          "radius": 3
+        },
+        {
+          "id": "lucarne",
+          "lighting": "day",
+          "x": 49.797,
+          "row": 34.786,
+          "color": [
+            255.0,
+            244.0,
+            208.0
+          ],
+          "tolerance": 0.07,
+          "reason": "masque, nuit seulement",
+          "radius": 1
+        },
+        {
+          "id": "vitre",
+          "lighting": "day",
+          "x": 36.505,
+          "row": 34.891,
+          "color": [
+            255.0,
+            244.0,
+            208.0
+          ],
+          "tolerance": 0.07,
+          "reason": "masque, nuit seulement",
+          "radius": 1
+        },
+        {
+          "id": "halo-1-tuile",
+          "lighting": "19:45",
+          "x": 45.547,
+          "row": 31.807,
+          "color": [
+            88.3,
+            96.3,
+            85.8
+          ],
+          "tolerance": 0.07,
+          "reason": "position et intensité",
+          "radius": 3
+        },
+        {
+          "id": "halo-2-tuiles",
+          "lighting": "19:45",
+          "x": 46.276,
+          "row": 31.682,
+          "color": [
+            81.9,
+            89.1,
+            85.0
+          ],
+          "tolerance": 0.07,
+          "reason": "atténuation",
+          "radius": 3
+        },
+        {
+          "id": "halo-3-tuiles",
+          "lighting": "19:45",
+          "x": 47.255,
+          "row": 30.661,
+          "color": [
+            78.5,
+            86.6,
+            84.6
+          ],
+          "tolerance": 0.07,
+          "reason": "atténuation",
+          "radius": 3
+        },
+        {
+          "id": "hors-halo",
+          "lighting": "19:45",
+          "x": 37.63,
+          "row": 30.516,
+          "color": [
+            84.0,
+            77.1,
+            75.2
+          ],
+          "tolerance": 0.07,
+          "reason": "ciel et fenêtres",
+          "radius": 3
+        },
+        {
+          "id": "lucarne",
+          "lighting": "19:45",
+          "x": 49.797,
+          "row": 34.786,
+          "color": [
+            255.0,
+            244.0,
+            198.9
+          ],
+          "tolerance": 0.07,
+          "reason": "masque, nuit seulement",
+          "radius": 1
+        },
+        {
+          "id": "vitre",
+          "lighting": "19:45",
+          "x": 36.505,
+          "row": 34.891,
+          "color": [
+            238.7,
+            222.1,
+            187.6
+          ],
+          "tolerance": 0.07,
+          "reason": "masque, nuit seulement",
+          "radius": 1
+        },
+        {
+          "id": "halo-1-tuile",
+          "lighting": "night",
+          "x": 45.547,
+          "row": 31.807,
+          "color": [
+            69.8,
+            77.7,
+            64.9
+          ],
+          "tolerance": 0.07,
+          "reason": "position et intensité",
+          "radius": 3
+        },
+        {
+          "id": "halo-2-tuiles",
+          "lighting": "night",
+          "x": 46.276,
+          "row": 31.682,
+          "color": [
+            56.4,
+            65.2,
+            62.2
+          ],
+          "tolerance": 0.07,
+          "reason": "atténuation",
+          "radius": 3
+        },
+        {
+          "id": "halo-3-tuiles",
+          "lighting": "night",
+          "x": 47.255,
+          "row": 30.661,
+          "color": [
+            47.8,
+            59.5,
+            61.5
+          ],
+          "tolerance": 0.07,
+          "reason": "atténuation",
+          "radius": 3
+        },
+        {
+          "id": "hors-halo",
+          "lighting": "night",
+          "x": 37.63,
+          "row": 30.516,
+          "color": [
+            44.8,
+            48.4,
+            52.8
+          ],
+          "tolerance": 0.07,
+          "reason": "ciel et fenêtres",
+          "radius": 3
+        },
+        {
+          "id": "lucarne",
+          "lighting": "night",
+          "x": 49.797,
+          "row": 34.786,
+          "color": [
+            255.0,
+            244.0,
+            208.0
+          ],
+          "tolerance": 0.07,
+          "reason": "masque, nuit seulement",
+          "radius": 1
+        },
+        {
+          "id": "vitre",
+          "lighting": "night",
+          "x": 36.505,
+          "row": 34.891,
+          "color": [
+            255.0,
+            244.0,
+            208.0
+          ],
+          "tolerance": 0.07,
+          "reason": "masque, nuit seulement",
+          "radius": 1
+        }
+      ],
+      "lightings": [
+        "neutral",
+        "day",
+        "19:45",
+        "night"
+      ]
+    }
+  ]
+}

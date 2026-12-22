@@ -1,0 +1,216 @@
+:root {
+    color: var(--rpg-color-text);
+    font-size: var(--rpg-size-text);
+    -unity-font-definition: var(--rpg-font-text);
+}
+
+.unity-label {
+    margin: 0;
+    padding: 0;
+}
+
+.rpg-hidden {
+    display: none;
+}
+
+.rpg-title {
+    color: var(--rpg-color-title);
+    font-size: var(--rpg-size-title);
+    -unity-font-definition: var(--rpg-font-title);
+    -unity-text-align: middle-center;
+}
+
+/* Écran : occupe la couche et centre son cadre. */
+
+.rpg-screen {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+}
+
+/*
+ * Cadre du jeu Java, opaque comme lui. Une ligne de texte y mesure 30 px, et le haut de ses majuscules est à 6,75 px
+ * du haut de la ligne : c'est la hauteur donnée dans le code Java, agrandie 1,5 fois.
+ */
+
+.rpg-window {
+    position: absolute;
+    left: 115.41px;
+    top: 60px;
+    width: 1049.18px;
+    height: 600px;
+    background-color: rgb(0, 0, 0);
+    border-width: 1px;
+    border-color: var(--rpg-color-text);
+}
+
+.rpg-window .unity-label {
+    color: var(--rpg-color-text);
+    font-size: var(--rpg-size-window);
+    white-space: pre;
+}
+
+.rpg-window__title {
+    position: absolute;
+    left: 0;
+    right: 0;
+    -unity-text-align: upper-center;
+}
+
+.rpg-window__line {
+    position: absolute;
+    background-color: var(--rpg-color-text);
+}
+
+.rpg-window .rpg-list__row {
+    align-items: flex-start;
+    height: 45px;
+    min-height: 0;
+    padding: 0;
+    border-left-width: 0;
+}
+
+/* Seul « -> » y désigne la ligne choisie. */
+
+.rpg-window .rpg-list__row:hover,
+.rpg-window .rpg-list__row--selected,
+.rpg-window .rpg-list__row--selected:hover {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.rpg-window .rpg-list__row--selected > .unity-label {
+    color: var(--rpg-color-text);
+}
+
+/* Liste : la ligne choisie se voit aussi sans la couleur, par le trait à gauche. */
+
+.rpg-list {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.rpg-list__row {
+    flex-direction: row;
+    flex-shrink: 0;
+    align-items: center;
+    min-height: 30px;
+    padding: 3px 10px 3px 8px;
+    border-left-width: 4px;
+    border-left-color: rgba(0, 0, 0, 0);
+}
+
+/* Couleur et police sont posées sur les textes eux-mêmes : le thème par défaut peut y fixer les siennes. */
+
+.rpg-list__label,
+.rpg-list__detail {
+    color: var(--rpg-color-text);
+}
+
+.rpg-list__label {
+    flex-grow: 1;
+    flex-shrink: 1;
+    white-space: normal;
+}
+
+.rpg-list__detail {
+    flex-shrink: 0;
+    margin-left: var(--rpg-space-m);
+}
+
+.rpg-list__row:hover {
+    background-color: var(--rpg-color-row-hover);
+}
+
+.rpg-list__row--disabled > .unity-label {
+    color: var(--rpg-color-text-dimmed);
+}
+
+.rpg-list__row--disabled {
+    opacity: 0.5;
+}
+
+.rpg-list__row--disabled:hover {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.rpg-list__row--selected,
+.rpg-list__row--selected:hover {
+    background-color: var(--rpg-color-row-selected);
+    border-left-color: var(--rpg-color-selection);
+}
+
+.rpg-list__row--selected > .unity-label {
+    color: var(--rpg-color-selection);
+}
+
+/* Variante des menus : grandes lignes en police de titre. */
+
+.rpg-list--menu {
+    flex-grow: 0;
+}
+
+.rpg-list--menu .rpg-list__row {
+    min-height: 44px;
+}
+
+.rpg-list--menu .rpg-list__label {
+    font-size: var(--rpg-size-menu);
+    -unity-font-definition: var(--rpg-font-title);
+}
+
+/* Barre de défilement réduite à son curseur. */
+
+.rpg-list .unity-scroller--vertical {
+    width: 8px;
+    border-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.rpg-list .unity-scroller--vertical > .unity-scroller__low-button,
+.rpg-list .unity-scroller--vertical > .unity-scroller__high-button {
+    display: none;
+}
+
+.rpg-list .unity-scroller--vertical > .unity-scroller__slider {
+    width: 8px;
+    margin: 0;
+}
+
+.rpg-list .unity-scroller--vertical .unity-base-slider__tracker {
+    border-width: 0;
+    background-color: var(--rpg-color-row-hover);
+}
+
+.rpg-list .unity-scroller--vertical .unity-base-slider__dragger {
+    left: 0;
+    width: 8px;
+    border-width: 0;
+    border-radius: 0;
+    background-color: var(--rpg-color-text-dimmed);
+}
+
+/* Bouton : focusable="false" dans l'UXML, le clavier passe par les actions. */
+
+.rpg-button {
+    margin: 0;
+    padding: 6px 12px;
+    color: var(--rpg-color-text);
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 1px;
+    border-color: var(--rpg-color-line);
+    border-radius: 0;
+}
+
+.rpg-button:hover {
+    color: var(--rpg-color-selection);
+    background-color: var(--rpg-color-row-hover);
+    border-color: var(--rpg-color-selection);
+}
+
+.rpg-button:hover:active {
+    background-color: var(--rpg-color-row-selected);
+}
+
+.rpg-button:disabled {
+    color: var(--rpg-color-text-dimmed);
+}

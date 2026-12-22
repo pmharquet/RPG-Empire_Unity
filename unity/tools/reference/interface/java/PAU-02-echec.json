@@ -1,0 +1,11 @@
+{
+ "nom": "PAU-02-echec",
+ "elements": [
+  {"id": "cadre-1", "type": "cadre", "x": 633.33, "y": 233.33, "largeur": 569.33, "hauteur": 320.0, "couleur": "#000000", "invisible": true},
+  {"id": "texte-1", "type": "texte", "x": 360.0, "y": 386.67, "largeur": 198.0, "hauteur": 35.33, "texte": "MENU PAUSE", "couleur": "#FF0000", "police": "SinisterRegular", "taille": 48.0},
+  {"id": "texte-2", "type": "texte", "x": 360.0, "y": 520.0, "largeur": 119.33, "hauteur": 24.0, "texte": "Reprendre", "couleur": "#FFFFFF", "police": "SinisterRegular", "taille": 32.0},
+  {"id": "texte-3", "type": "texte", "x": 360.0, "y": 573.33, "largeur": 142.67, "hauteur": 24.0, "texte": "Sauvegarder", "couleur": "#FFFF00", "police": "SinisterRegular", "taille": 32.0},
+  {"id": "texte-4", "type": "texte", "x": 360.0, "y": 626.67, "largeur": 79.33, "hauteur": 24.0, "texte": "Quitter", "couleur": "#FFFFFF", "police": "SinisterRegular", "taille": 32.0},
+  {"id": "texte-5", "type": "texte", "x": 360.0, "y": 680.0, "largeur": 260.0, "hauteur": 24.0, "texte": "Échec de la sauvegarde", "couleur": "#FFFFFF", "police": "SinisterRegular", "taille": 32.0}
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "nom": "JRN-02",
+ "elements": [
+  {"id": "image-1", "type": "image", "x": 132.0, "y": 48.0, "largeur": 180.0, "hauteur": 20.0, "source": "UI/player_health_bar.png"},
+  {"id": "image-2", "type": "image", "x": 0.0, "y": 0.0, "largeur": 332.0, "hauteur": 140.0, "source": "UI/player_status.png"},
+  {"id": "image-3", "type": "image", "x": 46.0, "y": 36.0, "largeur": 48.0, "hauteur": 48.0, "source": "UI/icon/weapon/SW01-icon.png"},
+  {"id": "cadre-1", "type": "cadre", "x": 115.41, "y": 60.0, "largeur": 1049.18, "hauteur": 600.0, "couleur": "#000000", "bordure": "#FFFFFF"},
+  {"id": "texte-1", "type": "texte", "x": 532.08, "y": 82.5, "largeur": 217.33, "hauteur": 16.5, "texte": "QUÊTES EN COURS", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "trait-1", "type": "trait", "x": 115.41, "y": 114.0, "largeur": 1049.18, "hauteur": 0.0, "couleur": "#FFFFFF"},
+  {"id": "texte-2", "type": "texte", "x": 136.39, "y": 135.0, "largeur": 227.82, "hauteur": 16.5, "texte": "-> La Menace Gobeline", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-3", "type": "texte", "x": 136.39, "y": 172.5, "largeur": 182.86, "hauteur": 16.5, "texte": "Chasse aux lapins", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-4", "type": "texte", "x": 526.09, "y": 142.5, "largeur": 122.9, "hauteur": 16.5, "texte": "Description :", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-5", "type": "texte", "x": 526.09, "y": 172.5, "largeur": 608.52, "hauteur": 16.5, "texte": "Dans la région proche de la capitale, se trouve des repaires de", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-6", "type": "texte", "x": 526.09, "y": 202.5, "largeur": 593.54, "hauteur": 16.5, "texte": "groupe de gobelins qui ont commencé à attaquer les convois", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-7", "type": "texte", "x": 526.09, "y": 232.5, "largeur": 592.04, "hauteur": 16.5, "texte": "commerciaux et les fermiers aux alentours. Le Duc Michel, a", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-8", "type": "texte", "x": 526.09, "y": 262.5, "largeur": 583.04, "hauteur": 16.5, "texte": "mis une récompense pour quiconque parviendrait à éliminer", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-9", "type": "texte", "x": 526.09, "y": 292.5, "largeur": 458.64, "hauteur": 16.5, "texte": "cette menace. Raportez lui 10 peau de gobelin.", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "texte-10", "type": "texte", "x": 526.09, "y": 345.0, "largeur": 130.4, "hauteur": 16.5, "texte": "Astrales: 180", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "trait-2", "type": "trait", "x": 115.41, "y": 585.0, "largeur": 1049.18, "hauteur": 0.0, "couleur": "#FFFFFF"},
+  {"id": "texte-11", "type": "texte", "x": 460.14, "y": 615.0, "largeur": 361.22, "hauteur": 16.5, "texte": "APPUYEZ SUR \"G\" POUR FERMER", "couleur": "#FFFFFF", "police": "lsans", "taille": 22.5},
+  {"id": "trait-3", "type": "trait", "x": 505.11, "y": 114.0, "largeur": 0.0, "hauteur": 471.0, "couleur": "#FFFFFF"}
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "nom": "HUD-02-basse",
+ "elements": [
+  {"id": "image-1", "type": "image", "x": 132.0, "y": 48.0, "largeur": 27.0, "hauteur": 20.0, "source": "UI/player_health_bar.png"},
+  {"id": "image-2", "type": "image", "x": 0.0, "y": 0.0, "largeur": 332.0, "hauteur": 140.0, "source": "UI/player_status.png"},
+  {"id": "image-3", "type": "image", "x": 46.0, "y": 36.0, "largeur": 48.0, "hauteur": 48.0, "source": "UI/icon/weapon/SW01-icon.png"}
+ ]
+}
